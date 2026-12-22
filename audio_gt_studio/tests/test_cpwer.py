@@ -5,9 +5,32 @@ from src.evaluation import compute_cpwer, normalize_text
 from src.models import TranscriptSegment
 
 
-def test_normalize_text_preserves_contractions_and_unintelligible():
-    tokens = normalize_text("Hello, world! Don't stop [unintelligible]?")
+def test_normalize_text_legacy_mode_is_unchanged():
+    """The original literal behaviour is still available verbatim."""
+    tokens = normalize_text(
+        "Hello, world! Don't stop [unintelligible]?",
+        drop_fillers=False,
+        canonicalise=False,
+        collapse_numbers=False,
+        keep_unintelligible_marker=True,
+    )
     assert tokens == ["hello", "world", "don't", "stop", "unintelligible_marker"]
+
+
+def test_normalize_text_defaults_fold_annotation_conventions():
+    """By default, two renderings of the same speech produce the same tokens."""
+    # '(uh)' is an annotator's filler mark; Whisper does not write it.
+    assert normalize_text("(uh) Hi there") == normalize_text("Hi there")
+    # '[unintelligible]' is a note about the audio, not a spoken word.
+    assert normalize_text("Hello [unintelligible] world") == ["hello", "world"]
+    # Numbers match whichever way each side spelled them.
+    assert normalize_text("70,000 and 95%") == normalize_text(
+        "seventy thousand and ninety five percent"
+    )
+    # Contractions and backchannel spellings are canonicalised.
+    assert normalize_text("Don't stop") == normalize_text("Dont stop")
+    assert normalize_text("Mm-hmm.") == normalize_text("Mhm")
+    assert normalize_text("Yeah, okay") == normalize_text("Yep, OK")
 
 
 def test_cpwer_handles_swapped_speaker_labels():
