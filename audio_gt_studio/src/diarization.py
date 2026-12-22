@@ -68,8 +68,28 @@ def _normalize_nemo_speaker_map(
             label_to_friendly[lbl] = SPEAKER_1
         elif idx == 1:
             label_to_friendly[lbl] = SPEAKER_2
-        else:
-            label_to_friendly[lbl] = SPEAKER_UNASSIGNED
+
+    # Minor labels from the 4-speaker Sortformer are blips of one of the two real
+    # speakers, not a third person. Absorbing them into the temporally nearest
+    # primary speaker keeps the hypothesis at two streams. Relabelling them
+    # "Unassigned" instead would create a third stream whose every word is counted
+    # as an insertion by cpWER.
+    minor = [lbl for lbl in durations if lbl not in label_to_friendly]
+    if minor:
+        primary_spans = [(float(t["start"]), float(t["end"]),
+                          label_to_friendly[str(t["raw_speaker"])])
+                         for t in sorted_turns
+                         if str(t["raw_speaker"]) in label_to_friendly]
+        for lbl in minor:
+            spans = [(float(t["start"]), float(t["end"])) for t in sorted_turns
+                     if str(t["raw_speaker"]) == lbl]
+            mid = sum((s + e) / 2.0 for s, e in spans) / len(spans)
+            nearest, best_dist = SPEAKER_UNASSIGNED, float("inf")
+            for s, e, friendly in primary_spans:
+                dist = 0.0 if s <= mid <= e else min(abs(mid - s), abs(mid - e))
+                if dist < best_dist:
+                    nearest, best_dist = friendly, dist
+            label_to_friendly[lbl] = nearest
 
     normalized: list[dict[str, Any]] = []
     for turn in sorted_turns:
@@ -155,15 +175,93 @@ def diarize_with_nemo(
     return normalized
 
 
+def _overlap_totals(
+    start: float,
+    end: float,
+    nemo_turns: list[dict[str, Any]],
+) -> dict[str, float]:
+    """Total NeMo speaking time per speaker inside [start, end]."""
+    totals: dict[str, float] = {}
+    for turn in nemo_turns:
+        ov = min(end, float(turn["end"])) - max(start, float(turn["start"]))
+        if ov > 0.0:
+            spk = str(turn["speaker"])
+            totals[spk] = totals.get(spk, 0.0) + ov
+    return totals
+
+
+def _nearest_speaker(
+    start: float,
+    end: float,
+    nemo_turns: list[dict[str, Any]],
+    max_distance: float = 1.0,
+) -> str:
+    """Speaker of the closest NeMo turn when nothing overlaps [start, end]."""
+    mid = (start + end) / 2.0
+    best_spk, best_dist = SPEAKER_UNASSIGNED, max_distance
+    for turn in nemo_turns:
+        t_s, t_e = float(turn["start"]), float(turn["end"])
+        dist = 0.0 if t_s <= mid <= t_e else min(abs(mid - t_s), abs(mid - t_e))
+        if dist < best_dist:
+            best_spk, best_dist = str(turn["speaker"]), dist
+    return best_spk
+
+
+def assign_word_speakers(
+    words: list[dict[str, Any]],
+    nemo_turns: list[dict[str, Any]],
+    hysteresis_margin_sec: float = 0.10,
+) -> list[dict[str, Any]]:
+    """Attach a speaker to every word by maximum temporal overlap with NeMo turns.
+
+    A single-word flip is only kept when the winning speaker beats the speaker of the
+    surrounding words by more than ``hysteresis_margin_sec``; that suppresses
+    one-word speaker flicker caused by diarization boundary jitter while still
+    keeping genuine one-word backchannels ("Yeah.", "Okay.").
+    """
+    tagged: list[dict[str, Any]] = []
+    for w in words:
+        w_s, w_e = float(w["start"]), float(w["end"])
+        totals = _overlap_totals(w_s, w_e, nemo_turns)
+        if totals:
+            ranked = sorted(totals.items(), key=lambda item: item[1], reverse=True)
+            spk, best = ranked[0]
+            runner_up = ranked[1][1] if len(ranked) > 1 else 0.0
+            margin = best - runner_up
+        else:
+            spk, margin = _nearest_speaker(w_s, w_e, nemo_turns), float("inf")
+        tagged.append({**w, "speaker": spk, "_margin": margin, "_totals": totals})
+
+    if hysteresis_margin_sec > 0.0:
+        for i in range(1, len(tagged) - 1):
+            prev_spk = tagged[i - 1]["speaker"]
+            if prev_spk != tagged[i + 1]["speaker"] or tagged[i]["speaker"] == prev_spk:
+                continue
+            own = tagged[i]["_totals"].get(tagged[i]["speaker"], 0.0)
+            neighbour = tagged[i]["_totals"].get(prev_spk, 0.0)
+            if own - neighbour <= hysteresis_margin_sec:
+                tagged[i]["speaker"] = prev_spk
+
+    for w in tagged:
+        w.pop("_margin", None)
+        w.pop("_totals", None)
+    return tagged
+
+
 def align_whisper_and_nemo(
     whisper_segments: list[dict[str, Any]],
     nemo_turns: list[dict[str, Any]],
+    hysteresis_margin_sec: float = 0.10,
 ) -> list[TranscriptSegment]:
     """Combine independent Whisper segments and NeMo speaker turns into editable segments.
 
-    - Assigns speaker label with maximum temporal overlap per Whisper segment.
-    - If a Whisper segment has words spanning a clear speaker turn boundary, splits at word level
-      only when sequential; preserves overlapping NeMo turns with `is_overlap` markers.
+    Whisper segments on silence and punctuation, not on speaker turns, so one Whisper
+    segment regularly spans a turn change. Labelling the whole segment with its
+    majority speaker therefore files a whole turn under the wrong speaker, which
+    cpWER charges twice (a deletion in the right stream and an insertion in the
+    wrong one). So when Whisper supplied word timestamps the speaker is decided per
+    WORD and the segment is split at each speaker change; segments without word
+    timestamps fall back to majority overlap for the whole segment.
     """
     combined: list[TranscriptSegment] = []
 
@@ -174,35 +272,15 @@ def align_whisper_and_nemo(
         if not w_text:
             continue
 
-        # Find all overlapping NeMo turns
-        overlaps: list[tuple[float, str]] = []
-        for turn in nemo_turns:
-            ov = min(w_end, float(turn["end"])) - max(w_start, float(turn["start"]))
-            if ov > 0.0:
-                overlaps.append((ov, str(turn["speaker"])))
-
-        if not overlaps:
-            # Fallback to nearest NeMo turn within 1.0s
-            best_spk = SPEAKER_UNASSIGNED
-            best_dist = 1.0
-            w_mid = (w_start + w_end) / 2.0
-            for turn in nemo_turns:
-                dist = min(abs(w_mid - float(turn["start"])), abs(w_mid - float(turn["end"])))
-                if dist < best_dist:
-                    best_dist = dist
-                    best_spk = str(turn["speaker"])
-            assigned_speaker = best_spk
-            is_ov = False
+        seg_totals = _overlap_totals(w_start, w_end, nemo_turns)
+        if seg_totals:
+            majority_speaker = max(seg_totals.items(), key=lambda item: item[1])[0]
         else:
-            # Aggregate overlap duration per speaker
-            totals: dict[str, float] = {}
-            for ov, spk in overlaps:
-                totals[spk] = totals.get(spk, 0.0) + ov
-            assigned_speaker = max(totals.items(), key=lambda item: item[1])[0]
-            active_speakers = [spk for spk, dur in totals.items() if dur >= 0.25]
-            is_ov = len(active_speakers) >= 2
+            majority_speaker = _nearest_speaker(w_start, w_end, nemo_turns)
+        active_speakers = [spk for spk, dur in seg_totals.items() if dur >= 0.25]
+        seg_is_overlap = len(active_speakers) >= 2
 
-        raw_words = []
+        raw_words: list[dict[str, Any]] = []
         for w in w_seg.get("words") or []:
             tok = str(w.get("word", "")).strip()
             if not tok:
@@ -212,29 +290,65 @@ def align_whisper_and_nemo(
                 "start": round(float(w.get("start", w_start)), 3),
                 "end": round(float(w.get("end", w_end)), 3),
                 "confidence": w.get("probability"),
-                "speaker": assigned_speaker,
                 "is_inserted": False,
                 "low_confidence": (w.get("probability") is not None and float(w["probability"]) < 0.35),
                 "timestamp_source": "whisper",
             })
 
-        combined.append(
-            TranscriptSegment(
-                segment_id=new_segment_id(),
-                start=round(w_start, 3),
-                end=round(max(w_start + 0.05, w_end), 3),
-                speaker=assigned_speaker,
-                text=w_text,
-                review_status=REVIEW_PENDING,
-                is_overlap=is_ov,
-                overlap_flagged=is_ov,
-                baseline_text=w_text,
-                suggested_speaker=assigned_speaker,
-                timestamp_source="model",
-                is_modified=False,
-                words=raw_words,
+        if not raw_words:
+            # No word timestamps: the segment cannot be split, so keep the old behaviour.
+            combined.append(
+                TranscriptSegment(
+                    segment_id=new_segment_id(),
+                    start=round(w_start, 3),
+                    end=round(max(w_start + 0.05, w_end), 3),
+                    speaker=majority_speaker,
+                    text=w_text,
+                    review_status=REVIEW_PENDING,
+                    is_overlap=seg_is_overlap,
+                    overlap_flagged=seg_is_overlap,
+                    baseline_text=w_text,
+                    suggested_speaker=majority_speaker,
+                    timestamp_source="model",
+                    is_modified=False,
+                    words=[],
+                )
             )
-        )
+            continue
+
+        tagged = assign_word_speakers(raw_words, nemo_turns, hysteresis_margin_sec)
+
+        runs: list[list[dict[str, Any]]] = []
+        for w in tagged:
+            if runs and w["speaker"] == runs[-1][-1]["speaker"]:
+                runs[-1].append(w)
+            else:
+                runs.append([w])
+
+        for run in runs:
+            spk = run[0]["speaker"]
+            run_start = min(float(w["start"]) for w in run)
+            run_end = max(float(w["end"]) for w in run)
+            run_text = " ".join(str(w["word"]) for w in run).strip()
+            if not run_text:
+                continue
+            combined.append(
+                TranscriptSegment(
+                    segment_id=new_segment_id(),
+                    start=round(run_start, 3),
+                    end=round(max(run_start + 0.05, run_end), 3),
+                    speaker=spk,
+                    text=run_text,
+                    review_status=REVIEW_PENDING,
+                    is_overlap=seg_is_overlap,
+                    overlap_flagged=seg_is_overlap,
+                    baseline_text=run_text,
+                    suggested_speaker=spk,
+                    timestamp_source="model",
+                    is_modified=False,
+                    words=run,
+                )
+            )
 
     combined = sort_segments(combined)
     return refresh_overlap_markers(combined)
