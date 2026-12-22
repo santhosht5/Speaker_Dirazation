@@ -1,0 +1,1226 @@
+{
+  "audio_file": "D:\\Speaker_Dirization\\two_speaker_audio\\audio_01.wav",
+  "duration_sec": 828.12,
+  "speakers": {
+    "Speaker 1": "Channel 1 Speaker",
+    "Speaker 2": "Channel 2 Speaker"
+  },
+  "notes": "Manually verified Ground Truth for cpWER evaluation. Dual-channel verified; overlaps and backchannels preserved separately.",
+  "segments": [
+    {
+      "segment_id": "gt_0001",
+      "start": 0.84,
+      "end": 5.6,
+      "speaker": "Speaker 1",
+      "text": "They will need a helping hand, like literally helping hand or something like that.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0002",
+      "start": 2.9,
+      "end": 3.3,
+      "speaker": "Speaker 2",
+      "text": "Yeah.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0003",
+      "start": 6.68,
+      "end": 10.62,
+      "speaker": "Speaker 1",
+      "text": "So yeah, in our daily life we'll be meeting many people like that.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0004",
+      "start": 12.1,
+      "end": 18.64,
+      "speaker": "Speaker 1",
+      "text": "So anyway, for me there is a—there are a lot of things like that that I have went through.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0005",
+      "start": 17.1,
+      "end": 17.5,
+      "speaker": "Speaker 2",
+      "text": "Yeah.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0006",
+      "start": 19.18,
+      "end": 23.82,
+      "speaker": "Speaker 1",
+      "text": "What about you? Do you have any specific situation or scenario to tell?",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0007",
+      "start": 23.2,
+      "end": 32.42,
+      "speaker": "Speaker 2",
+      "text": "I think—I think that helping others is not just financially or helping like physically.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0008",
+      "start": 33.04,
+      "end": 41.1,
+      "speaker": "Speaker 2",
+      "text": "It can be like you talk with kindness, or you just talk with someone and they feel",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0009",
+      "start": 34.0,
+      "end": 34.5,
+      "speaker": "Speaker 1",
+      "text": "Mm-hmm.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0010",
+      "start": 41.1,
+      "end": 46.08,
+      "speaker": "Speaker 2",
+      "text": "good, calm and quiet. So it can be also a good thing, na?",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0011",
+      "start": 47.9,
+      "end": 48.6,
+      "speaker": "Speaker 1",
+      "text": "Mm.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0012",
+      "start": 48.1,
+      "end": 49.5,
+      "speaker": "Speaker 2",
+      "text": "Yeah, it's also kindness, na.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0013",
+      "start": 50.5,
+      "end": 52.0,
+      "speaker": "Speaker 2",
+      "text": "You—you—",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0014",
+      "start": 51.2,
+      "end": 52.7,
+      "speaker": "Speaker 1",
+      "text": "Yeah, yeah, yeah, obviously.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0015",
+      "start": 53.08,
+      "end": 57.96,
+      "speaker": "Speaker 2",
+      "text": "You just gave someone good space or whatever you call,",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0016",
+      "start": 59.56,
+      "end": 60.2,
+      "speaker": "Speaker 2",
+      "text": "na?",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0017",
+      "start": 60.3,
+      "end": 65.56,
+      "speaker": "Speaker 1",
+      "text": "Yeah. Even actually—one smile of ours can change a day of a stranger, actually.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0018",
+      "start": 65.4,
+      "end": 67.1,
+      "speaker": "Speaker 2",
+      "text": "Yeah, yeah, yeah, it's totally, totally.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0019",
+      "start": 67.38,
+      "end": 72.28,
+      "speaker": "Speaker 1",
+      "text": "Yeah, like it gives a really positive impact on many people.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0020",
+      "start": 72.28,
+      "end": 80.46,
+      "speaker": "Speaker 1",
+      "text": "Even though somebody is walking through road and just for a moment we'll be looking at them—looking at them and",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0021",
+      "start": 80.46,
+      "end": 83.2,
+      "speaker": "Speaker 1",
+      "text": "if they smile, that gives us positive impact towards us.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0022",
+      "start": 83.4,
+      "end": 84.3,
+      "speaker": "Speaker 2",
+      "text": "Yes, yes, yes.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0023",
+      "start": 84.9,
+      "end": 91.16,
+      "speaker": "Speaker 1",
+      "text": "Yeah, so exactly, if somebody is very rude at us, it will affect us.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0024",
+      "start": 91.5,
+      "end": 92.6,
+      "speaker": "Speaker 2",
+      "text": "Yes, it will.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0025",
+      "start": 91.96,
+      "end": 96.46,
+      "speaker": "Speaker 1",
+      "text": "So exactly like that, if somebody is very good at us or showing their kind gestures towards us,",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0026",
+      "start": 96.56,
+      "end": 98.98,
+      "speaker": "Speaker 1",
+      "text": "it will be a great as a human being for us also.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0027",
+      "start": 98.98,
+      "end": 107.68,
+      "speaker": "Speaker 2",
+      "text": "Okay, just a simple thing that, you know, one simple man that if you go outside and any other",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0028",
+      "start": 107.68,
+      "end": 112.86,
+      "speaker": "Speaker 2",
+      "text": "stranger talk to you nicely, you feel better and it can change your day. In morning",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0029",
+      "start": 112.86,
+      "end": 117.94,
+      "speaker": "Speaker 2",
+      "text": "you just like think you go on a tea shop, the tea person talk to you very respectfully,",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0030",
+      "start": 118.32,
+      "end": 122.48,
+      "speaker": "Speaker 2",
+      "text": "you will start your morning like positive and like energetic, na?",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0031",
+      "start": 122.5,
+      "end": 124.4,
+      "speaker": "Speaker 1",
+      "text": "Yeah, it's a very simple thing.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0032",
+      "start": 124.28,
+      "end": 131.84,
+      "speaker": "Speaker 2",
+      "text": "It feels simple, but it's impact—it's impact big as a person, as a human, in your mind.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0033",
+      "start": 132.42,
+      "end": 138.02,
+      "speaker": "Speaker 2",
+      "text": "You are not consciously absorbing it, but at subconscious level it's good for your health or",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0034",
+      "start": 138.02,
+      "end": 140.3,
+      "speaker": "Speaker 2",
+      "text": "your mind, your day, na?",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0035",
+      "start": 140.08,
+      "end": 148.14,
+      "speaker": "Speaker 1",
+      "text": "Yeah, obviously, because even if we are giving that positive—positive",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0036",
+      "start": 148.9,
+      "end": 155.26,
+      "speaker": "Speaker 1",
+      "text": "kindness towards someone, it will also affect—I mean, it will also give a positive impact on us also.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0037",
+      "start": 155.56,
+      "end": 158.18,
+      "speaker": "Speaker 1",
+      "text": "We will be feeling like we did something good.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0038",
+      "start": 158.3,
+      "end": 159.0,
+      "speaker": "Speaker 2",
+      "text": "Yeah, yeah, yeah.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0039",
+      "start": 159.0,
+      "end": 160.94,
+      "speaker": "Speaker 1",
+      "text": "It is actually great as a person.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0040",
+      "start": 161.5,
+      "end": 163.9,
+      "speaker": "Speaker 2",
+      "text": "Yeah, yeah.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0041",
+      "start": 161.82,
+      "end": 168.14,
+      "speaker": "Speaker 1",
+      "text": "So yeah, in a way, it is very helpful for both of us from the receiving end or sender.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0042",
+      "start": 165.7,
+      "end": 167.3,
+      "speaker": "Speaker 2",
+      "text": "Yeah, I agree, I agree.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0043",
+      "start": 169.88,
+      "end": 175.5,
+      "speaker": "Speaker 2",
+      "text": "Simple thing that whenever you help someone, you also—as a human, as ethics-wise you know something that",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0044",
+      "start": 174.2,
+      "end": 174.6,
+      "speaker": "Speaker 1",
+      "text": "Mm-hmm.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0045",
+      "start": 175.5,
+      "end": 179.36,
+      "speaker": "Speaker 2",
+      "text": "this is a simple thing that you need to know,",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0046",
+      "start": 179.46,
+      "end": 183.38,
+      "speaker": "Speaker 2",
+      "text": "that be kind, be good with others, not like",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0047",
+      "start": 183.82,
+      "end": 190.58,
+      "speaker": "Speaker 2",
+      "text": "if you are working, you can talk with respectfully with your boss, but as a like a gatekeeper,",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0048",
+      "start": 191.04,
+      "end": 198.38,
+      "speaker": "Speaker 2",
+      "text": "if you talk with them kindness and speak polite, that is the make you the good man,",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0049",
+      "start": 198.58,
+      "end": 202.1,
+      "speaker": "Speaker 2",
+      "text": "get good person, na? That—that's good for you.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0050",
+      "start": 202.66,
+      "end": 208.06,
+      "speaker": "Speaker 2",
+      "text": "You are happy because whatever you sow, that affects your mind also, na?",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0051",
+      "start": 209.2,
+      "end": 217.4,
+      "speaker": "Speaker 1",
+      "text": "Yeah. Have you ever talked to someone like during travelling—during travelling or like train journeys or bus journeys?",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0052",
+      "start": 217.72,
+      "end": 223.4,
+      "speaker": "Speaker 2",
+      "text": "Like a simple thing, yeah. Someone is co-passenger with you, or how you treat them, na?",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0053",
+      "start": 219.0,
+      "end": 219.4,
+      "speaker": "Speaker 1",
+      "text": "Mm.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0054",
+      "start": 224.14,
+      "end": 226.38,
+      "speaker": "Speaker 2",
+      "text": "Yeah, good idea. Good thing you're talking about.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0055",
+      "start": 226.4,
+      "end": 227.0,
+      "speaker": "Speaker 1",
+      "text": "Yes.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0056",
+      "start": 229.16,
+      "end": 240.84,
+      "speaker": "Speaker 1",
+      "text": "Do you have any stories like that to share with me, like any random stranger that you have met on a journey and you talked a lot, or any relatable topic?",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0057",
+      "start": 240.2,
+      "end": 241.64,
+      "speaker": "Speaker 2",
+      "text": "Yes, I have a story.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0058",
+      "start": 242.18,
+      "end": 252.92,
+      "speaker": "Speaker 2",
+      "text": "Once I was going to my village, to the Patna, so it was really—police, somebody had kind of thing",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0059",
+      "start": 252.92,
+      "end": 260.92,
+      "speaker": "Speaker 2",
+      "text": "and I damaged my leg, so I cannot walk alone, but a very good kind of—",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0060",
+      "start": 260.92,
+      "end": 267.14,
+      "speaker": "Speaker 2",
+      "text": "he's not even a friend, he just living in lower ground, I'm living in first floor,",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0061",
+      "start": 267.68,
+      "end": 275.18,
+      "speaker": "Speaker 2",
+      "text": "and he helped me go to the bus stand. He just, and he keep me in his",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0062",
+      "start": 277.04,
+      "end": 288.8,
+      "speaker": "Speaker 2",
+      "text": "like I can not even walk properly, so he called the e-rickshaw and take me there in bus stand, and all the",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0063",
+      "start": 289.46,
+      "end": 295.5,
+      "speaker": "Speaker 2",
+      "text": "basic need like water and rumaal, whatever, he gave me, and I feel really",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0064",
+      "start": 296.64,
+      "end": 304.44,
+      "speaker": "Speaker 2",
+      "text": "very kind that I can not even walk, I don't even know him properly, but he's still helping me, so it was really good.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0065",
+      "start": 306.22,
+      "end": 312.68,
+      "speaker": "Speaker 1",
+      "text": "Yeah, sometimes these people come as God at many situations, like, right.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0066",
+      "start": 313.06,
+      "end": 315.86,
+      "speaker": "Speaker 2",
+      "text": "Yeah, what—you have any story about this thing, something?",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0067",
+      "start": 317.5,
+      "end": 324.76,
+      "speaker": "Speaker 1",
+      "text": "Yeah, I have many stories like one thing, it's from my end actually, like one old—",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0068",
+      "start": 326.46,
+      "end": 336.48,
+      "speaker": "Speaker 1",
+      "text": "it's actually like one old man, he went to some religious place or something like Sabarimala, you know.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0069",
+      "start": 336.62,
+      "end": 344.04,
+      "speaker": "Speaker 1",
+      "text": "Yeah, so he went there and he was returning from that place to Bengaluru.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0070",
+      "start": 337.2,
+      "end": 337.7,
+      "speaker": "Speaker 2",
+      "text": "Mm-hmm.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0071",
+      "start": 345.04,
+      "end": 358.0,
+      "speaker": "Speaker 1",
+      "text": "So during my journey, he was like—he don't know about how to go to his place. His place is like far away from actually Bengaluru city. So he had to go to outskirts of—no,",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0072",
+      "start": 358.1,
+      "end": 365.58,
+      "speaker": "Speaker 1",
+      "text": "not outskirts, like outside the Bangalore city. So he don't know how to catch bus and all, so",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0073",
+      "start": 366.12,
+      "end": 374.7,
+      "speaker": "Speaker 1",
+      "text": "he was continuously talking to me like, 'How will I go?' And I was like, I checked in Google and I just",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0074",
+      "start": 374.7,
+      "end": 382.34,
+      "speaker": "Speaker 1",
+      "text": "let him know how to go to his place. And he offered me tea and all, and the train was actually",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0075",
+      "start": 378.3,
+      "end": 378.6,
+      "speaker": "Speaker 2",
+      "text": "Yes.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0076",
+      "start": 382.34,
+      "end": 387.84,
+      "speaker": "Speaker 1",
+      "text": "delayed due to some maintenance work, so we used to have a long conversation by this time.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0077",
+      "start": 388.9,
+      "end": 395.14,
+      "speaker": "Speaker 1",
+      "text": "And after reaching the station, I just helped him to catch his bus to his place and it was very",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0078",
+      "start": 395.14,
+      "end": 402.38,
+      "speaker": "Speaker 1",
+      "text": "nice because from my end also, it was like I felt so positive after doing that gesture towards him,",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0079",
+      "start": 402.38,
+      "end": 410.16,
+      "speaker": "Speaker 1",
+      "text": "because giving a helping hand or helping someone is a great thing. That's what I think.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0080",
+      "start": 410.68,
+      "end": 418.66,
+      "speaker": "Speaker 1",
+      "text": "So yeah, and another is that me and my father was traveling on a bike and suddenly the",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0081",
+      "start": 417.2,
+      "end": 417.7,
+      "speaker": "Speaker 2",
+      "text": "Mm-hmm.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0082",
+      "start": 418.66,
+      "end": 425.16,
+      "speaker": "Speaker 1",
+      "text": "tire got punctured and we were very distant from our hometown, so we don't know any people there.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0083",
+      "start": 419.7,
+      "end": 420.2,
+      "speaker": "Speaker 2",
+      "text": "Mm-hmm.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0084",
+      "start": 425.16,
+      "end": 433.44,
+      "speaker": "Speaker 1",
+      "text": "But somehow there were some auto drivers. So we just asked them, is there any",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0085",
+      "start": 433.44,
+      "end": 439.58,
+      "speaker": "Speaker 1",
+      "text": "puncture shop near that place? And they were like, it's actually little far and they were like,",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0086",
+      "start": 435.7,
+      "end": 436.0,
+      "speaker": "Speaker 2",
+      "text": "Mm-hmm.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0087",
+      "start": 439.58,
+      "end": 448.42,
+      "speaker": "Speaker 1",
+      "text": "we'll go together and we will call him and let you know. And they actually really helped us in",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0088",
+      "start": 448.42,
+      "end": 458.66,
+      "speaker": "Speaker 1",
+      "text": "making it—repairing the tire and all. They were literally there until the tire was ready.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0089",
+      "start": 459.46,
+      "end": 467.06,
+      "speaker": "Speaker 1",
+      "text": "And they made all the arrangements and we thought that they will ask for a huge money",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0090",
+      "start": 467.62,
+      "end": 473.86,
+      "speaker": "Speaker 1",
+      "text": "as a fare of that, because in their vehicle—in their auto only we just traveled like to",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0091",
+      "start": 473.86,
+      "end": 481.2,
+      "speaker": "Speaker 1",
+      "text": "go to the workshop and all. So, but when they asked about the fare and all we were just",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0092",
+      "start": 481.2,
+      "end": 488.5,
+      "speaker": "Speaker 1",
+      "text": "surprised because it was really very like reasonable rate only. Usually people will make use of the",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0093",
+      "start": 488.5,
+      "end": 500.3,
+      "speaker": "Speaker 1",
+      "text": "situation, but they didn't do that. And that was really good. Yeah, actually it was a kind gesture towards us.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0094",
+      "start": 500.9,
+      "end": 509.34,
+      "speaker": "Speaker 2",
+      "text": "Okay, we want to talk much more, or so we can cut to the part if you don't want.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0095",
+      "start": 510.5,
+      "end": 525.5,
+      "speaker": "Speaker 1",
+      "text": "Actually, if you have any stories to tell, we can talk more because it's only seven minutes is done, but anyway it is actually a simple topic, so if you want to talk more, we can actually make it to 20 minutes.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0096",
+      "start": 525.9,
+      "end": 532.66,
+      "speaker": "Speaker 2",
+      "text": "No, I don't have any story. That's why I'm asking you. If you have another one, you can tell me.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0097",
+      "start": 535.08,
+      "end": 540.82,
+      "speaker": "Speaker 1",
+      "text": "Oh yeah, oh then whatever I—what I said was just physical help, like literally physical",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0098",
+      "start": 540.82,
+      "end": 548.78,
+      "speaker": "Speaker 1",
+      "text": "help. So there will be people actually they want—once I met a guy on a—like we were going on a",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0099",
+      "start": 548.78,
+      "end": 555.68,
+      "speaker": "Speaker 1",
+      "text": "beach. So one day I met a guy, it's actually old. And sometimes people just want to talk. They need",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0100",
+      "start": 549.1,
+      "end": 549.7,
+      "speaker": "Speaker 2",
+      "text": "Mm-hmm.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0101",
+      "start": 555.68,
+      "end": 562.66,
+      "speaker": "Speaker 1",
+      "text": "somebody to share their problems. Even though we don't know or they don't know us, they just want to",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0102",
+      "start": 557.6,
+      "end": 558.2,
+      "speaker": "Speaker 2",
+      "text": "Mm-hmm.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0103",
+      "start": 562.66,
+      "end": 571.32,
+      "speaker": "Speaker 1",
+      "text": "talk something to someone. So he was sharing problems of his family, like about their",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0104",
+      "start": 572.38,
+      "end": 578.46,
+      "speaker": "Speaker 1",
+      "text": "daughter and son. So sometimes they just need someone to talk.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0105",
+      "start": 578.5,
+      "end": 579.2,
+      "speaker": "Speaker 2",
+      "text": "Mm-hmm.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0106",
+      "start": 580.54,
+      "end": 587.38,
+      "speaker": "Speaker 1",
+      "text": "Even they feel like there is somebody to listen to them, it also gives a certain impact on their",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0107",
+      "start": 587.38,
+      "end": 591.62,
+      "speaker": "Speaker 1",
+      "text": "life. Yeah. So that's what. Anything else?",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0108",
+      "start": 587.5,
+      "end": 588.2,
+      "speaker": "Speaker 2",
+      "text": "Mm-hmm.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0109",
+      "start": 591.62,
+      "end": 599.6,
+      "speaker": "Speaker 2",
+      "text": "It's, of course, talking is good, na, because sometimes a stranger, you go there",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0110",
+      "start": 599.6,
+      "end": 615.08,
+      "speaker": "Speaker 2",
+      "text": "and you find some stranger and you became friends, good friends, and don't even you know him before, but good like a good person, you can feel the vibe after",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0111",
+      "start": 615.08,
+      "end": 624.3,
+      "speaker": "Speaker 2",
+      "text": "they start—he speak a single word, na, because you can see positive in how—his word, her word, na.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0112",
+      "start": 625.62,
+      "end": 626.42,
+      "speaker": "Speaker 1",
+      "text": "Mm-hmm.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0113",
+      "start": 626.62,
+      "end": 633.3,
+      "speaker": "Speaker 2",
+      "text": "Talking is a good exercise, I think. It release your stress, clear your stress, na?",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0114",
+      "start": 634.76,
+      "end": 636.02,
+      "speaker": "Speaker 1",
+      "text": "Mm-hmm, yeah, yeah, of course.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0115",
+      "start": 637.34,
+      "end": 640.86,
+      "speaker": "Speaker 1",
+      "text": "The thing is that one smile can change one's day.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0116",
+      "start": 639.7,
+      "end": 641.0,
+      "speaker": "Speaker 2",
+      "text": "Yeah, yeah, yeah.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0117",
+      "start": 641.56,
+      "end": 658.66,
+      "speaker": "Speaker 1",
+      "text": "Like for example, if we are going to a school, like during our school days, if one teacher gives a smile to us, we will get much positivity from them and our day will be smooth as butter.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0118",
+      "start": 659.62,
+      "end": 670.6,
+      "speaker": "Speaker 1",
+      "text": "Yeah, so yeah, even one smile can change many things, and if we are attending an interview or something like that. So, can I know whether you are working or a student?",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0119",
+      "start": 671.04,
+      "end": 671.8,
+      "speaker": "Speaker 2",
+      "text": "I am a student.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0120",
+      "start": 672.64,
+      "end": 685.7,
+      "speaker": "Speaker 1",
+      "text": "Okay, so during vivas or practical exams like that, if they are being friendly with us, we will be confident, or—we get that confidence and we can attend it smoothly, actually.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0121",
+      "start": 681.3,
+      "end": 681.9,
+      "speaker": "Speaker 2",
+      "text": "Yes, yes.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0122",
+      "start": 686.7,
+      "end": 700.0,
+      "speaker": "Speaker 2",
+      "text": "Yeah, same, na. When teachers talk to you very politely or like as a friendly, they become your good—like good friend of you, na. It's like your friend.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0123",
+      "start": 699.9,
+      "end": 701.1,
+      "speaker": "Speaker 1",
+      "text": "Yeah, of course.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0124",
+      "start": 700.98,
+      "end": 721.88,
+      "speaker": "Speaker 2",
+      "text": "You can ask anything without any hesitation, na. You feel, yeah, you can ask, you have no like hesitation because you know that he—he know you. You can see in his eyes that you can ask, he'll tell you whatever you have problem, he can sort out.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0125",
+      "start": 722.6,
+      "end": 740.8,
+      "speaker": "Speaker 1",
+      "text": "Yeah, actually sharing our problems with teachers is a good thing because they have more experience than us, so they can easily guide us in certain situations, and sometimes we will be trapped in such a situation that we can't escape from there, then sometimes teachers can help us from that situation.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0126",
+      "start": 735.6,
+      "end": 736.4,
+      "speaker": "Speaker 2",
+      "text": "Mm-hmm.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0127",
+      "start": 740.9,
+      "end": 755.74,
+      "speaker": "Speaker 2",
+      "text": "Anyone who is older or more experienced in anything—anything, life, like joining job or joining any class to learn something, you can ask",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0128",
+      "start": 756.7,
+      "end": 778.98,
+      "speaker": "Speaker 2",
+      "text": "and if they will tell you properly, you can learn too fast. If he is not talking to you with kindness, you will start like not feeling good, and you are not able to learn fast. If he telling you very politely or kindness, then you can learn faster than normal.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0129",
+      "start": 783.22,
+      "end": 798.78,
+      "speaker": "Speaker 1",
+      "text": "Yeah, sometimes, yeah, in spite of that, sometimes even strangers can act as God, like randomly one stranger will be coming and saving us from certain situations.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0130",
+      "start": 798.78,
+      "end": 803.1,
+      "speaker": "Speaker 1",
+      "text": "A lot of examples, yeah, actually like one message is that be kind to everyone.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0131",
+      "start": 806.16,
+      "end": 813.1,
+      "speaker": "Speaker 1",
+      "text": "Yeah, uh, yeah, that's all. Do you have anything else to add?",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0132",
+      "start": 811.2,
+      "end": 813.5,
+      "speaker": "Speaker 2",
+      "text": "No.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0133",
+      "start": 816.46,
+      "end": 820.0,
+      "speaker": "Speaker 2",
+      "text": "Thank you.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0134",
+      "start": 818.0,
+      "end": 820.0,
+      "speaker": "Speaker 1",
+      "text": "Okay, yeah. So thank you.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0135",
+      "start": 822.3,
+      "end": 824.9,
+      "speaker": "Speaker 1",
+      "text": "Good night. Yeah, it was nice.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    }
+  ]
+}
