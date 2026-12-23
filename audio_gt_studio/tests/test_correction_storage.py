@@ -35,6 +35,7 @@ from src.storage import (
     save_project_state,
     segments_to_csv_str,
     segments_to_json_str,
+    segments_to_rttm_str,
 )
 
 
@@ -142,6 +143,14 @@ def test_parse_uploaded_ground_truth_json_csv_and_audacity_txt():
     }).encode("utf-8")
     segs_e = parse_uploaded_ground_truth("ext.json", raw_ext)
     assert segs_e[0].speaker == SPEAKER_1 and segs_e[1].speaker == SPEAKER_2
+
+    # RTTM roundtrip upload/export
+    rttm_str = segments_to_rttm_str(segs_j, uri="demo_call")
+    assert "SPEAKER demo_call 1 0.500 1.600 <NA> <NA> Speaker_1 <NA> <NA>" in rttm_str
+    segs_r = parse_uploaded_ground_truth("gt.rttm", rttm_str.encode("utf-8"))
+    assert len(segs_r) == 2
+    assert segs_r[0].speaker == SPEAKER_1 and segs_r[1].speaker == SPEAKER_2
+    assert segs_r[0].notes == "rttm"
 
 
 def test_external_gt_source_and_project_completion_archive(tmp_path: Path):

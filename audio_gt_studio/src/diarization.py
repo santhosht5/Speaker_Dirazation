@@ -6,6 +6,7 @@ Never returns fake diarization results; raises MissingDependencyError if NeMo is
 
 from __future__ import annotations
 
+import gc
 import importlib.util
 import sys
 import types
@@ -122,7 +123,6 @@ def diarize_with_nemo(
     _guard_texterrors()
     import nemo.collections.asr as nemo_asr
 
-    device = "cuda" if torch.cuda.is_available() else "cpu"
     chunks = preprocess_info.chunks or [
         {
             "chunk_index": 0,
@@ -131,23 +131,55 @@ def diarize_with_nemo(
         }
     ]
 
-    raw_turns: list[dict[str, Any]] = []
+    def _free_gpu() -> None:
+        gc.collect()
+        if torch.cuda.is_available():
+            try:
+                torch.cuda.empty_cache()
+            except Exception:
+                pass
 
-    if progress_callback:
-        progress_callback(0.15, f"Loading NeMo Sortformer model '{model_name}' on {device}...")
-    model = nemo_asr.models.SortformerEncLabelModel.from_pretrained(model_name=model_name)
-    model.eval()
-    model = model.to(torch.device(device))
-
-    for idx, chunk in enumerate(chunks):
-        chunk_path = str(chunk["path"])
-        offset_sec = float(chunk.get("original_start_sec", 0.0))
+    def _run_on_device(device: str) -> list[dict[str, Any]]:
         if progress_callback:
-            pct = 0.3 + 0.65 * (idx / max(1, len(chunks)))
-            progress_callback(pct, f"Diarizing chunk {idx + 1}/{len(chunks)} with NeMo Sortformer...")
-        predicted = model.diarize(audio=[chunk_path], batch_size=1, num_workers=0, verbose=False)
-        lines = predicted[0] if predicted else []
-        raw_turns.extend(_parse_sortformer_output(lines, offset_sec))
+            progress_callback(0.15, f"Loading NeMo Sortformer model '{model_name}' on {device}...")
+        model = nemo_asr.models.SortformerEncLabelModel.from_pretrained(
+            model_name=model_name,
+            map_location=torch.device(device),
+        )
+        turns_out: list[dict[str, Any]] = []
+        try:
+            model.eval()
+            model = model.to(torch.device(device))
+
+            for idx, chunk in enumerate(chunks):
+                chunk_path = str(chunk["path"])
+                offset_sec = float(chunk.get("original_start_sec", 0.0))
+                if progress_callback:
+                    pct = 0.3 + 0.65 * (idx / max(1, len(chunks)))
+                    progress_callback(pct, f"Diarizing chunk {idx + 1}/{len(chunks)} with NeMo Sortformer ({device})...")
+                predicted = model.diarize(audio=[chunk_path], batch_size=1, num_workers=0, verbose=False)
+                lines = predicted[0] if predicted else []
+                turns_out.extend(_parse_sortformer_output(lines, offset_sec))
+        finally:
+            del model
+            _free_gpu()
+        return turns_out
+
+    primary_device = "cuda" if torch.cuda.is_available() else "cpu"
+    _free_gpu()
+    try:
+        raw_turns = _run_on_device(primary_device)
+    except RuntimeError as exc:
+        err_low = str(exc).lower()
+        is_cuda_issue = primary_device == "cuda" and (
+            "out of memory" in err_low or "cublas" in err_low or "cuda" in err_low
+        )
+        if not is_cuda_issue:
+            raise
+        _free_gpu()
+        if progress_callback:
+            progress_callback(0.2, "GPU memory full — retrying NeMo Sortformer diarization on CPU...")
+        raw_turns = _run_on_device("cpu")
 
     normalized = _normalize_nemo_speaker_map(raw_turns, expected_speakers=num_speakers)
     if progress_callback:

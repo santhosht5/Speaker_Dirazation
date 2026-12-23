@@ -59,7 +59,7 @@ WORKFLOW_STEPS = [
     ("step5", "5. Whisper + NeMo"),
     ("step6", "6. Review & Correct"),
     ("step7", "7. Verify Ground Truth"),
-    ("step8", "8. cpWER Evaluation"),
+    ("step8", "8. Evaluate (cpWER/DER/JER)"),
     ("step9", "9. Save & Export"),
 ]
 

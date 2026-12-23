@@ -18,6 +18,9 @@ from src.storage import (
     save_corrected_segments,
     save_ground_truth,
     save_project_state,
+    segments_to_csv_str,
+    segments_to_json_str,
+    segments_to_rttm_str,
     utc_now_iso,
 )
 from src.ui.components import render_audacity_timeline_player, render_step_header
@@ -242,5 +245,30 @@ def render_step7(project: ProjectState | None) -> ProjectState | None:
     if project.gt_approved:
         locked_gt = load_ground_truth(project.project_id)
         st.info(f"Ground Truth is **APPROVED** ({len(locked_gt)} segments, approved at {project.gt_approved_at}).")
+        g1, g2, g3 = st.columns(3)
+        g1.download_button(
+            "Download GT JSON",
+            data=segments_to_json_str(locked_gt),
+            file_name=f"{project.project_name}_ground_truth.json",
+            mime="application/json",
+            use_container_width=True,
+            key=f"s7_dl_json_{project.project_id}",
+        )
+        g2.download_button(
+            "Download GT CSV",
+            data=segments_to_csv_str(locked_gt),
+            file_name=f"{project.project_name}_ground_truth.csv",
+            mime="text/csv",
+            use_container_width=True,
+            key=f"s7_dl_csv_{project.project_id}",
+        )
+        g3.download_button(
+            "Download GT RTTM",
+            data=segments_to_rttm_str(locked_gt, uri=project.project_name),
+            file_name=f"{project.project_name}_ground_truth.rttm",
+            mime="text/plain",
+            use_container_width=True,
+            key=f"s7_dl_rttm_{project.project_id}",
+        )
 
     return project

@@ -84,3 +84,38 @@ def test_diarize_with_nemo_uses_sortformer_only():
     sig = inspect.signature(diarize_with_nemo)
     assert "backend" not in sig.parameters
     assert sig.parameters["model_name"].default == "nvidia/diar_streaming_sortformer_4spk-v2.1"
+
+
+def test_pipeline_worker_reports_non_empty_error_for_blank_exception(tmp_path, monkeypatch):
+    """Empty-str exceptions like MemoryError() must still produce a clear message."""
+    import json
+    from src import pipeline_worker
+
+    payload_file = tmp_path / "payload.json"
+    output_file = tmp_path / "output.json"
+    payload_file.write_text(json.dumps({"preprocess_info": {}}), encoding="utf-8")
+
+    def _boom(*_args, **_kwargs):
+        raise MemoryError()
+
+    monkeypatch.setattr(pipeline_worker, "_run_stage_task", _boom)
+    exit_code = pipeline_worker.main(["whisper", str(payload_file), str(output_file)])
+    assert exit_code == 1
+    data = json.loads(output_file.read_text(encoding="utf-8"))
+    assert data["error_type"] == "MemoryError"
+    assert data["error_message"] == "MemoryError()"
+
+
+def test_run_stage_in_subprocess_surfaces_worker_errors():
+    """Subprocess failures must surface non-empty error diagnostics."""
+    from src.pipeline_worker import run_stage_in_subprocess
+
+    prep = PreprocessInfo(
+        source_audio_path="a.wav",
+        processed_wav_path="b.wav",
+        sample_rate=16000,
+        channels_original=1,
+        stereo_mode="mono",
+    )
+    with pytest.raises(RuntimeError, match="Unsupported pipeline worker task"):
+        run_stage_in_subprocess("invalid_task", {"preprocess_info": prep.to_dict()})

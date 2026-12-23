@@ -1,4 +1,4 @@
-"""Step 8 UI: cpWER Evaluation (Concatenated minimum-Permutation Word Error Rate)."""
+"""Step 8 UI: Model Evaluation (cpWER, DER, and JER)."""
 
 from __future__ import annotations
 
@@ -8,13 +8,14 @@ import json
 import streamlit as st
 
 from src.config import STATUS_COMPLETED
-from src.evaluation import compute_cpwer
+from src.evaluation import compute_all_metrics
 from src.models import ProjectState
 from src.storage import (
     ensure_project_dirs,
     import_external_ground_truth,
     load_evaluation_result,
     load_ground_truth,
+    load_json,
     load_segments_json,
     save_evaluation_result,
     save_project_state,
@@ -58,19 +59,20 @@ def render_step8(project: ProjectState | None) -> ProjectState | None:
         return project
 
     render_step_header(
-        "Step 8 – Model Evaluation (cpWER)",
+        "Step 8 – Model Evaluation (cpWER, DER & JER)",
         project.step_statuses["step8"],
-        "Evaluates the raw Whisper + NeMo model output against verified Ground Truth (or an uploaded external Ground Truth) using cpWER.",
+        "Evaluates raw Whisper + NVIDIA NeMo output against verified Ground Truth using cpWER, DER, and JER.",
     )
 
-    with st.expander("Upload External Ground Truth Directly for Evaluation (.json / .csv / .txt)", expanded=not project.gt_approved):
+    with st.expander("Upload External Ground Truth Directly for Evaluation (.json / .csv / .txt / .rttm)", expanded=not project.gt_approved):
         st.caption(
-            "Upload a verified Ground Truth file from outside (Audacity `.txt`, `.json`, or `.csv`). "
-            "It is saved inside this project's `ground_truth/` folder."
+            "Upload a verified Ground Truth file from outside (`.json`, `.csv`, Audacity `.txt`, or `.rttm`). "
+            "`.json`/`.csv`/`.txt` evaluate all 3 metrics (cpWER, DER, JER); `.rttm` evaluates DER & JER. "
+            "Saved inside this project's `ground_truth/` folder."
         )
         ext_gt = st.file_uploader(
-            "Choose external Ground Truth (.json, .csv, .txt)",
-            type=["json", "csv", "txt"],
+            "Choose external Ground Truth (.json, .csv, .txt, .rttm)",
+            type=["json", "csv", "txt", "rttm"],
             key=f"step8_gt_upload_{project.project_id}",
         )
         if ext_gt is not None:
@@ -104,34 +106,94 @@ def render_step8(project: ProjectState | None) -> ProjectState | None:
 
     gt_segments = load_ground_truth(project.project_id)
     hyp_segments = load_segments_json(hyp_path)
+    nemo_turns = load_json(dirs["model_output"] / "nemo_turns.json") or []
 
-    if st.button("Calculate cpWER", type="primary"):
-        eval_res = compute_cpwer(gt_segments, hyp_segments)
+    opt1, opt2 = st.columns(2)
+    with opt1:
+        collar_sec = st.selectbox(
+            "DER / JER Boundary Collar",
+            options=[0.0, 0.25],
+            index=0,
+            format_func=lambda v: "0.00s (Strict — no forgiveness collar)" if v == 0.0 else "0.25s (Standard diarization tolerance)",
+            key=f"s8_collar_{project.project_id}",
+        )
+    with opt2:
+        include_overlap = st.checkbox(
+            "Include overlapping speech in DER & JER",
+            value=True,
+            key=f"s8_ov_{project.project_id}",
+        )
+
+    if st.button("Calculate cpWER, DER & JER", type="primary"):
+        eval_res = compute_all_metrics(
+            gt_segments,
+            hyp_segments,
+            diarization_turns=nemo_turns if isinstance(nemo_turns, list) and nemo_turns else None,
+            collar=float(collar_sec),
+            skip_overlap=not bool(include_overlap),
+        )
         save_evaluation_result(project.project_id, eval_res)
         project.step_statuses["step8"] = STATUS_COMPLETED
         save_project_state(project)
-        st.success("cpWER evaluation computed and saved.")
+        st.success("cpWER, DER, and JER evaluation computed and saved.")
         st.rerun()
 
     eval_res = load_evaluation_result(project.project_id)
     if not eval_res:
-        st.info("Click **Calculate cpWER** above to evaluate the model output.")
+        st.info("Click **Calculate cpWER, DER & JER** above to evaluate the model output.")
         return project
 
-    c1, c2, c3, c4, c5 = st.columns(5)
-    c1.metric("Final cpWER", f"{eval_res['cpwer_percent']:.2f}%")
-    c2.metric("Reference Words", eval_res["total_ref_words"])
-    c3.metric("Substitutions", eval_res["substitutions"])
-    c4.metric("Deletions (Missed)", eval_res["deletions"])
-    c5.metric("Insertions (Extra)", eval_res["insertions"])
+    cpwer_avail = eval_res.get("cpwer_available", eval_res.get("cpwer_percent") is not None)
+    der_jer = eval_res.get("der_jer")
+
+    h1, h2, h3, h4, h5 = st.columns(5)
+    h1.metric("cpWER", f"{eval_res['cpwer_percent']:.2f}%" if cpwer_avail and eval_res.get("cpwer_percent") is not None else "N/A (RTTM)")
+    h2.metric("DER", f"{der_jer['der_percent']:.2f}%" if der_jer else "Recalculate")
+    h3.metric("JER", f"{der_jer['jer_percent']:.2f}%" if der_jer else "Recalculate")
+    h4.metric("Reference Words", eval_res.get("total_ref_words", 0))
+    h5.metric("Ref Active Speech", f"{der_jer['total_speech_sec']:.2f}s" if der_jer else "—")
 
     st.download_button(
-        "Download cpWER Evaluation JSON",
+        "Download Evaluation Report JSON (cpWER + DER + JER)",
         data=json.dumps(eval_res, indent=2, ensure_ascii=False),
-        file_name=f"{project.project_name}_cpwer_evaluation.json",
+        file_name=f"{project.project_name}_evaluation.json",
         mime="application/json",
         key=f"s8_dl_eval_{project.project_id}",
     )
+
+    if der_jer:
+        st.markdown("#### Diarization Time Metrics (DER & JER)")
+        st.caption(
+            f"Evaluated against `{eval_res.get('diarization_hyp_source', 'nemo_turns.json')}` "
+            f"(Collar: `{der_jer['collar_sec']:.2f}s`, Overlaps: `{'Excluded' if der_jer['skip_overlap'] else 'Included'}`)."
+        )
+        tot_s = float(der_jer.get("total_speech_sec", 0.0) or 0.0)
+        fa_pct = der_jer.get("false_alarm_percent", (der_jer["false_alarm_sec"] / tot_s * 100.0) if tot_s > 0 else 0.0)
+        miss_pct = der_jer.get("missed_speech_percent", (der_jer["missed_speech_sec"] / tot_s * 100.0) if tot_s > 0 else 0.0)
+        conf_pct = der_jer.get("confusion_percent", (der_jer["confusion_sec"] / tot_s * 100.0) if tot_s > 0 else 0.0)
+
+        st.markdown("**3 Separate DER Components (% of Reference Speech & Duration)**")
+        d1, d2, d3, d4, d5 = st.columns(5)
+        d1.metric("1. False Alarm", f"{fa_pct:.2f}%", delta=f"{der_jer['false_alarm_sec']:.2f}s", delta_color="off")
+        d2.metric("2. Missed Speech", f"{miss_pct:.2f}%", delta=f"{der_jer['missed_speech_sec']:.2f}s", delta_color="off")
+        d3.metric("3. Wrong Speaker / Confusion", f"{conf_pct:.2f}%", delta=f"{der_jer['confusion_sec']:.2f}s", delta_color="off")
+        dj_0 = eval_res.get("der_jer_collar_0")
+        dj_025 = eval_res.get("der_jer_collar_025")
+        d4.metric("DER / JER (0.00s)", f"{dj_0['der_percent']:.2f}% / {dj_0['jer_percent']:.2f}%" if dj_0 else "—")
+        d5.metric("DER / JER (0.25s)", f"{dj_025['der_percent']:.2f}% / {dj_025['jer_percent']:.2f}%" if dj_025 else "—")
+    else:
+        st.info("Saved report only contains legacy cpWER fields. Click **Calculate cpWER, DER & JER** above to compute DER and JER.")
+
+    st.divider()
+    if not cpwer_avail:
+        st.info("cpWER was skipped because the uploaded `.rttm` Ground Truth has speaker timestamps only (no transcript words). Upload `.json`, `.csv`, or `.txt` to compute all 3 metrics.")
+        return project
+
+    c1, c2, c3, c4 = st.columns(4)
+    c1.metric("Final cpWER", f"{eval_res['cpwer_percent']:.2f}%")
+    c2.metric("Substitutions (S)", eval_res["substitutions"])
+    c3.metric("Deletions / Missed (D)", eval_res["deletions"])
+    c4.metric("Insertions (I)", eval_res["insertions"])
 
     st.markdown("#### Optimal Speaker Permutation Mapping")
     st.write(eval_res.get("best_speaker_mapping", {}))

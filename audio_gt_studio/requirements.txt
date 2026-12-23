@@ -13,9 +13,11 @@ imageio-ffmpeg>=0.5.1
 # Voice Activity Detection (Step 2 & Step 4)
 silero-vad>=5.1
 
-# Speech Transcription & Speaker Diarization (Step 5)
+# Speech Transcription, Speaker Diarization & Evaluation (Step 5 & Step 8)
 openai-whisper>=20231117
 nemo_toolkit[asr]>=2.0.0
+pyannote.core>=5.0.0
+pyannote.metrics>=3.2.0
 
 # Optional Audio Quality & Enhancement Models (Step 2 & Step 3)
 # Note: If not installed, the app clearly reports them as missing and never fakes results.

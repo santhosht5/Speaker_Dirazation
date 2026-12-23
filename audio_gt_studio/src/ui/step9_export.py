@@ -23,6 +23,7 @@ from src.storage import (
     save_project_state,
     segments_to_csv_str,
     segments_to_json_str,
+    segments_to_rttm_str,
 )
 from src.ui.components import render_step_header
 
@@ -146,21 +147,28 @@ def render_step9(project: ProjectState | None) -> ProjectState | None:
                 mime="text/csv",
                 use_container_width=True,
             )
+            st.download_button(
+                "Download Ground Truth RTTM",
+                data=segments_to_rttm_str(gt_segments, uri=project.project_name),
+                file_name=f"{project.project_name}_ground_truth.rttm",
+                mime="text/plain",
+                use_container_width=True,
+            )
         else:
             st.info("Approve or upload Ground Truth in Step 7/8 to unlock GT exports.")
 
     with col3:
-        st.markdown("#### cpWER Evaluation")
+        st.markdown("#### Evaluation (cpWER, DER, JER)")
         if eval_res:
             st.download_button(
-                "Download cpWER Report JSON",
+                "Download Evaluation JSON",
                 data=json.dumps(eval_res, indent=2, ensure_ascii=False),
-                file_name=f"{project.project_name}_cpwer_evaluation.json",
+                file_name=f"{project.project_name}_evaluation.json",
                 mime="application/json",
                 use_container_width=True,
             )
         else:
-            st.info("Run cpWER in Step 8 to export evaluation results.")
+            st.info("Run evaluation in Step 8 to export results.")
 
     st.divider()
     st.markdown("### Complete Project & Save All Sources")

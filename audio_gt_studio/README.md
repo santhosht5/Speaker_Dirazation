@@ -1,6 +1,6 @@
 # Two-Speaker Audio Transcription, Diarization & Ground Truth Studio
 
-A modular **Streamlit** web application (`audio_gt_studio`) for end-to-end two-speaker audio inspection, preprocessing, speech-to-text transcription (**OpenAI Whisper**), speaker diarization (**NVIDIA NeMo**), Audacity-style timeline review/correction, Ground Truth verification, and **cpWER** (Concatenated minimum-Permutation Word Error Rate) evaluation.
+A modular **Streamlit** web application (`audio_gt_studio`) for end-to-end two-speaker audio inspection, preprocessing, speech-to-text transcription (**OpenAI Whisper**), speaker diarization (**NVIDIA NeMo Sortformer**), Audacity-style timeline review/correction, Ground Truth verification, and evaluation with **cpWER**, **DER**, and **JER**.
 
 ---
 
@@ -28,10 +28,10 @@ Step 6: Review & Correct (Audacity-Inspired Timeline)
    │  (Segment playback, text correction, Speaker 1/2 assignment, split/merge, overlap flags)
    ▼
 Step 7: Verify Ground Truth
-   │  (Validation checks + upload external .json/.csv/.txt GT or lock verified segments into ground_truth/)
+   │  (Validation checks + upload external .json/.csv/.txt/.rttm GT or lock GT JSON/CSV/RTTM)
    ▼
-Step 8: cpWER Evaluation
-   │  (Permutation-invariant Levenshtein WER per speaker: S, D, I, and cpWER %)
+Step 8: Model Evaluation (cpWER, DER & JER)
+   │  (cpWER per-speaker word alignment + DER & JER time-interval evaluation via pyannote.metrics)
    ▼
 Step 9: Save & Export
       (Separate downloads for raw model output, corrected draft, verified GT, cpWER report, and full ZIP archive)
@@ -53,12 +53,10 @@ Step 9: Save & Export
    - **Overlapping Speech Preservation**: True overlapping speech intervals are preserved separately with their own start/end timestamps and speaker labels (`detect_overlapping_segments`) instead of forcing sequential non-overlapping boundaries.
 7. **Verify Ground Truth ([`src/ui/step7_ground_truth.py`](src/ui/step7_ground_truth.py), [`src/storage.py`](src/storage.py))**:
    - Checks that all segments have valid timestamps, non-empty text, assigned speakers (`Speaker 1` or `Speaker 2`), and reviewed overlaps (`validate_ground_truth_segments`).
-   - Supports importing external Ground Truth files (`.json`, `.csv`, or Audacity label `.txt`) via `parse_uploaded_ground_truth`.
-8. **cpWER Evaluation ([`src/evaluation.py`](src/evaluation.py), [`src/ui/step8_evaluation.py`](src/ui/step8_evaluation.py))**:
-   - Concatenates normalized words (`normalize_text`) chronologically per speaker for Reference (Ground Truth) and Hypothesis (raw `combined_segments.json`).
-   - Evaluates all valid speaker label permutations (`itertools.permutations`) using Levenshtein word alignment (`levenshtein_alignment`) and selects the permutation with the lowest total edit distance (`S + D + I`):
-     $$\text{cpWER} = \frac{S + D + I}{N_{\text{ref}}}$$
-   - Reports overall `cpWER %`, speaker-wise WER breakdown (`S`, `D`, `I`), optimal speaker permutation mapping, and word-level diff HTML (no DER or timestamp-based mismatch diagnostics).
+   - Saves locked Ground Truth in `.json`, `.csv`, and `.rttm` formats, and supports importing external Ground Truth files (`.json`, `.csv`, Audacity `.txt`, or `.rttm`) via `parse_uploaded_ground_truth`.
+8. **Model Evaluation — cpWER, DER & JER ([`src/evaluation.py`](src/evaluation.py), [`src/ui/step8_evaluation.py`](src/ui/step8_evaluation.py))**:
+   - **cpWER**: Concatenates normalized words (`normalize_text`) chronologically per speaker, evaluates all speaker permutations (`itertools.permutations`) with Levenshtein alignment (`levenshtein_alignment`), and computes $\text{cpWER} = \frac{S + D + I}{N_{\text{ref}}}$.
+   - **DER & JER**: Uses `pyannote.metrics` (`DiarizationErrorRate` & `JaccardErrorRate`) against `nemo_turns.json` (falling back to `combined_segments.json`) with configurable boundary collar (`0.00s` strict or `0.25s` standard) and overlap inclusion, reporting Confusion, Missed Speech, and False Alarm durations.
 9. **Save & Export ([`src/ui/step9_export.py`](src/ui/step9_export.py))**: Exports JSON/CSV files individually or packages the entire project (audio, outputs, Ground Truth, evaluation) into a downloadable `.zip` archive (`build_project_zip_bytes`).
 
 ---
@@ -84,7 +82,7 @@ audio_gt_studio/
 │   ├── transcription.py     # OpenAI Whisper transcription with word timestamps
 │   ├── diarization.py       # NVIDIA NeMo Sortformer diarization + Whisper/NeMo alignment
 │   ├── correction.py        # Segment edit/split/merge, overlap detection, GT validation
-│   ├── evaluation.py        # Permutation-invariant Levenshtein cpWER evaluator
+│   ├── evaluation.py        # cpWER, DER, and JER evaluation engine
 │   └── ui/                  # Step 1–9 Streamlit UI modules & timeline player component
 └── tests/                   # Automated unit & integration tests (pytest)
 ```

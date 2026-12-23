@@ -1,0 +1,1523 @@
+{
+  "audio_file": "D:\\Speaker_Dirization\\two_speaker_audio\\audio_04.wav",
+  "duration_sec": 720.0,
+  "speakers": {
+    "Speaker 1": "Kanwaljit Singh",
+    "Speaker 2": "Rohin Dharmakumar (Host)"
+  },
+  "notes": "Unified silence-excluded Ground Truth supporting cpWER, DER, and JER. Pauses >0.25s excluded via Silero VAD and word gaps; true overlaps preserved separately.",
+  "segments": [
+    {
+      "segment_id": "gt_0001",
+      "start": 0.0,
+      "end": 8.18,
+      "speaker": "Speaker 1",
+      "text": "by my overall head of India and my marketing head from Hong Kong was saying we don't want you to sell chips.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0002",
+      "start": 9.4,
+      "end": 12.18,
+      "speaker": "Speaker 1",
+      "text": "We have 100% share of the chip market.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0003",
+      "start": 12.72,
+      "end": 13.72,
+      "speaker": "Speaker 1",
+      "text": "The market is zero.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0004",
+      "start": 14.8,
+      "end": 18.34,
+      "speaker": "Speaker 1",
+      "text": "So we want you to build the market for computers in India.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0005",
+      "start": 19.32,
+      "end": 20.46,
+      "speaker": "Speaker 1",
+      "text": "So that was my brief.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0006",
+      "start": 21.2,
+      "end": 23.44,
+      "speaker": "Speaker 1",
+      "text": "And that again went back to distribution,",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0007",
+      "start": 23.92,
+      "end": 26.64,
+      "speaker": "Speaker 1",
+      "text": "that went back to marketing, the Intel inside program,",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0008",
+      "start": 27.06,
+      "end": 34.52,
+      "speaker": "Speaker 1",
+      "text": "the bunny people we had from Pentium, so we built a brand of how computing can be fun,",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0009",
+      "start": 35.3,
+      "end": 35.48,
+      "speaker": "Speaker 1",
+      "text": "but",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0010",
+      "start": 36.0,
+      "end": 38.52,
+      "speaker": "Speaker 1",
+      "text": "with Intel inside as the Trojan horse.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0011",
+      "start": 39.4,
+      "end": 51.6,
+      "speaker": "Speaker 1",
+      "text": "So that again became in fact, I use that example with a lot of my companies where you have great product where I say listen, think of Intel inside how you can bring the beauty of what is inside the package out.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0012",
+      "start": 52.3,
+      "end": 53.88,
+      "speaker": "Speaker 1",
+      "text": "And that really worked really hard.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0013",
+      "start": 54.4,
+      "end": 54.68,
+      "speaker": "Speaker 1",
+      "text": "So",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0014",
+      "start": 55.3,
+      "end": 70.3,
+      "speaker": "Speaker 1",
+      "text": "short answer is that, certainly in the Hindustan Lever informed a lot of my personal love for it. And which is why like I said in the beginning, I tried doing some of this during my Helion stint also saying maybe there is an opportunity to",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0015",
+      "start": 71.6,
+      "end": 73.32,
+      "speaker": "Speaker 1",
+      "text": "build something consumer first,",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0016",
+      "start": 73.84,
+      "end": 80.3,
+      "speaker": "Speaker 1",
+      "text": "but it required a separate focus, required a separate DNA. So I think finally Fireside happened.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0017",
+      "start": 81.4,
+      "end": 86.48,
+      "speaker": "Speaker 2",
+      "text": "While at Helion you invested in a beauty salon chain. YLG, [unintelligible]",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0018",
+      "start": 86.92,
+      "end": 91.4,
+      "speaker": "Speaker 1",
+      "text": "iD Fresh, Paper Boat was my personal investment.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0019",
+      "start": 91.8,
+      "end": 95.08,
+      "speaker": "Speaker 1",
+      "text": "In fact, we decided not to invest from Helion.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0020",
+      "start": 95.46,
+      "end": 99.64,
+      "speaker": "Speaker 1",
+      "text": "So I said I'm putting my own money because I had known Neeraj for a long time.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0021",
+      "start": 101.3,
+      "end": 102.8,
+      "speaker": "Speaker 2",
+      "text": "What was the Paper",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0022",
+      "start": 103.36,
+      "end": 105.1,
+      "speaker": "Speaker 2",
+      "text": "Boat conviction that you saw back then?",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0023",
+      "start": 106.34,
+      "end": 107.0,
+      "speaker": "Speaker 1",
+      "text": "You know, honestly,",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0024",
+      "start": 107.26,
+      "end": 108.0,
+      "speaker": "Speaker 2",
+      "text": "and what is it today?",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0025",
+      "start": 108.8,
+      "end": 109.86,
+      "speaker": "Speaker 1",
+      "text": "For Paper Boat or generally?",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0026",
+      "start": 109.86,
+      "end": 110.64,
+      "speaker": "Speaker 2",
+      "text": "For Paper Boat.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0027",
+      "start": 110.44,
+      "end": 112.02,
+      "speaker": "Speaker 1",
+      "text": "See, I think the",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0028",
+      "start": 112.7,
+      "end": 116.16,
+      "speaker": "Speaker 1",
+      "text": "major conviction was always the founder.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0029",
+      "start": 116.56,
+      "end": 123.6,
+      "speaker": "Speaker 1",
+      "text": "And I think that remains today as well. I mean, I would find a good founder who has an idea because the interesting thing is, and you'll probably remember this Rohin,",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0030",
+      "start": 124.3,
+      "end": 128.78,
+      "speaker": "Speaker 1",
+      "text": "Paper Boat didn't start out as Paper Boat. It started out with an energy drink called Tzinga.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0031",
+      "start": 129.7,
+      "end": 135.12,
+      "speaker": "Speaker 1",
+      "text": "And I can take hundreds of examples where the first attempt by a founder may not have worked.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0032",
+      "start": 136.0,
+      "end": 137.9,
+      "speaker": "Speaker 1",
+      "text": "But the beauty is that if",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0033",
+      "start": 138.34,
+      "end": 139.3,
+      "speaker": "Speaker 1",
+      "text": "you're backing a",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0034",
+      "start": 139.88,
+      "end": 140.58,
+      "speaker": "Speaker 1",
+      "text": "great founder,",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0035",
+      "start": 140.98,
+      "end": 148.12,
+      "speaker": "Speaker 1",
+      "text": "first principle thinker, you know, brings in a lot of, I would say positive qualities of what a good founder should be.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0036",
+      "start": 149.2,
+      "end": 156.08,
+      "speaker": "Speaker 1",
+      "text": "I think they find their way. It's a hard journey and entrepreneurship is always that's why I have deep respect for founders.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0037",
+      "start": 157.0,
+      "end": 157.18,
+      "speaker": "Speaker 1",
+      "text": "But",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0038",
+      "start": 157.7,
+      "end": 169.78,
+      "speaker": "Speaker 1",
+      "text": "I would always do founder first. So Paper Boat, the conviction was that there was a alternate world out there, which was, which would be outside of the sodas. And it could be something very different in terms of consumption patterns.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0039",
+      "start": 170.8,
+      "end": 171.38,
+      "speaker": "Speaker 1",
+      "text": "And honestly,",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0040",
+      "start": 171.82,
+      "end": 178.24,
+      "speaker": "Speaker 1",
+      "text": "the, the penny fell into place with Paper Boat, because you were talking about both",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0041",
+      "start": 178.82,
+      "end": 185.0,
+      "speaker": "Speaker 1",
+      "text": "healthier drinks, because these were all fruit based, and you are aligning them to culture.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0042",
+      "start": 185.7,
+      "end": 195.6,
+      "speaker": "Speaker 1",
+      "text": "So the story of Paper Boat and the kind of products they launched and so on. So today, I think he has found is very strong, let's say a product market fit in",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0043",
+      "start": 196.26,
+      "end": 200.64,
+      "speaker": "Speaker 1",
+      "text": "the fact that he is able to now offer you both the same",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0044",
+      "start": 201.4,
+      "end": 203.4,
+      "speaker": "Speaker 1",
+      "text": "story of Paper Boat at",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0045",
+      "start": 204.12,
+      "end": 207.3,
+      "speaker": "Speaker 1",
+      "text": "the lower point where the large market is through swing and",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0046",
+      "start": 208.16,
+      "end": 214.62,
+      "speaker": "Speaker 1",
+      "text": "going up the ladder through products like the zero calorie launches and, you know, again bringing in more exotic flavor, etc.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0047",
+      "start": 215.06,
+      "end": 216.58,
+      "speaker": "Speaker 1",
+      "text": "So I think the company is doing really well.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0048",
+      "start": 218.0,
+      "end": 218.24,
+      "speaker": "Speaker 2",
+      "text": "Interesting.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0049",
+      "start": 222.9,
+      "end": 224.1,
+      "speaker": "Speaker 2",
+      "text": "What's your, I mean,",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0050",
+      "start": 224.5,
+      "end": 228.32,
+      "speaker": "Speaker 2",
+      "text": "normally when it's a founder, they typically have, let's say,",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0051",
+      "start": 228.78,
+      "end": 231.9,
+      "speaker": "Speaker 2",
+      "text": "a CEO title. Now, I understand formally your",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0052",
+      "start": 232.38,
+      "end": 233.94,
+      "speaker": "Speaker 2",
+      "text": "title will not be CEO,",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0053",
+      "start": 234.44,
+      "end": 234.56,
+      "speaker": "Speaker 2",
+      "text": "right?",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0054",
+      "start": 234.98,
+      "end": 235.58,
+      "speaker": "Speaker 2",
+      "text": "What would it be?",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0055",
+      "start": 235.78,
+      "end": 238.58,
+      "speaker": "Speaker 1",
+      "text": "Like, you know, my title, managing partner, managing partner.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0056",
+      "start": 237.84,
+      "end": 238.6,
+      "speaker": "Speaker 2",
+      "text": "Managing partner.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0057",
+      "start": 238.88,
+      "end": 244.44,
+      "speaker": "Speaker 2",
+      "text": "But effectively, if I were to kind of look at you as a founder of Fireside ventures,",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0058",
+      "start": 245.1,
+      "end": 256.08,
+      "speaker": "Speaker 2",
+      "text": "it is closest to a CEO, right? Like in the sense, right? So what is it that you add most value to Fireside ventures as its CEO? This is a question that I ask almost all founders.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0059",
+      "start": 256.42,
+      "end": 257.04,
+      "speaker": "Speaker 1",
+      "text": "A great question.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0060",
+      "start": 257.62,
+      "end": 260.02,
+      "speaker": "Speaker 1",
+      "text": "So it's not a static answer.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0061",
+      "start": 260.84,
+      "end": 262.58,
+      "speaker": "Speaker 1",
+      "text": "I would say the first",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0062",
+      "start": 263.7,
+      "end": 264.18,
+      "speaker": "Speaker 1",
+      "text": "five years,",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0063",
+      "start": 264.74,
+      "end": 267.3,
+      "speaker": "Speaker 1",
+      "text": "so let's say 10 years roughly, so I'm breaking it up,",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0064",
+      "start": 268.1,
+      "end": 268.92,
+      "speaker": "Speaker 1",
+      "text": "was really about",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0065",
+      "start": 269.5,
+      "end": 270.1,
+      "speaker": "Speaker 1",
+      "text": "defining",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0066",
+      "start": 270.56,
+      "end": 272.64,
+      "speaker": "Speaker 1",
+      "text": "the overall philosophy,",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0067",
+      "start": 273.14,
+      "end": 274.46,
+      "speaker": "Speaker 1",
+      "text": "defining the culture.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0068",
+      "start": 275.08,
+      "end": 279.32,
+      "speaker": "Speaker 1",
+      "text": "If I may digress, I want to talk about that and we can do it now. We can do it later.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0069",
+      "start": 279.62,
+      "end": 280.0,
+      "speaker": "Speaker 2",
+      "text": "No, please.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0070",
+      "start": 280.48,
+      "end": 281.2,
+      "speaker": "Speaker 1",
+      "text": "So I",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0071",
+      "start": 281.96,
+      "end": 284.5,
+      "speaker": "Speaker 1",
+      "text": "have always believed that three",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0072",
+      "start": 285.7,
+      "end": 286.92,
+      "speaker": "Speaker 1",
+      "text": "core foundation",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0073",
+      "start": 288.0,
+      "end": 294.58,
+      "speaker": "Speaker 1",
+      "text": "principles define how I want to build Fireside. And like I said, the intent here is great performance,",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0074",
+      "start": 295.18,
+      "end": 297.1,
+      "speaker": "Speaker 1",
+      "text": "great return to stakeholders and",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0075",
+      "start": 298.08,
+      "end": 301.24,
+      "speaker": "Speaker 1",
+      "text": "great legacy of who Fireside is and what we can become.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0076",
+      "start": 302.72,
+      "end": 304.54,
+      "speaker": "Speaker 1",
+      "text": "And these are, and we actually call this",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0077",
+      "start": 305.3,
+      "end": 306.54,
+      "speaker": "Speaker 1",
+      "text": "overall overarching",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0078",
+      "start": 307.2,
+      "end": 309.5,
+      "speaker": "Speaker 1",
+      "text": "belief or philosophy as value of good.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0079",
+      "start": 310.9,
+      "end": 312.88,
+      "speaker": "Speaker 1",
+      "text": "And these three principles are founder first.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0080",
+      "start": 313.7,
+      "end": 316.22,
+      "speaker": "Speaker 1",
+      "text": "And how do we manifest that and all that I've talked about?",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0081",
+      "start": 316.9,
+      "end": 317.76,
+      "speaker": "Speaker 1",
+      "text": "It's planet first.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0082",
+      "start": 318.64,
+      "end": 326.94,
+      "speaker": "Speaker 2",
+      "text": "So everything notice you mentioned ESG in one of your CEO, and I was like, what's a VC in 2026 doing talking about ESG?",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0083",
+      "start": 327.0,
+      "end": 331.2,
+      "speaker": "Speaker 1",
+      "text": "I have a very senior person who is a full-time part of my team.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0084",
+      "start": 332.78,
+      "end": 337.44,
+      "speaker": "Speaker 1",
+      "text": "Again, the belief is the same that goodness is not a choice.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0085",
+      "start": 338.16,
+      "end": 344.96,
+      "speaker": "Speaker 1",
+      "text": "Goodness is the foundation of doing well. So in fact, we don't even say do good and do well. We say do good to do well.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0086",
+      "start": 345.9,
+      "end": 350.3,
+      "speaker": "Speaker 1",
+      "text": "So what does that mean? That means that we are very conscious about the kind of companies we invest in.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0087",
+      "start": 350.74,
+      "end": 354.68,
+      "speaker": "Speaker 1",
+      "text": "Are they harming or are they helping? And it can be environment,",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0088",
+      "start": 355.18,
+      "end": 357.3,
+      "speaker": "Speaker 1",
+      "text": "it can be society, it can be many things.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0089",
+      "start": 358.1,
+      "end": 361.0,
+      "speaker": "Speaker 1",
+      "text": "Second thing we do is can we move the needle towards",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0090",
+      "start": 361.94,
+      "end": 372.36,
+      "speaker": "Speaker 1",
+      "text": "better for you, not just products, but for the environment and for society. So to give you an example, we have active programs with our companies on how do we reduce",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0091",
+      "start": 372.9,
+      "end": 373.86,
+      "speaker": "Speaker 1",
+      "text": "packaging waste?",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0092",
+      "start": 374.28,
+      "end": 378.0,
+      "speaker": "Speaker 1",
+      "text": "How do we create more recycling capabilities with our companies?",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0093",
+      "start": 378.76,
+      "end": 386.96,
+      "speaker": "Speaker 1",
+      "text": "Now we are working with them on some material replacement from plastic to more natural decomposable one. Good news is there is a lot of innovation happening in this space.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0094",
+      "start": 387.54,
+      "end": 388.94,
+      "speaker": "Speaker 1",
+      "text": "So choices are becoming available.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0095",
+      "start": 389.46,
+      "end": 390.2,
+      "speaker": "Speaker 1",
+      "text": "So that's the",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0096",
+      "start": 390.66,
+      "end": 391.58,
+      "speaker": "Speaker 1",
+      "text": "second pillar.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0097",
+      "start": 392.1,
+      "end": 393.56,
+      "speaker": "Speaker 1",
+      "text": "So founder first, planet first.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0098",
+      "start": 394.18,
+      "end": 395.62,
+      "speaker": "Speaker 1",
+      "text": "And the third is One Fireside,",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0099",
+      "start": 396.3,
+      "end": 399.72,
+      "speaker": "Speaker 1",
+      "text": "which is I talked about the COE and how we are integrating everybody together.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0100",
+      "start": 400.06,
+      "end": 402.84,
+      "speaker": "Speaker 2",
+      "text": "What is one? I mean, how would you define One Fireside? It",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0101",
+      "start": 402.84,
+      "end": 403.5,
+      "speaker": "Speaker 1",
+      "text": "means that",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0102",
+      "start": 404.9,
+      "end": 405.56,
+      "speaker": "Speaker 1",
+      "text": "as a collective,",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0103",
+      "start": 406.04,
+      "end": 407.04,
+      "speaker": "Speaker 1",
+      "text": "we can create",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0104",
+      "start": 407.6,
+      "end": 411.6,
+      "speaker": "Speaker 1",
+      "text": "phenomenal value than as individuals and therefore no silos,",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0105",
+      "start": 412.0,
+      "end": 412.54,
+      "speaker": "Speaker 1",
+      "text": "no politics,",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0106",
+      "start": 413.3,
+      "end": 415.74,
+      "speaker": "Speaker 1",
+      "text": "everybody gets compensated for everyone's success.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0107",
+      "start": 416.4,
+      "end": 416.76,
+      "speaker": "Speaker 1",
+      "text": "And",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0108",
+      "start": 418.0,
+      "end": 423.76,
+      "speaker": "Speaker 1",
+      "text": "we work as many hands delivering great success to the founders and not necessarily that,",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0109",
+      "start": 424.2,
+      "end": 429.2,
+      "speaker": "Speaker 1",
+      "text": "you know, there's one hero person who's going to do all the heavy lifting because that's not even possible.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0110",
+      "start": 430.5,
+      "end": 434.68,
+      "speaker": "Speaker 1",
+      "text": "So now coming back to, you know, what is my role? My role was in",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0111",
+      "start": 435.6,
+      "end": 444.88,
+      "speaker": "Speaker 1",
+      "text": "ingraining this cultural aspect, building a team which believes in this. So there is a Fireside strategy piece, which is how do we help the founders, how do we build the business model.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0112",
+      "start": 445.6,
+      "end": 451.46,
+      "speaker": "Speaker 1",
+      "text": "So demonstrating that this model works and showing early success was very important because otherwise,",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0113",
+      "start": 451.86,
+      "end": 454.3,
+      "speaker": "Speaker 1",
+      "text": "you know, this could be a nice to do, but",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0114",
+      "start": 454.9,
+      "end": 457.9,
+      "speaker": "Speaker 1",
+      "text": "it's not a commercially successful venture. I think we have done both.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0115",
+      "start": 458.8,
+      "end": 459.08,
+      "speaker": "Speaker 1",
+      "text": "And",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0116",
+      "start": 459.5,
+      "end": 461.72,
+      "speaker": "Speaker 1",
+      "text": "creating a team which could deliver on that.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0117",
+      "start": 462.7,
+      "end": 466.6,
+      "speaker": "Speaker 1",
+      "text": "My last five years have been institutionalizing this.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0118",
+      "start": 467.5,
+      "end": 467.9,
+      "speaker": "Speaker 1",
+      "text": "So today,",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0119",
+      "start": 468.4,
+      "end": 472.64,
+      "speaker": "Speaker 1",
+      "text": "I have, you know, my partners have very specific roles.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0120",
+      "start": 473.08,
+      "end": 483.4,
+      "speaker": "Speaker 1",
+      "text": "Now they are running large parts of the business directly so that they have, you know, responsibility for delivering on specific items, whether it is sectoral, whether it is stage wise investing and so on and so forth.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0121",
+      "start": 484.0,
+      "end": 486.4,
+      "speaker": "Speaker 1",
+      "text": "So we have created this whole what we call how",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0122",
+      "start": 486.9,
+      "end": 491.28,
+      "speaker": "Speaker 1",
+      "text": "do you source, how do you build portfolio and how do you exit as a institutional",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0123",
+      "start": 491.72,
+      "end": 492.16,
+      "speaker": "Speaker 1",
+      "text": "framework.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0124",
+      "start": 493.04,
+      "end": 499.5,
+      "speaker": "Speaker 1",
+      "text": "So everything has a way of, you know, repeatability because in our business, and you may have heard this from many people before,",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0125",
+      "start": 499.98,
+      "end": 501.38,
+      "speaker": "Speaker 1",
+      "text": "it is an apprenticeship business.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0126",
+      "start": 501.94,
+      "end": 509.86,
+      "speaker": "Speaker 1",
+      "text": "You know, if I have learned something, it's not just about my ability to deliver, it's also my ability to train the next person and the next person and the next person.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0127",
+      "start": 510.3,
+      "end": 512.22,
+      "speaker": "Speaker 1",
+      "text": "So a lot of focus on that.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0128",
+      "start": 512.66,
+      "end": 516.8,
+      "speaker": "Speaker 1",
+      "text": "So my role today, if you ask me, looking backwards is",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0129",
+      "start": 517.4,
+      "end": 521.9,
+      "speaker": "Speaker 1",
+      "text": "about ensuring that we culturally we are like",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0130",
+      "start": 523.1,
+      "end": 528.16,
+      "speaker": "Speaker 1",
+      "text": "delivering on this value of good. So that's my KRA for myself and I have to rate myself on that.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0131",
+      "start": 528.8,
+      "end": 542.42,
+      "speaker": "Speaker 1",
+      "text": "It is about saying that to have a greater enough institutionalizing so that we can be confident that it was not a flash in the pan or our first fund did well, our second fund did well, but it can't be that you sit on that and, you know, the next 10 years don't matter.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0132",
+      "start": 543.3,
+      "end": 544.28,
+      "speaker": "Speaker 1",
+      "text": "And looking forward,",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0133",
+      "start": 544.64,
+      "end": 547.18,
+      "speaker": "Speaker 1",
+      "text": "a lot of the focus is on where do we go from here.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0134",
+      "start": 547.7,
+      "end": 551.68,
+      "speaker": "Speaker 1",
+      "text": "So both as an organization and as strategy, what is the future of Fireside.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0135",
+      "start": 552.1,
+      "end": 558.24,
+      "speaker": "Speaker 1",
+      "text": "So I'm taking on a far more stronger position in terms of my role being, you know,",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0136",
+      "start": 558.92,
+      "end": 559.22,
+      "speaker": "Speaker 1",
+      "text": "the",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0137",
+      "start": 559.9,
+      "end": 560.82,
+      "speaker": "Speaker 1",
+      "text": "driver of",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0138",
+      "start": 561.56,
+      "end": 562.6,
+      "speaker": "Speaker 1",
+      "text": "vision, strategy,",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0139",
+      "start": 562.98,
+      "end": 563.7,
+      "speaker": "Speaker 1",
+      "text": "culture and",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0140",
+      "start": 565.1,
+      "end": 574.32,
+      "speaker": "Speaker 1",
+      "text": "training my people to become more and more independent in doing things. So I'm very much here. I go to office at 9:30. I come home at 6:30.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0141",
+      "start": 574.78,
+      "end": 576.9,
+      "speaker": "Speaker 1",
+      "text": "But I am not sitting in every",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0142",
+      "start": 577.7,
+      "end": 579.38,
+      "speaker": "Speaker 1",
+      "text": "company presentation. I'm on the IC.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0143",
+      "start": 579.82,
+      "end": 581.0,
+      "speaker": "Speaker 1",
+      "text": "I'm involved with companies.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0144",
+      "start": 581.48,
+      "end": 582.4,
+      "speaker": "Speaker 1",
+      "text": "I take board seats.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0145",
+      "start": 583.06,
+      "end": 584.94,
+      "speaker": "Speaker 1",
+      "text": "But that initially when we started,",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0146",
+      "start": 585.3,
+      "end": 598.02,
+      "speaker": "Speaker 1",
+      "text": "literally it was me who was running the, you know, boards. Today I have a large team to do that. So the role has evolved much more into a more classic CEO role than operator role.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0147",
+      "start": 598.3,
+      "end": 602.12,
+      "speaker": "Speaker 2",
+      "text": "Kanwal, since you mentioned future and since we're talking about the role of CEOs,",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0148",
+      "start": 603.3,
+      "end": 605.9,
+      "speaker": "Speaker 2",
+      "text": "I'm very curious how you think about the",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0149",
+      "start": 606.54,
+      "end": 619.56,
+      "speaker": "Speaker 2",
+      "text": "future of like typically when I'm talking to founders and many founders like after that like you know let's there was this period in India when everyone was just raising money and everyone was only interested in the next round and the next valuation.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0150",
+      "start": 620.12,
+      "end": 623.98,
+      "speaker": "Speaker 2",
+      "text": "After that all founders now seem to have I want to make this business sustainable.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0151",
+      "start": 624.4,
+      "end": 629.16,
+      "speaker": "Speaker 2",
+      "text": "I wanted to be around 20 years from now, 50 years from now, I wanted to outlast me,",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0152",
+      "start": 629.52,
+      "end": 630.94,
+      "speaker": "Speaker 2",
+      "text": "I wanted to be a legacy.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0153",
+      "start": 631.58,
+      "end": 645.7,
+      "speaker": "Speaker 2",
+      "text": "What is that version for a fund because in some senses like you know you've gone through four funds like you said it's an apprenticeship business but also in the sense that it is like a it's",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0154",
+      "start": 646.28,
+      "end": 662.2,
+      "speaker": "Speaker 2",
+      "text": "like a birth and rebirth every so there is no you don't produce any goods right. You have a brand but that brand exists so that you can bring in capital from LPs, deploy it, return it so you're born and reborn so what is the and yet",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0155",
+      "start": 662.9,
+      "end": 665.6,
+      "speaker": "Speaker 2",
+      "text": "there are venture capital firms from the west that",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0156",
+      "start": 666.18,
+      "end": 674.5,
+      "speaker": "Speaker 2",
+      "text": "are you know many many decades old like what 50 years, 60 years old and all that. So when you think about the future of",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0157",
+      "start": 675.32,
+      "end": 677.1,
+      "speaker": "Speaker 2",
+      "text": "a venture capital fund what",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0158",
+      "start": 677.94,
+      "end": 678.86,
+      "speaker": "Speaker 2",
+      "text": "does that mean?",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0159",
+      "start": 680.5,
+      "end": 688.7,
+      "speaker": "Speaker 1",
+      "text": "So you know I'm calling it legacy we are calling it future but it's the same concept. I think the underlying philosophy of",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0160",
+      "start": 685.6,
+      "end": 686.32,
+      "speaker": "Speaker 2",
+      "text": "Yes, yes, it's the same.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0161",
+      "start": 689.54,
+      "end": 689.8,
+      "speaker": "Speaker 1",
+      "text": "who",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0162",
+      "start": 690.32,
+      "end": 690.84,
+      "speaker": "Speaker 1",
+      "text": "you are",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0163",
+      "start": 691.5,
+      "end": 700.0,
+      "speaker": "Speaker 1",
+      "text": "and I would put that to any business your business as well as any business saying that clarity of saying this is who we are this is what we stand for is",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0164",
+      "start": 700.64,
+      "end": 705.06,
+      "speaker": "Speaker 1",
+      "text": "critical whether you invest in X or Y or Z to me that is the next level.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0165",
+      "start": 705.7,
+      "end": 706.9,
+      "speaker": "Speaker 1",
+      "text": "So that is to",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0166",
+      "start": 707.28,
+      "end": 714.8,
+      "speaker": "Speaker 1",
+      "text": "me the future of Fireside saying can we be known for just that underlying philosophy of value of good",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0167",
+      "start": 715.5,
+      "end": 716.2,
+      "speaker": "Speaker 1",
+      "text": "therefore you",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0168",
+      "start": 716.6,
+      "end": 719.94,
+      "speaker": "Speaker 1",
+      "text": "know this is a firm which founders want to work with because that",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    }
+  ]
+}

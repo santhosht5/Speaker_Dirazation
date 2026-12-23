@@ -8,8 +8,9 @@ import streamlit as st
 
 from src.audio_utils import format_timestamp, slice_audio_to_wav_bytes
 from src.config import SPEAKER_COLORS, STATUS_COMPLETED
-from src.diarization import align_whisper_and_nemo, check_nemo_available, diarize_with_nemo
+from src.diarization import align_whisper_and_nemo, check_nemo_available
 from src.models import ProjectState, TranscriptSegment
+from src.pipeline_worker import run_stage_in_subprocess
 from src.storage import (
     ensure_project_dirs,
     load_json,
@@ -23,7 +24,6 @@ from src.storage import (
 from src.transcription import (
     MissingDependencyError,
     check_whisper_available,
-    transcribe_with_whisper,
 )
 from src.ui.components import render_step_header
 
@@ -79,10 +79,13 @@ def render_step5(project: ProjectState | None) -> ProjectState | None:
             def _w_cb(pct: float, msg: str) -> None:
                 progress_bar.progress(min(0.49, pct * 0.5), text=msg)
 
-            whisper_segs = transcribe_with_whisper(
-                project.preprocess_info,
-                model_name=whisper_model,
-                language=None if whisper_lang == "auto" else whisper_lang,
+            whisper_segs = run_stage_in_subprocess(
+                "whisper",
+                {
+                    "preprocess_info": project.preprocess_info.to_dict(),
+                    "model_name": whisper_model,
+                    "language": None if whisper_lang == "auto" else whisper_lang,
+                },
                 progress_callback=_w_cb,
             )
 
@@ -90,10 +93,13 @@ def render_step5(project: ProjectState | None) -> ProjectState | None:
                 progress_bar.progress(min(0.95, 0.5 + pct * 0.45), text=msg)
 
             nemo_model = "nvidia/diar_streaming_sortformer_4spk-v2.1"
-            nemo_turns = diarize_with_nemo(
-                project.preprocess_info,
-                model_name=nemo_model,
-                num_speakers=2,
+            nemo_turns = run_stage_in_subprocess(
+                "nemo",
+                {
+                    "preprocess_info": project.preprocess_info.to_dict(),
+                    "model_name": nemo_model,
+                    "num_speakers": 2,
+                },
                 progress_callback=_n_cb,
             )
 
@@ -128,9 +134,11 @@ def render_step5(project: ProjectState | None) -> ProjectState | None:
                 st.success(f"Generated {len(combined)} speaker-attributed segments.")
             st.rerun()
         except MissingDependencyError as exc:
-            st.error(f"Missing required model or tool: {exc}")
+            detail = str(exc).strip() or repr(exc)
+            st.error(f"Missing required model or tool: {detail}")
         except Exception as exc:
-            st.error(f"Pipeline execution error: {exc}")
+            detail = str(exc).strip() or f"{type(exc).__name__} ({repr(exc)})"
+            st.error(f"Pipeline execution error: {detail}")
 
     # Display generated model output if present
     dirs = ensure_project_dirs(project.project_id)

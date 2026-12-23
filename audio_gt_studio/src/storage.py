@@ -253,6 +253,21 @@ def load_corrected_segments(
     return []
 
 
+def segments_to_rttm_str(segments: list[TranscriptSegment], uri: str = "audio") -> str:
+    """Serialize Ground Truth segments into standard NIST RTTM lines for DER/JER."""
+    safe_uri = re.sub(r"\s+", "_", str(uri or "audio").strip()) or "audio"
+    lines: list[str] = []
+    for seg in segments:
+        s = float(seg.start)
+        e = float(seg.end)
+        dur = round(e - s, 3)
+        if dur <= 0:
+            continue
+        spk_lbl = re.sub(r"\s+", "_", str(seg.speaker or SPEAKER_UNASSIGNED).strip())
+        lines.append(f"SPEAKER {safe_uri} 1 {s:.3f} {dur:.3f} <NA> <NA> {spk_lbl} <NA> <NA>")
+    return ("\n".join(lines) + "\n") if lines else ""
+
+
 def save_ground_truth(
     project_id: str,
     segments: list[TranscriptSegment],
@@ -262,6 +277,8 @@ def save_ground_truth(
     json_path = save_segments_json(dirs["ground_truth"] / "ground_truth.json", segments)
     csv_path = dirs["ground_truth"] / "ground_truth.csv"
     csv_path.write_text(segments_to_csv_str(segments), encoding="utf-8")
+    rttm_path = dirs["ground_truth"] / "ground_truth.rttm"
+    rttm_path.write_text(segments_to_rttm_str(segments, uri=project_id), encoding="utf-8")
     return json_path, csv_path
 
 
@@ -396,8 +413,38 @@ def parse_uploaded_ground_truth(filename: str, raw_bytes: bytes) -> list[Transcr
                     is_modified=True,
                 )
             )
+    elif ext == ".rttm":
+        # Standard NIST RTTM format: SPEAKER <uri> <ch> <start> <dur> <NA> <NA> <speaker> <NA> <NA>
+        for idx, line in enumerate(text_body.splitlines()):
+            line = line.strip()
+            if not line or line.startswith("#") or line.startswith(";"):
+                continue
+            parts = line.split()
+            if len(parts) < 8 or parts[0].upper() != "SPEAKER":
+                continue
+            start_t = float(parts[3])
+            dur_t = float(parts[4])
+            if dur_t <= 0:
+                continue
+            end_t = start_t + dur_t
+            spk = _normalize_uploaded_speaker(parts[7])
+            segments.append(
+                TranscriptSegment(
+                    segment_id=f"ext_{idx + 1}_{uuid.uuid4().hex[:6]}",
+                    start=round(start_t, 3),
+                    end=round(end_t, 3),
+                    speaker=spk,
+                    text="",
+                    review_status=REVIEW_PENDING,
+                    notes="rttm",
+                    timestamp_source="manual",
+                    is_modified=True,
+                )
+            )
     else:
-        raise ValueError(f"Unsupported Ground Truth file format '{ext}'. Upload .json, .csv, or Audacity .txt.")
+        raise ValueError(
+            f"Unsupported Ground Truth file format '{ext}'. Upload .json, .csv, Audacity .txt, or .rttm."
+        )
 
     if not segments:
         raise ValueError("No valid transcript segments found in the uploaded file.")
@@ -454,12 +501,20 @@ def import_external_ground_truth(
     )
 
     if approve_directly:
+        is_rttm_only = all(seg.notes == "rttm" and not seg.text.strip() for seg in cleaned)
         for seg in cleaned:
             if seg.review_status in (REVIEW_PENDING, "Needs Review"):
                 seg.review_status = REVIEW_VERIFIED
             seg.overlap_flagged = False
         dur = project.audio_metadata.duration_sec if project.audio_metadata else None
-        issues = validate_ground_truth_segments(cleaned, dur)
+        if is_rttm_only:
+            # RTTM provides speaker timestamps only (for DER/JER), without spoken text
+            non_empty_issues = [
+                iss for iss in validate_ground_truth_segments(cleaned, dur) if "empty text" not in iss.lower()
+            ]
+            issues = non_empty_issues
+        else:
+            issues = validate_ground_truth_segments(cleaned, dur)
         if issues:
             raise ValueError("Uploaded Ground Truth has validation issues: " + "; ".join(issues))
         save_corrected_segments(project.project_id, cleaned, base_dir=base_dir)

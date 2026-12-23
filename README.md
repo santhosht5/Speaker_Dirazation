@@ -1,6 +1,6 @@
 # Two-Speaker Audio Transcription, Diarization & cpWER Evaluation
 
-This repository contains **Audio GT Studio** ([`audio_gt_studio/`](audio_gt_studio/)), a Streamlit application for two-speaker audio inspection, OpenAI Whisper transcription, NVIDIA NeMo speaker diarization, Audacity-style Ground Truth preparation, and **cpWER** evaluation — along with sample verified Ground Truth files (`.json` / `.csv`).
+This repository contains **Audio GT Studio** ([`audio_gt_studio/`](audio_gt_studio/)), a Streamlit application for two-speaker audio inspection, OpenAI Whisper transcription, NVIDIA NeMo Sortformer speaker diarization, Audacity-style Ground Truth preparation, and evaluation with **cpWER**, **DER**, and **JER** — along with verified Ground Truth files (`.json` / `.csv` / `.rttm`).
 
 ## Repository Contents
 
@@ -16,8 +16,8 @@ This repository contains **Audio GT Studio** ([`audio_gt_studio/`](audio_gt_stud
 1. **Upload & Inspect (`Steps 1–2`)**: Keeps the original audio untouched while analyzing RMS loudness, SNR, clipping, and Silero VAD speech/silence balance.
 2. **Route & Pre-process (`Steps 3–4`)**: Selects Original vs. Enhanced audio (optional DeepFilterNet), converts to 16 kHz PCM WAV, preserves stereo channels, and chunks long recordings (>600s with 2s overlap) without trimming silence.
 3. **Transcribe & Diarize (`Step 5`)**: Runs **OpenAI Whisper** (`word_timestamps=True`) and **NVIDIA NeMo Sortformer** (`nvidia/diar_streaming_sortformer_4spk-v2.1`), saving raw model outputs separately.
-4. **Correct & Verify Ground Truth (`Steps 6–7`)**: Provides segment audio playback, word editing, `Speaker 1` / `Speaker 2` assignment, split/merge, overlap flags, and external GT import (`.json`, `.csv`, or Audacity `.txt`) without requiring word-level timestamps.
-5. **Evaluate & Export (`Steps 8–9`)**: Computes permutation-invariant **cpWER** (`(S + D + I) / N_ref`, with no DER or timestamp-based diagnostics) comparing raw model output against verified Ground Truth, and exports individual artifacts or a complete `.zip` project archive.
+4. **Correct & Verify Ground Truth (`Steps 6–7`)**: Provides segment audio playback, word editing, `Speaker 1` / `Speaker 2` assignment, split/merge, overlap flags, RTTM export, and external GT import (`.json`, `.csv`, Audacity `.txt`, or `.rttm`).
+5. **Evaluate & Export (`Steps 8–9`)**: Computes **cpWER**, **DER**, and **JER** (`pyannote.metrics`) comparing raw Whisper + NeMo outputs against verified Ground Truth, and exports individual artifacts or a complete `.zip` project archive.
 
 See [`audio_gt_studio/README.md`](audio_gt_studio/README.md) for detailed architecture and module documentation.
 
