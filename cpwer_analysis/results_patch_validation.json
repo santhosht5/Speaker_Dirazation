@@ -1,0 +1,179 @@
+{
+  "audio_01_verified_ground_truth.csv": {
+    "before": {
+      "clean text + oracle diarizer": {
+        "cpwer": 21.61,
+        "wer": null,
+        "attr": null,
+        "S": 35,
+        "D": 186,
+        "I": 186,
+        "segs": 57,
+        "spk": [
+          "Speaker 1",
+          "Speaker 2"
+        ]
+      },
+      "realistic (ASR text + jittered dz + 3rd label)": {
+        "cpwer": 24.43,
+        "wer": null,
+        "attr": null,
+        "S": 124,
+        "D": 183,
+        "I": 153,
+        "segs": 57,
+        "spk": [
+          "Speaker 1",
+          "Speaker 2",
+          "Unassigned / Needs Review"
+        ]
+      }
+    },
+    "after": {
+      "clean text + oracle diarizer": {
+        "cpwer": 2.96,
+        "wer": 1.94,
+        "attr": 1.02,
+        "S": 7,
+        "D": 24,
+        "I": 24,
+        "segs": 89,
+        "spk": [
+          "Speaker 1",
+          "Speaker 2"
+        ]
+      },
+      "realistic (ASR text + jittered dz + 3rd label)": {
+        "cpwer": 4.91,
+        "wer": 1.78,
+        "attr": 3.13,
+        "S": 10,
+        "D": 43,
+        "I": 38,
+        "segs": 89,
+        "spk": [
+          "Speaker 1",
+          "Speaker 2"
+        ]
+      }
+    }
+  },
+  "audio_02_verified_ground_truth.csv": {
+    "before": {
+      "clean text + oracle diarizer": {
+        "cpwer": 13.52,
+        "wer": null,
+        "attr": null,
+        "S": 36,
+        "D": 124,
+        "I": 124,
+        "segs": 43,
+        "spk": [
+          "Speaker 1",
+          "Speaker 2"
+        ]
+      },
+      "realistic (ASR text + jittered dz + 3rd label)": {
+        "cpwer": 16.99,
+        "wer": null,
+        "attr": null,
+        "S": 75,
+        "D": 134,
+        "I": 148,
+        "segs": 43,
+        "spk": [
+          "Speaker 1",
+          "Speaker 2",
+          "Unassigned / Needs Review"
+        ]
+      }
+    },
+    "after": {
+      "clean text + oracle diarizer": {
+        "cpwer": 0.67,
+        "wer": 0.67,
+        "attr": -0.0,
+        "S": 0,
+        "D": 7,
+        "I": 7,
+        "segs": 61,
+        "spk": [
+          "Speaker 1",
+          "Speaker 2"
+        ]
+      },
+      "realistic (ASR text + jittered dz + 3rd label)": {
+        "cpwer": 2.58,
+        "wer": 0.62,
+        "attr": 1.96,
+        "S": 3,
+        "D": 26,
+        "I": 25,
+        "segs": 61,
+        "spk": [
+          "Speaker 1",
+          "Speaker 2"
+        ]
+      }
+    }
+  },
+  "en_IN_DeliveryService_002_20250916_gt.csv": {
+    "before": {
+      "clean text + oracle diarizer": {
+        "cpwer": 39.1,
+        "wer": null,
+        "attr": null,
+        "S": 81,
+        "D": 242,
+        "I": 242,
+        "segs": 52,
+        "spk": [
+          "Speaker 1",
+          "Speaker 2"
+        ]
+      },
+      "realistic (ASR text + jittered dz + 3rd label)": {
+        "cpwer": 43.94,
+        "wer": null,
+        "attr": null,
+        "S": 115,
+        "D": 295,
+        "I": 225,
+        "segs": 52,
+        "spk": [
+          "Speaker 1",
+          "Speaker 2",
+          "Unassigned / Needs Review"
+        ]
+      }
+    },
+    "after": {
+      "clean text + oracle diarizer": {
+        "cpwer": 15.22,
+        "wer": 13.49,
+        "attr": 1.73,
+        "S": 45,
+        "D": 83,
+        "I": 83,
+        "segs": 80,
+        "spk": [
+          "Speaker 1",
+          "Speaker 2"
+        ]
+      },
+      "realistic (ASR text + jittered dz + 3rd label)": {
+        "cpwer": 19.84,
+        "wer": 12.12,
+        "attr": 7.72,
+        "S": 62,
+        "D": 118,
+        "I": 95,
+        "segs": 82,
+        "spk": [
+          "Speaker 1",
+          "Speaker 2"
+        ]
+      }
+    }
+  }
+}
