@@ -1,0 +1,5 @@
+recording,version,cpwer_percent,strict_cpwer_percent,errors,wrong_words,missed_words,extra_words,ground_truth_words
+audio_01,before,17.16,20.19,326,134,97,95,1900
+audio_01,now,14.37,18.77,273,92,40,141,1900
+audio_02,before,13.83,14.46,289,118,96,75,2089
+audio_02,now,6.61,7.28,138,47,71,20,2089

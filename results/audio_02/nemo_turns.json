@@ -1,0 +1,614 @@
+[
+ {
+  "start": 0.0,
+  "end": 6.24,
+  "raw_speaker": "speaker_0",
+  "speaker": "Speaker 1"
+ },
+ {
+  "start": 7.44,
+  "end": 11.28,
+  "raw_speaker": "speaker_0",
+  "speaker": "Speaker 1"
+ },
+ {
+  "start": 11.52,
+  "end": 16.48,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 16.56,
+  "end": 18.48,
+  "raw_speaker": "speaker_0",
+  "speaker": "Speaker 1"
+ },
+ {
+  "start": 18.96,
+  "end": 30.08,
+  "raw_speaker": "speaker_0",
+  "speaker": "Speaker 1"
+ },
+ {
+  "start": 30.4,
+  "end": 43.04,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 43.12,
+  "end": 46.4,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 46.56,
+  "end": 54.56,
+  "raw_speaker": "speaker_0",
+  "speaker": "Speaker 1"
+ },
+ {
+  "start": 54.96,
+  "end": 56.64,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 57.44,
+  "end": 59.52,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 61.84,
+  "end": 66.0,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 66.72,
+  "end": 67.76,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 69.36,
+  "end": 78.56,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 79.52,
+  "end": 86.16,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 86.72,
+  "end": 91.68,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 92.96,
+  "end": 94.64,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 95.2,
+  "end": 102.08,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 102.16,
+  "end": 106.08,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 107.36,
+  "end": 114.56,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 114.64,
+  "end": 115.6,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 116.48,
+  "end": 120.32,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 121.12,
+  "end": 124.16,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 125.04,
+  "end": 126.96,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 127.68,
+  "end": 131.6,
+  "raw_speaker": "speaker_0",
+  "speaker": "Speaker 1"
+ },
+ {
+  "start": 132.48,
+  "end": 134.64,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 135.44,
+  "end": 135.6,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 135.68,
+  "end": 142.96,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 143.68,
+  "end": 147.04,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 148.0,
+  "end": 150.16,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 150.24,
+  "end": 175.2,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 177.52,
+  "end": 179.68,
+  "raw_speaker": "speaker_0",
+  "speaker": "Speaker 1"
+ },
+ {
+  "start": 180.48,
+  "end": 191.76,
+  "raw_speaker": "speaker_0",
+  "speaker": "Speaker 1"
+ },
+ {
+  "start": 192.4,
+  "end": 196.32,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 198.32,
+  "end": 211.68,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 212.24,
+  "end": 216.64,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 217.36,
+  "end": 220.16,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 220.8,
+  "end": 221.84,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 223.36,
+  "end": 225.6,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 226.64,
+  "end": 228.08,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 228.88,
+  "end": 236.64,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 237.52,
+  "end": 291.92,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 292.48,
+  "end": 297.52,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 298.72,
+  "end": 307.6,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 308.16,
+  "end": 311.2,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 311.44,
+  "end": 324.64,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 325.36,
+  "end": 347.68,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 348.64,
+  "end": 352.64,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 353.36,
+  "end": 355.36,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 356.0,
+  "end": 357.6,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 358.4,
+  "end": 363.52,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 364.24,
+  "end": 365.36,
+  "raw_speaker": "speaker_0",
+  "speaker": "Speaker 1"
+ },
+ {
+  "start": 366.0,
+  "end": 368.72,
+  "raw_speaker": "speaker_0",
+  "speaker": "Speaker 1"
+ },
+ {
+  "start": 368.88,
+  "end": 375.68,
+  "raw_speaker": "speaker_0",
+  "speaker": "Speaker 1"
+ },
+ {
+  "start": 376.08,
+  "end": 379.28,
+  "raw_speaker": "speaker_0",
+  "speaker": "Speaker 1"
+ },
+ {
+  "start": 380.4,
+  "end": 385.76,
+  "raw_speaker": "speaker_0",
+  "speaker": "Speaker 1"
+ },
+ {
+  "start": 385.92,
+  "end": 387.44,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 387.84,
+  "end": 392.48,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 393.92,
+  "end": 399.04,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 400.08,
+  "end": 413.44,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 413.68,
+  "end": 418.48,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 418.56,
+  "end": 421.52,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 422.08,
+  "end": 423.2,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 424.4,
+  "end": 437.44,
+  "raw_speaker": "speaker_0",
+  "speaker": "Speaker 1"
+ },
+ {
+  "start": 430.8,
+  "end": 431.04,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 438.96,
+  "end": 440.72,
+  "raw_speaker": "speaker_0",
+  "speaker": "Speaker 1"
+ },
+ {
+  "start": 440.88,
+  "end": 441.84,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 443.68,
+  "end": 444.48,
+  "raw_speaker": "speaker_0",
+  "speaker": "Speaker 1"
+ },
+ {
+  "start": 444.88,
+  "end": 459.12,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 458.64,
+  "end": 460.96,
+  "raw_speaker": "speaker_0",
+  "speaker": "Speaker 1"
+ },
+ {
+  "start": 460.56,
+  "end": 466.0,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 461.2,
+  "end": 461.92,
+  "raw_speaker": "speaker_0",
+  "speaker": "Speaker 1"
+ },
+ {
+  "start": 465.68,
+  "end": 467.44,
+  "raw_speaker": "speaker_0",
+  "speaker": "Speaker 1"
+ },
+ {
+  "start": 467.52,
+  "end": 468.4,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 468.72,
+  "end": 484.24,
+  "raw_speaker": "speaker_0",
+  "speaker": "Speaker 1"
+ },
+ {
+  "start": 484.96,
+  "end": 490.56,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 491.52,
+  "end": 496.0,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 497.2,
+  "end": 504.8,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 505.52,
+  "end": 514.64,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 515.2,
+  "end": 535.36,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 535.84,
+  "end": 536.4,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 537.12,
+  "end": 571.2,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 571.52,
+  "end": 606.4,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 606.48,
+  "end": 608.72,
+  "raw_speaker": "speaker_0",
+  "speaker": "Speaker 1"
+ },
+ {
+  "start": 607.84,
+  "end": 610.08,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 610.64,
+  "end": 614.96,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 615.68,
+  "end": 621.92,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 622.56,
+  "end": 625.76,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 625.52,
+  "end": 634.4,
+  "raw_speaker": "speaker_0",
+  "speaker": "Speaker 1"
+ },
+ {
+  "start": 635.28,
+  "end": 635.6,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 636.24,
+  "end": 641.68,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 642.64,
+  "end": 646.24,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 645.92,
+  "end": 646.96,
+  "raw_speaker": "speaker_0",
+  "speaker": "Speaker 1"
+ },
+ {
+  "start": 646.96,
+  "end": 653.84,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 654.88,
+  "end": 661.92,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 662.72,
+  "end": 665.36,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 666.4,
+  "end": 669.36,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 670.56,
+  "end": 677.68,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 678.96,
+  "end": 682.64,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 683.12,
+  "end": 685.12,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 686.16,
+  "end": 690.4,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 691.2,
+  "end": 713.36,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ },
+ {
+  "start": 713.84,
+  "end": 720.0,
+  "raw_speaker": "speaker_1",
+  "speaker": "Speaker 2"
+ }
+]

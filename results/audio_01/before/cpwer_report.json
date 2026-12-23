@@ -1,0 +1,10030 @@
+{
+ "cpwer": 0.1716,
+ "cpwer_percent": 17.16,
+ "total_ref_words": 1900,
+ "total_hyp_words": 1898,
+ "total_errors": 326,
+ "substitutions": 134,
+ "deletions": 97,
+ "insertions": 95,
+ "best_speaker_mapping": {
+  "Speaker 1": "Speaker 1",
+  "Speaker 2": "Speaker 2"
+ },
+ "per_speaker_breakdown": [
+  {
+   "ref_speaker": "Speaker 1",
+   "hyp_speaker": "Speaker 1",
+   "ref_word_count": 1123,
+   "hyp_word_count": 1131,
+   "substitutions": 53,
+   "deletions": 29,
+   "insertions": 37,
+   "errors": 119,
+   "wer": 0.106,
+   "ref_text": "they will need a helping hand like literally helping hand or something like that so yes in our daily life well be meeting many people like that so anyway for me there is a there are a lot of things like that that i have went through what about you do you have any specific situation or scenario to tell yes yes yes obviously yes even actually 1 smile of ours can change a day of a stranger actually yes like it gives a really positive impact on many people even though somebody is walking through road and just for a moment well be looking at them looking at them and if they smile that gives us positive impact towards us yes so exactly if somebody is very rude at us it will affect us so exactly like that if somebody is very good at us or showing their kind gestures towards us it will be a great as a human being for us also yes its a very simple thing yes obviously because even if we are giving that positive positive kindness towards someone it will also affect i mean it will also give a positive impact on us also we will be feeling like we did something good it is actually great as a person so yes in a way it is very helpful for both of us from the receiving end or sender yes have you ever talked to someone like during travelling during travelling or like train journeys or bus journeys yes do you have any stories like that to share with me like any random stranger that you have met on a journey and you talked a lot or any relatable topic oh ok yes sometimes these people come as god at many situations like right yes i have many stories like 1 thing its from my end actually like 1 old its actually like 1 old man he went to some religious place or something like sabarimala you know yes so he went there and he was returning from that place to bengaluru so during my journey he was like he dont know about how to go to his place his place is like far away from actually bengaluru city so he had to go to outskirts of no not outskirts like outside the bangalore city so he dont know how to catch bus and all so he was continuously talking to me like how will i go and i was like i checked in google and i just let him know how to go to his place and he offered me tea and all and the train was actually delayed due to some maintenance work so we used to have a long conversation by this time and after reaching the station i just helped him to catch his bus to his place and it was very nice because from my end also it was like i felt so positive after doing that gesture towards him because giving a helping hand or helping someone is a great thing thats what i think so yes and another is that me and my father was traveling on a bike and suddenly the tire got punctured and we were very distant from our hometown so we dont know any people there but somehow there were some auto drivers so we just asked them is there any puncture shop near that place and they were like its actually little far and they were like well go together and we will call him and let you know and they actually really helped us in making it repairing the tire and all they were literally there until the tire was ready and they made all the arrangements and we thought that they will ask for a huge money as a fare of that because in their vehicle in their auto only we just traveled like to go to the workshop and all so but when they asked about the fare and all we were just surprised because it was really very like reasonable rate only usually people will make use of the situation but they didnt do that and that was really good yes actually it was a kind gesture towards us actually if you have any stories to tell we can talk more because its only 7 minutes is done but anyway it is actually a simple topic so if you want to talk more we can actually make it to 20 minutes oh yes oh then whatever i what i said was just physical help like literally physical help so there will be people actually they want once i met a guy on a like we were going on a beach so 1 day i met a guy its actually old and sometimes people just want to talk they need somebody to share their problems even though we dont know or they dont know us they just want to talk something to someone so he was sharing problems of his family like about their daughter and son so sometimes they just need someone to talk even they feel like there is somebody to listen to them it also gives a certain impact on their life yes so thats what anything else yes yes yes yes yes of course the thing is that 1 smile can change ones day like for example if we are going to a school like during our school days if 1 teacher gives a smile to us we will get much positivity from them and our day will be smooth as butter yes so yes even 1 smile can change many things and if we are attending an interview or something like that so can i know whether you are working or a student ok so during vivas or practical exams like that if they are being friendly with us we will be confident or we get that confidence and we can attend it smoothly actually yes of course yes yes actually sharing our problems with teachers is a good thing because they have more experience than us so they can easily guide us in certain situations and sometimes we will be trapped in such a situation that we cant escape from there then sometimes teachers can help us from that situation yes yes sometimes yes in spite of that sometimes even strangers can act as god like randomly 1 stranger will be coming and saving us from certain situations a lot of examples yes actually like 1 message is that be kind to everyone yes yes thats all do you have anything else to add ok yes so thank you good night yes it was nice",
+   "hyp_text": "they will need a helping hand like literally helping hand or something like that so yes daily life will be meeting many people like that so anyway for me there is a lot of things like that that i have went through what about you do you have any specific situation or scenario to tell yes yes yes obviously no yes even actually 1 smile of ours can change the day of a stranger actually yes like it gives a really positive impact on many people even though somebody is walking through road and just for a moment well be looking at them and if they smile that gives us positive impact towards yes so exactly if somebody is very rude at us it will affect us exactly like that if somebody is very good at us or showing their kind of injustice towards us it will be a great as a human being for us also yes yes yes now yes obviously because even if we are giving that positive positive kindness towards someone it will also affect i mean it will also give a positive impact on us also we will be feeling like we did something good yes yes yes yes it is actually great as a person so yes in a way it is very helpful for both of us from the receiving end or sender yes have you ever talked to someone like during a travelling or like trying journeys or bus journeys yes do you have any stories like that to share with me like any random people random stranger that you are met on a journey and you talked a lot or any relatable topic yes sometimes these people come as good at many situations like right yes i have many stories like 1 thing its from my end actually like 1 old its actually like 1 old man he went to some religious place or something like shabri mela you know yes so he went there and he was returning from that place to bangalore so during my journey he was like he dont know about how to go to his place his place is like far away from actually bangalore city so he had to go to outer skirts of i dont know not outer skirts like outside the bangalore city so he dont know how to catch bus and also he was continuously talking to me like how will i go and i was like i checked in google and i just let him know how to go to his place and he offered me tea and all and the train was actually delayed due to some maintenance work so we used to have a long conversation by this time and after reaching the station i just helped him to catch his bus to his place and it was very nice because from my end also it was like he felt so positive after doing that just towards him because giving a helping hand or giving helping someone is a great thing thats what i think so yes and from another is that my me and my father was traveling on a bike and suddenly the tire got punctured and we were very distant from our hometown so we dont know any people there but somehow there were some auto drivers so they were like we just asked them is there any puncture shop near that place and they were like its actually a little far and they were like well go together and we will call him and let you know and they actually really helped us in making it repairing the tire and they were literally there until the tire was ready and they made all the arrangements and we thought that they will ask for a huge money as a fair of there because in there work and there what only we just traveled like to me go to the workshop and all so but when they asked about the fair and all we were just surprised because it was really very like reasonable right usually people will make use of the situation but they didnt do that and that was really good yes actually it was a kind just a actually actually if you have any stories to tell we can talk more because its only 7 minutes is done but anyway it is actually a simple topic so if you want to talk more we can actually make you can tell me well then whatever i what i said was just physical help like literally physical help so there will be people actually they want once i met a guy on it like we were going on a beach so 1 day i met a guy its actually old and sometimes people just want to talk they need somebody to share their problems even though we dont know or they dont know us they just want to talk something to someone so he was he was sharing problems of his family like about their daughter and son so sometimes they just need someone to talk even they feel like there is somebody to listen to them he also gives a certain impact on their lives yes so thats what anything else yes yes of course the thing is that 1 smile can change 1 stay yes yes yes like for example if we are going if we are going to a school like during our school days if 1 teacher gives a smile to us we will get much positivity from them and our day will be smooth us butter yes so yes even 1 smile can change many things and if we are attending an interview or something like that so can you know whether you are walking or a student ok so during why was or practical exams like that if they are being friendly with us we will be confirmed or yes yes we get that conference and we can attend it smoothly actually yes actually sharing our problems with teachers is a good thing because they are they have more experience than as so they can easily guide us in certain situation and sometimes we will be trapped in such a situation that we cant escape from there than sometimes teacher can help us from that situation yes sometimes yes spite of that sometimes even strangers can act as good like randomly 1 stranger will be coming and saving us from certain situations a lot of examples yes actually like 1 message is that we kind to everyone yes yes thats all do you have anything else to add thank you ok yes so thank you good night yes it was nice",
+   "alignment_ops": [
+    {
+     "op": "equal",
+     "ref": "they",
+     "hyp": "they"
+    },
+    {
+     "op": "equal",
+     "ref": "will",
+     "hyp": "will"
+    },
+    {
+     "op": "equal",
+     "ref": "need",
+     "hyp": "need"
+    },
+    {
+     "op": "equal",
+     "ref": "a",
+     "hyp": "a"
+    },
+    {
+     "op": "equal",
+     "ref": "helping",
+     "hyp": "helping"
+    },
+    {
+     "op": "equal",
+     "ref": "hand",
+     "hyp": "hand"
+    },
+    {
+     "op": "equal",
+     "ref": "like",
+     "hyp": "like"
+    },
+    {
+     "op": "equal",
+     "ref": "literally",
+     "hyp": "literally"
+    },
+    {
+     "op": "equal",
+     "ref": "helping",
+     "hyp": "helping"
+    },
+    {
+     "op": "equal",
+     "ref": "hand",
+     "hyp": "hand"
+    },
+    {
+     "op": "equal",
+     "ref": "or",
+     "hyp": "or"
+    },
+    {
+     "op": "equal",
+     "ref": "something",
+     "hyp": "something"
+    },
+    {
+     "op": "equal",
+     "ref": "like",
+     "hyp": "like"
+    },
+    {
+     "op": "equal",
+     "ref": "that",
+     "hyp": "that"
+    },
+    {
+     "op": "equal",
+     "ref": "so",
+     "hyp": "so"
+    },
+    {
+     "op": "equal",
+     "ref": "yes",
+     "hyp": "yes"
+    },
+    {
+     "op": "delete",
+     "ref": "in",
+     "hyp": ""
+    },
+    {
+     "op": "delete",
+     "ref": "our",
+     "hyp": ""
+    },
+    {
+     "op": "equal",
+     "ref": "daily",
+     "hyp": "daily"
+    },
+    {
+     "op": "equal",
+     "ref": "life",
+     "hyp": "life"
+    },
+    {
+     "op": "replace",
+     "ref": "well",
+     "hyp": "will"
+    },
+    {
+     "op": "equal",
+     "ref": "be",
+     "hyp": "be"
+    },
+    {
+     "op": "equal",
+     "ref": "meeting",
+     "hyp": "meeting"
+    },
+    {
+     "op": "equal",
+     "ref": "many",
+     "hyp": "many"
+    },
+    {
+     "op": "equal",
+     "ref": "people",
+     "hyp": "people"
+    },
+    {
+     "op": "equal",
+     "ref": "like",
+     "hyp": "like"
+    },
+    {
+     "op": "equal",
+     "ref": "that",
+     "hyp": "that"
+    },
+    {
+     "op": "equal",
+     "ref": "so",
+     "hyp": "so"
+    },
+    {
+     "op": "equal",
+     "ref": "anyway",
+     "hyp": "anyway"
+    },
+    {
+     "op": "equal",
+     "ref": "for",
+     "hyp": "for"
+    },
+    {
+     "op": "equal",
+     "ref": "me",
+     "hyp": "me"
+    },
+    {
+     "op": "equal",
+     "ref": "there",
+     "hyp": "there"
+    },
+    {
+     "op": "equal",
+     "ref": "is",
+     "hyp": "is"
+    },
+    {
+     "op": "delete",
+     "ref": "a",
+     "hyp": ""
+    },
+    {
+     "op": "delete",
+     "ref": "there",
+     "hyp": ""
+    },
+    {
+     "op": "delete",
+     "ref": "are",
+     "hyp": ""
+    },
+    {
+     "op": "equal",
+     "ref": "a",
+     "hyp": "a"
+    },
+    {
+     "op": "equal",
+     "ref": "lot",
+     "hyp": "lot"
+    },
+    {
+     "op": "equal",
+     "ref": "of",
+     "hyp": "of"
+    },
+    {
+     "op": "equal",
+     "ref": "things",
+     "hyp": "things"
+    },
+    {
+     "op": "equal",
+     "ref": "like",
+     "hyp": "like"
+    },
+    {
+     "op": "equal",
+     "ref": "that",
+     "hyp": "that"
+    },
+    {
+     "op": "equal",
+     "ref": "that",
+     "hyp": "that"
+    },
+    {
+     "op": "equal",
+     "ref": "i",
+     "hyp": "i"
+    },
+    {
+     "op": "equal",
+     "ref": "have",
+     "hyp": "have"
+    },
+    {
+     "op": "equal",
+     "ref": "went",
+     "hyp": "went"
+    },
+    {
+     "op": "equal",
+     "ref": "through",
+     "hyp": "through"
+    },
+    {
+     "op": "equal",
+     "ref": "what",
+     "hyp": "what"
+    },
+    {
+     "op": "equal",
+     "ref": "about",
+     "hyp": "about"
+    },
+    {
+     "op": "equal",
+     "ref": "you",
+     "hyp": "you"
+    },
+    {
+     "op": "equal",
+     "ref": "do",
+     "hyp": "do"
+    },
+    {
+     "op": "equal",
+     "ref": "you",
+     "hyp": "you"
+    },
+    {
+     "op": "equal",
+     "ref": "have",
+     "hyp": "have"
+    },
+    {
+     "op": "equal",
+     "ref": "any",
+     "hyp": "any"
+    },
+    {
+     "op": "equal",
+     "ref": "specific",
+     "hyp": "specific"
+    },
+    {
+     "op": "equal",
+     "ref": "situation",
+     "hyp": "situation"
+    },
+    {
+     "op": "equal",
+     "ref": "or",
+     "hyp": "or"
+    },
+    {
+     "op": "equal",
+     "ref": "scenario",
+     "hyp": "scenario"
+    },
+    {
+     "op": "equal",
+     "ref": "to",
+     "hyp": "to"
+    },
+    {
+     "op": "equal",
+     "ref": "tell",
+     "hyp": "tell"
+    },
+    {
+     "op": "equal",
+     "ref": "yes",
+     "hyp": "yes"
+    },
+    {
+     "op": "equal",
+     "ref": "yes",
+     "hyp": "yes"
+    },
+    {
+     "op": "equal",
+     "ref": "yes",
+     "hyp": "yes"
+    },
+    {
+     "op": "equal",
+     "ref": "obviously",
+     "hyp": "obviously"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "no"
+    },
+    {
+     "op": "equal",
+     "ref": "yes",
+     "hyp": "yes"
+    },
+    {
+     "op": "equal",
+     "ref": "even",
+     "hyp": "even"
+    },
+    {
+     "op": "equal",
+     "ref": "actually",
+     "hyp": "actually"
+    },
+    {
+     "op": "equal",
+     "ref": "1",
+     "hyp": "1"
+    },
+    {
+     "op": "equal",
+     "ref": "smile",
+     "hyp": "smile"
+    },
+    {
+     "op": "equal",
+     "ref": "of",
+     "hyp": "of"
+    },
+    {
+     "op": "equal",
+     "ref": "ours",
+     "hyp": "ours"
+    },
+    {
+     "op": "equal",
+     "ref": "can",
+     "hyp": "can"
+    },
+    {
+     "op": "equal",
+     "ref": "change",
+     "hyp": "change"
+    },
+    {
+     "op": "replace",
+     "ref": "a",
+     "hyp": "the"
+    },
+    {
+     "op": "equal",
+     "ref": "day",
+     "hyp": "day"
+    },
+    {
+     "op": "equal",
+     "ref": "of",
+     "hyp": "of"
+    },
+    {
+     "op": "equal",
+     "ref": "a",
+     "hyp": "a"
+    },
+    {
+     "op": "equal",
+     "ref": "stranger",
+     "hyp": "stranger"
+    },
+    {
+     "op": "equal",
+     "ref": "actually",
+     "hyp": "actually"
+    },
+    {
+     "op": "equal",
+     "ref": "yes",
+     "hyp": "yes"
+    },
+    {
+     "op": "equal",
+     "ref": "like",
+     "hyp": "like"
+    },
+    {
+     "op": "equal",
+     "ref": "it",
+     "hyp": "it"
+    },
+    {
+     "op": "equal",
+     "ref": "gives",
+     "hyp": "gives"
+    },
+    {
+     "op": "equal",
+     "ref": "a",
+     "hyp": "a"
+    },
+    {
+     "op": "equal",
+     "ref": "really",
+     "hyp": "really"
+    },
+    {
+     "op": "equal",
+     "ref": "positive",
+     "hyp": "positive"
+    },
+    {
+     "op": "equal",
+     "ref": "impact",
+     "hyp": "impact"
+    },
+    {
+     "op": "equal",
+     "ref": "on",
+     "hyp": "on"
+    },
+    {
+     "op": "equal",
+     "ref": "many",
+     "hyp": "many"
+    },
+    {
+     "op": "equal",
+     "ref": "people",
+     "hyp": "people"
+    },
+    {
+     "op": "equal",
+     "ref": "even",
+     "hyp": "even"
+    },
+    {
+     "op": "equal",
+     "ref": "though",
+     "hyp": "though"
+    },
+    {
+     "op": "equal",
+     "ref": "somebody",
+     "hyp": "somebody"
+    },
+    {
+     "op": "equal",
+     "ref": "is",
+     "hyp": "is"
+    },
+    {
+     "op": "equal",
+     "ref": "walking",
+     "hyp": "walking"
+    },
+    {
+     "op": "equal",
+     "ref": "through",
+     "hyp": "through"
+    },
+    {
+     "op": "equal",
+     "ref": "road",
+     "hyp": "road"
+    },
+    {
+     "op": "equal",
+     "ref": "and",
+     "hyp": "and"
+    },
+    {
+     "op": "equal",
+     "ref": "just",
+     "hyp": "just"
+    },
+    {
+     "op": "equal",
+     "ref": "for",
+     "hyp": "for"
+    },
+    {
+     "op": "equal",
+     "ref": "a",
+     "hyp": "a"
+    },
+    {
+     "op": "equal",
+     "ref": "moment",
+     "hyp": "moment"
+    },
+    {
+     "op": "equal",
+     "ref": "well",
+     "hyp": "well"
+    },
+    {
+     "op": "equal",
+     "ref": "be",
+     "hyp": "be"
+    },
+    {
+     "op": "delete",
+     "ref": "looking",
+     "hyp": ""
+    },
+    {
+     "op": "delete",
+     "ref": "at",
+     "hyp": ""
+    },
+    {
+     "op": "delete",
+     "ref": "them",
+     "hyp": ""
+    },
+    {
+     "op": "equal",
+     "ref": "looking",
+     "hyp": "looking"
+    },
+    {
+     "op": "equal",
+     "ref": "at",
+     "hyp": "at"
+    },
+    {
+     "op": "equal",
+     "ref": "them",
+     "hyp": "them"
+    },
+    {
+     "op": "equal",
+     "ref": "and",
+     "hyp": "and"
+    },
+    {
+     "op": "equal",
+     "ref": "if",
+     "hyp": "if"
+    },
+    {
+     "op": "equal",
+     "ref": "they",
+     "hyp": "they"
+    },
+    {
+     "op": "equal",
+     "ref": "smile",
+     "hyp": "smile"
+    },
+    {
+     "op": "equal",
+     "ref": "that",
+     "hyp": "that"
+    },
+    {
+     "op": "equal",
+     "ref": "gives",
+     "hyp": "gives"
+    },
+    {
+     "op": "equal",
+     "ref": "us",
+     "hyp": "us"
+    },
+    {
+     "op": "equal",
+     "ref": "positive",
+     "hyp": "positive"
+    },
+    {
+     "op": "equal",
+     "ref": "impact",
+     "hyp": "impact"
+    },
+    {
+     "op": "equal",
+     "ref": "towards",
+     "hyp": "towards"
+    },
+    {
+     "op": "delete",
+     "ref": "us",
+     "hyp": ""
+    },
+    {
+     "op": "equal",
+     "ref": "yes",
+     "hyp": "yes"
+    },
+    {
+     "op": "equal",
+     "ref": "so",
+     "hyp": "so"
+    },
+    {
+     "op": "equal",
+     "ref": "exactly",
+     "hyp": "exactly"
+    },
+    {
+     "op": "equal",
+     "ref": "if",
+     "hyp": "if"
+    },
+    {
+     "op": "equal",
+     "ref": "somebody",
+     "hyp": "somebody"
+    },
+    {
+     "op": "equal",
+     "ref": "is",
+     "hyp": "is"
+    },
+    {
+     "op": "equal",
+     "ref": "very",
+     "hyp": "very"
+    },
+    {
+     "op": "equal",
+     "ref": "rude",
+     "hyp": "rude"
+    },
+    {
+     "op": "equal",
+     "ref": "at",
+     "hyp": "at"
+    },
+    {
+     "op": "equal",
+     "ref": "us",
+     "hyp": "us"
+    },
+    {
+     "op": "equal",
+     "ref": "it",
+     "hyp": "it"
+    },
+    {
+     "op": "equal",
+     "ref": "will",
+     "hyp": "will"
+    },
+    {
+     "op": "equal",
+     "ref": "affect",
+     "hyp": "affect"
+    },
+    {
+     "op": "equal",
+     "ref": "us",
+     "hyp": "us"
+    },
+    {
+     "op": "delete",
+     "ref": "so",
+     "hyp": ""
+    },
+    {
+     "op": "equal",
+     "ref": "exactly",
+     "hyp": "exactly"
+    },
+    {
+     "op": "equal",
+     "ref": "like",
+     "hyp": "like"
+    },
+    {
+     "op": "equal",
+     "ref": "that",
+     "hyp": "that"
+    },
+    {
+     "op": "equal",
+     "ref": "if",
+     "hyp": "if"
+    },
+    {
+     "op": "equal",
+     "ref": "somebody",
+     "hyp": "somebody"
+    },
+    {
+     "op": "equal",
+     "ref": "is",
+     "hyp": "is"
+    },
+    {
+     "op": "equal",
+     "ref": "very",
+     "hyp": "very"
+    },
+    {
+     "op": "equal",
+     "ref": "good",
+     "hyp": "good"
+    },
+    {
+     "op": "equal",
+     "ref": "at",
+     "hyp": "at"
+    },
+    {
+     "op": "equal",
+     "ref": "us",
+     "hyp": "us"
+    },
+    {
+     "op": "equal",
+     "ref": "or",
+     "hyp": "or"
+    },
+    {
+     "op": "equal",
+     "ref": "showing",
+     "hyp": "showing"
+    },
+    {
+     "op": "equal",
+     "ref": "their",
+     "hyp": "their"
+    },
+    {
+     "op": "equal",
+     "ref": "kind",
+     "hyp": "kind"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "of"
+    },
+    {
+     "op": "replace",
+     "ref": "gestures",
+     "hyp": "injustice"
+    },
+    {
+     "op": "equal",
+     "ref": "towards",
+     "hyp": "towards"
+    },
+    {
+     "op": "equal",
+     "ref": "us",
+     "hyp": "us"
+    },
+    {
+     "op": "equal",
+     "ref": "it",
+     "hyp": "it"
+    },
+    {
+     "op": "equal",
+     "ref": "will",
+     "hyp": "will"
+    },
+    {
+     "op": "equal",
+     "ref": "be",
+     "hyp": "be"
+    },
+    {
+     "op": "equal",
+     "ref": "a",
+     "hyp": "a"
+    },
+    {
+     "op": "equal",
+     "ref": "great",
+     "hyp": "great"
+    },
+    {
+     "op": "equal",
+     "ref": "as",
+     "hyp": "as"
+    },
+    {
+     "op": "equal",
+     "ref": "a",
+     "hyp": "a"
+    },
+    {
+     "op": "equal",
+     "ref": "human",
+     "hyp": "human"
+    },
+    {
+     "op": "equal",
+     "ref": "being",
+     "hyp": "being"
+    },
+    {
+     "op": "equal",
+     "ref": "for",
+     "hyp": "for"
+    },
+    {
+     "op": "equal",
+     "ref": "us",
+     "hyp": "us"
+    },
+    {
+     "op": "equal",
+     "ref": "also",
+     "hyp": "also"
+    },
+    {
+     "op": "equal",
+     "ref": "yes",
+     "hyp": "yes"
+    },
+    {
+     "op": "delete",
+     "ref": "its",
+     "hyp": ""
+    },
+    {
+     "op": "delete",
+     "ref": "a",
+     "hyp": ""
+    },
+    {
+     "op": "replace",
+     "ref": "very",
+     "hyp": "yes"
+    },
+    {
+     "op": "replace",
+     "ref": "simple",
+     "hyp": "yes"
+    },
+    {
+     "op": "replace",
+     "ref": "thing",
+     "hyp": "now"
+    },
+    {
+     "op": "equal",
+     "ref": "yes",
+     "hyp": "yes"
+    },
+    {
+     "op": "equal",
+     "ref": "obviously",
+     "hyp": "obviously"
+    },
+    {
+     "op": "equal",
+     "ref": "because",
+     "hyp": "because"
+    },
+    {
+     "op": "equal",
+     "ref": "even",
+     "hyp": "even"
+    },
+    {
+     "op": "equal",
+     "ref": "if",
+     "hyp": "if"
+    },
+    {
+     "op": "equal",
+     "ref": "we",
+     "hyp": "we"
+    },
+    {
+     "op": "equal",
+     "ref": "are",
+     "hyp": "are"
+    },
+    {
+     "op": "equal",
+     "ref": "giving",
+     "hyp": "giving"
+    },
+    {
+     "op": "equal",
+     "ref": "that",
+     "hyp": "that"
+    },
+    {
+     "op": "equal",
+     "ref": "positive",
+     "hyp": "positive"
+    },
+    {
+     "op": "equal",
+     "ref": "positive",
+     "hyp": "positive"
+    },
+    {
+     "op": "equal",
+     "ref": "kindness",
+     "hyp": "kindness"
+    },
+    {
+     "op": "equal",
+     "ref": "towards",
+     "hyp": "towards"
+    },
+    {
+     "op": "equal",
+     "ref": "someone",
+     "hyp": "someone"
+    },
+    {
+     "op": "equal",
+     "ref": "it",
+     "hyp": "it"
+    },
+    {
+     "op": "equal",
+     "ref": "will",
+     "hyp": "will"
+    },
+    {
+     "op": "equal",
+     "ref": "also",
+     "hyp": "also"
+    },
+    {
+     "op": "equal",
+     "ref": "affect",
+     "hyp": "affect"
+    },
+    {
+     "op": "equal",
+     "ref": "i",
+     "hyp": "i"
+    },
+    {
+     "op": "equal",
+     "ref": "mean",
+     "hyp": "mean"
+    },
+    {
+     "op": "equal",
+     "ref": "it",
+     "hyp": "it"
+    },
+    {
+     "op": "equal",
+     "ref": "will",
+     "hyp": "will"
+    },
+    {
+     "op": "equal",
+     "ref": "also",
+     "hyp": "also"
+    },
+    {
+     "op": "equal",
+     "ref": "give",
+     "hyp": "give"
+    },
+    {
+     "op": "equal",
+     "ref": "a",
+     "hyp": "a"
+    },
+    {
+     "op": "equal",
+     "ref": "positive",
+     "hyp": "positive"
+    },
+    {
+     "op": "equal",
+     "ref": "impact",
+     "hyp": "impact"
+    },
+    {
+     "op": "equal",
+     "ref": "on",
+     "hyp": "on"
+    },
+    {
+     "op": "equal",
+     "ref": "us",
+     "hyp": "us"
+    },
+    {
+     "op": "equal",
+     "ref": "also",
+     "hyp": "also"
+    },
+    {
+     "op": "equal",
+     "ref": "we",
+     "hyp": "we"
+    },
+    {
+     "op": "equal",
+     "ref": "will",
+     "hyp": "will"
+    },
+    {
+     "op": "equal",
+     "ref": "be",
+     "hyp": "be"
+    },
+    {
+     "op": "equal",
+     "ref": "feeling",
+     "hyp": "feeling"
+    },
+    {
+     "op": "equal",
+     "ref": "like",
+     "hyp": "like"
+    },
+    {
+     "op": "equal",
+     "ref": "we",
+     "hyp": "we"
+    },
+    {
+     "op": "equal",
+     "ref": "did",
+     "hyp": "did"
+    },
+    {
+     "op": "equal",
+     "ref": "something",
+     "hyp": "something"
+    },
+    {
+     "op": "equal",
+     "ref": "good",
+     "hyp": "good"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "yes"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "yes"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "yes"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "yes"
+    },
+    {
+     "op": "equal",
+     "ref": "it",
+     "hyp": "it"
+    },
+    {
+     "op": "equal",
+     "ref": "is",
+     "hyp": "is"
+    },
+    {
+     "op": "equal",
+     "ref": "actually",
+     "hyp": "actually"
+    },
+    {
+     "op": "equal",
+     "ref": "great",
+     "hyp": "great"
+    },
+    {
+     "op": "equal",
+     "ref": "as",
+     "hyp": "as"
+    },
+    {
+     "op": "equal",
+     "ref": "a",
+     "hyp": "a"
+    },
+    {
+     "op": "equal",
+     "ref": "person",
+     "hyp": "person"
+    },
+    {
+     "op": "equal",
+     "ref": "so",
+     "hyp": "so"
+    },
+    {
+     "op": "equal",
+     "ref": "yes",
+     "hyp": "yes"
+    },
+    {
+     "op": "equal",
+     "ref": "in",
+     "hyp": "in"
+    },
+    {
+     "op": "equal",
+     "ref": "a",
+     "hyp": "a"
+    },
+    {
+     "op": "equal",
+     "ref": "way",
+     "hyp": "way"
+    },
+    {
+     "op": "equal",
+     "ref": "it",
+     "hyp": "it"
+    },
+    {
+     "op": "equal",
+     "ref": "is",
+     "hyp": "is"
+    },
+    {
+     "op": "equal",
+     "ref": "very",
+     "hyp": "very"
+    },
+    {
+     "op": "equal",
+     "ref": "helpful",
+     "hyp": "helpful"
+    },
+    {
+     "op": "equal",
+     "ref": "for",
+     "hyp": "for"
+    },
+    {
+     "op": "equal",
+     "ref": "both",
+     "hyp": "both"
+    },
+    {
+     "op": "equal",
+     "ref": "of",
+     "hyp": "of"
+    },
+    {
+     "op": "equal",
+     "ref": "us",
+     "hyp": "us"
+    },
+    {
+     "op": "equal",
+     "ref": "from",
+     "hyp": "from"
+    },
+    {
+     "op": "equal",
+     "ref": "the",
+     "hyp": "the"
+    },
+    {
+     "op": "equal",
+     "ref": "receiving",
+     "hyp": "receiving"
+    },
+    {
+     "op": "equal",
+     "ref": "end",
+     "hyp": "end"
+    },
+    {
+     "op": "equal",
+     "ref": "or",
+     "hyp": "or"
+    },
+    {
+     "op": "equal",
+     "ref": "sender",
+     "hyp": "sender"
+    },
+    {
+     "op": "equal",
+     "ref": "yes",
+     "hyp": "yes"
+    },
+    {
+     "op": "equal",
+     "ref": "have",
+     "hyp": "have"
+    },
+    {
+     "op": "equal",
+     "ref": "you",
+     "hyp": "you"
+    },
+    {
+     "op": "equal",
+     "ref": "ever",
+     "hyp": "ever"
+    },
+    {
+     "op": "equal",
+     "ref": "talked",
+     "hyp": "talked"
+    },
+    {
+     "op": "equal",
+     "ref": "to",
+     "hyp": "to"
+    },
+    {
+     "op": "equal",
+     "ref": "someone",
+     "hyp": "someone"
+    },
+    {
+     "op": "equal",
+     "ref": "like",
+     "hyp": "like"
+    },
+    {
+     "op": "equal",
+     "ref": "during",
+     "hyp": "during"
+    },
+    {
+     "op": "delete",
+     "ref": "travelling",
+     "hyp": ""
+    },
+    {
+     "op": "replace",
+     "ref": "during",
+     "hyp": "a"
+    },
+    {
+     "op": "equal",
+     "ref": "travelling",
+     "hyp": "travelling"
+    },
+    {
+     "op": "equal",
+     "ref": "or",
+     "hyp": "or"
+    },
+    {
+     "op": "equal",
+     "ref": "like",
+     "hyp": "like"
+    },
+    {
+     "op": "replace",
+     "ref": "train",
+     "hyp": "trying"
+    },
+    {
+     "op": "equal",
+     "ref": "journeys",
+     "hyp": "journeys"
+    },
+    {
+     "op": "equal",
+     "ref": "or",
+     "hyp": "or"
+    },
+    {
+     "op": "equal",
+     "ref": "bus",
+     "hyp": "bus"
+    },
+    {
+     "op": "equal",
+     "ref": "journeys",
+     "hyp": "journeys"
+    },
+    {
+     "op": "equal",
+     "ref": "yes",
+     "hyp": "yes"
+    },
+    {
+     "op": "equal",
+     "ref": "do",
+     "hyp": "do"
+    },
+    {
+     "op": "equal",
+     "ref": "you",
+     "hyp": "you"
+    },
+    {
+     "op": "equal",
+     "ref": "have",
+     "hyp": "have"
+    },
+    {
+     "op": "equal",
+     "ref": "any",
+     "hyp": "any"
+    },
+    {
+     "op": "equal",
+     "ref": "stories",
+     "hyp": "stories"
+    },
+    {
+     "op": "equal",
+     "ref": "like",
+     "hyp": "like"
+    },
+    {
+     "op": "equal",
+     "ref": "that",
+     "hyp": "that"
+    },
+    {
+     "op": "equal",
+     "ref": "to",
+     "hyp": "to"
+    },
+    {
+     "op": "equal",
+     "ref": "share",
+     "hyp": "share"
+    },
+    {
+     "op": "equal",
+     "ref": "with",
+     "hyp": "with"
+    },
+    {
+     "op": "equal",
+     "ref": "me",
+     "hyp": "me"
+    },
+    {
+     "op": "equal",
+     "ref": "like",
+     "hyp": "like"
+    },
+    {
+     "op": "equal",
+     "ref": "any",
+     "hyp": "any"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "random"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "people"
+    },
+    {
+     "op": "equal",
+     "ref": "random",
+     "hyp": "random"
+    },
+    {
+     "op": "equal",
+     "ref": "stranger",
+     "hyp": "stranger"
+    },
+    {
+     "op": "equal",
+     "ref": "that",
+     "hyp": "that"
+    },
+    {
+     "op": "equal",
+     "ref": "you",
+     "hyp": "you"
+    },
+    {
+     "op": "replace",
+     "ref": "have",
+     "hyp": "are"
+    },
+    {
+     "op": "equal",
+     "ref": "met",
+     "hyp": "met"
+    },
+    {
+     "op": "equal",
+     "ref": "on",
+     "hyp": "on"
+    },
+    {
+     "op": "equal",
+     "ref": "a",
+     "hyp": "a"
+    },
+    {
+     "op": "equal",
+     "ref": "journey",
+     "hyp": "journey"
+    },
+    {
+     "op": "equal",
+     "ref": "and",
+     "hyp": "and"
+    },
+    {
+     "op": "equal",
+     "ref": "you",
+     "hyp": "you"
+    },
+    {
+     "op": "equal",
+     "ref": "talked",
+     "hyp": "talked"
+    },
+    {
+     "op": "equal",
+     "ref": "a",
+     "hyp": "a"
+    },
+    {
+     "op": "equal",
+     "ref": "lot",
+     "hyp": "lot"
+    },
+    {
+     "op": "equal",
+     "ref": "or",
+     "hyp": "or"
+    },
+    {
+     "op": "equal",
+     "ref": "any",
+     "hyp": "any"
+    },
+    {
+     "op": "equal",
+     "ref": "relatable",
+     "hyp": "relatable"
+    },
+    {
+     "op": "equal",
+     "ref": "topic",
+     "hyp": "topic"
+    },
+    {
+     "op": "delete",
+     "ref": "oh",
+     "hyp": ""
+    },
+    {
+     "op": "delete",
+     "ref": "ok",
+     "hyp": ""
+    },
+    {
+     "op": "equal",
+     "ref": "yes",
+     "hyp": "yes"
+    },
+    {
+     "op": "equal",
+     "ref": "sometimes",
+     "hyp": "sometimes"
+    },
+    {
+     "op": "equal",
+     "ref": "these",
+     "hyp": "these"
+    },
+    {
+     "op": "equal",
+     "ref": "people",
+     "hyp": "people"
+    },
+    {
+     "op": "equal",
+     "ref": "come",
+     "hyp": "come"
+    },
+    {
+     "op": "equal",
+     "ref": "as",
+     "hyp": "as"
+    },
+    {
+     "op": "replace",
+     "ref": "god",
+     "hyp": "good"
+    },
+    {
+     "op": "equal",
+     "ref": "at",
+     "hyp": "at"
+    },
+    {
+     "op": "equal",
+     "ref": "many",
+     "hyp": "many"
+    },
+    {
+     "op": "equal",
+     "ref": "situations",
+     "hyp": "situations"
+    },
+    {
+     "op": "equal",
+     "ref": "like",
+     "hyp": "like"
+    },
+    {
+     "op": "equal",
+     "ref": "right",
+     "hyp": "right"
+    },
+    {
+     "op": "equal",
+     "ref": "yes",
+     "hyp": "yes"
+    },
+    {
+     "op": "equal",
+     "ref": "i",
+     "hyp": "i"
+    },
+    {
+     "op": "equal",
+     "ref": "have",
+     "hyp": "have"
+    },
+    {
+     "op": "equal",
+     "ref": "many",
+     "hyp": "many"
+    },
+    {
+     "op": "equal",
+     "ref": "stories",
+     "hyp": "stories"
+    },
+    {
+     "op": "equal",
+     "ref": "like",
+     "hyp": "like"
+    },
+    {
+     "op": "equal",
+     "ref": "1",
+     "hyp": "1"
+    },
+    {
+     "op": "equal",
+     "ref": "thing",
+     "hyp": "thing"
+    },
+    {
+     "op": "equal",
+     "ref": "its",
+     "hyp": "its"
+    },
+    {
+     "op": "equal",
+     "ref": "from",
+     "hyp": "from"
+    },
+    {
+     "op": "equal",
+     "ref": "my",
+     "hyp": "my"
+    },
+    {
+     "op": "equal",
+     "ref": "end",
+     "hyp": "end"
+    },
+    {
+     "op": "equal",
+     "ref": "actually",
+     "hyp": "actually"
+    },
+    {
+     "op": "equal",
+     "ref": "like",
+     "hyp": "like"
+    },
+    {
+     "op": "equal",
+     "ref": "1",
+     "hyp": "1"
+    },
+    {
+     "op": "equal",
+     "ref": "old",
+     "hyp": "old"
+    },
+    {
+     "op": "equal",
+     "ref": "its",
+     "hyp": "its"
+    },
+    {
+     "op": "equal",
+     "ref": "actually",
+     "hyp": "actually"
+    },
+    {
+     "op": "equal",
+     "ref": "like",
+     "hyp": "like"
+    },
+    {
+     "op": "equal",
+     "ref": "1",
+     "hyp": "1"
+    },
+    {
+     "op": "equal",
+     "ref": "old",
+     "hyp": "old"
+    },
+    {
+     "op": "equal",
+     "ref": "man",
+     "hyp": "man"
+    },
+    {
+     "op": "equal",
+     "ref": "he",
+     "hyp": "he"
+    },
+    {
+     "op": "equal",
+     "ref": "went",
+     "hyp": "went"
+    },
+    {
+     "op": "equal",
+     "ref": "to",
+     "hyp": "to"
+    },
+    {
+     "op": "equal",
+     "ref": "some",
+     "hyp": "some"
+    },
+    {
+     "op": "equal",
+     "ref": "religious",
+     "hyp": "religious"
+    },
+    {
+     "op": "equal",
+     "ref": "place",
+     "hyp": "place"
+    },
+    {
+     "op": "equal",
+     "ref": "or",
+     "hyp": "or"
+    },
+    {
+     "op": "equal",
+     "ref": "something",
+     "hyp": "something"
+    },
+    {
+     "op": "equal",
+     "ref": "like",
+     "hyp": "like"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "shabri"
+    },
+    {
+     "op": "replace",
+     "ref": "sabarimala",
+     "hyp": "mela"
+    },
+    {
+     "op": "equal",
+     "ref": "you",
+     "hyp": "you"
+    },
+    {
+     "op": "equal",
+     "ref": "know",
+     "hyp": "know"
+    },
+    {
+     "op": "equal",
+     "ref": "yes",
+     "hyp": "yes"
+    },
+    {
+     "op": "equal",
+     "ref": "so",
+     "hyp": "so"
+    },
+    {
+     "op": "equal",
+     "ref": "he",
+     "hyp": "he"
+    },
+    {
+     "op": "equal",
+     "ref": "went",
+     "hyp": "went"
+    },
+    {
+     "op": "equal",
+     "ref": "there",
+     "hyp": "there"
+    },
+    {
+     "op": "equal",
+     "ref": "and",
+     "hyp": "and"
+    },
+    {
+     "op": "equal",
+     "ref": "he",
+     "hyp": "he"
+    },
+    {
+     "op": "equal",
+     "ref": "was",
+     "hyp": "was"
+    },
+    {
+     "op": "equal",
+     "ref": "returning",
+     "hyp": "returning"
+    },
+    {
+     "op": "equal",
+     "ref": "from",
+     "hyp": "from"
+    },
+    {
+     "op": "equal",
+     "ref": "that",
+     "hyp": "that"
+    },
+    {
+     "op": "equal",
+     "ref": "place",
+     "hyp": "place"
+    },
+    {
+     "op": "equal",
+     "ref": "to",
+     "hyp": "to"
+    },
+    {
+     "op": "replace",
+     "ref": "bengaluru",
+     "hyp": "bangalore"
+    },
+    {
+     "op": "equal",
+     "ref": "so",
+     "hyp": "so"
+    },
+    {
+     "op": "equal",
+     "ref": "during",
+     "hyp": "during"
+    },
+    {
+     "op": "equal",
+     "ref": "my",
+     "hyp": "my"
+    },
+    {
+     "op": "equal",
+     "ref": "journey",
+     "hyp": "journey"
+    },
+    {
+     "op": "equal",
+     "ref": "he",
+     "hyp": "he"
+    },
+    {
+     "op": "equal",
+     "ref": "was",
+     "hyp": "was"
+    },
+    {
+     "op": "equal",
+     "ref": "like",
+     "hyp": "like"
+    },
+    {
+     "op": "equal",
+     "ref": "he",
+     "hyp": "he"
+    },
+    {
+     "op": "equal",
+     "ref": "dont",
+     "hyp": "dont"
+    },
+    {
+     "op": "equal",
+     "ref": "know",
+     "hyp": "know"
+    },
+    {
+     "op": "equal",
+     "ref": "about",
+     "hyp": "about"
+    },
+    {
+     "op": "equal",
+     "ref": "how",
+     "hyp": "how"
+    },
+    {
+     "op": "equal",
+     "ref": "to",
+     "hyp": "to"
+    },
+    {
+     "op": "equal",
+     "ref": "go",
+     "hyp": "go"
+    },
+    {
+     "op": "equal",
+     "ref": "to",
+     "hyp": "to"
+    },
+    {
+     "op": "equal",
+     "ref": "his",
+     "hyp": "his"
+    },
+    {
+     "op": "equal",
+     "ref": "place",
+     "hyp": "place"
+    },
+    {
+     "op": "equal",
+     "ref": "his",
+     "hyp": "his"
+    },
+    {
+     "op": "equal",
+     "ref": "place",
+     "hyp": "place"
+    },
+    {
+     "op": "equal",
+     "ref": "is",
+     "hyp": "is"
+    },
+    {
+     "op": "equal",
+     "ref": "like",
+     "hyp": "like"
+    },
+    {
+     "op": "equal",
+     "ref": "far",
+     "hyp": "far"
+    },
+    {
+     "op": "equal",
+     "ref": "away",
+     "hyp": "away"
+    },
+    {
+     "op": "equal",
+     "ref": "from",
+     "hyp": "from"
+    },
+    {
+     "op": "equal",
+     "ref": "actually",
+     "hyp": "actually"
+    },
+    {
+     "op": "replace",
+     "ref": "bengaluru",
+     "hyp": "bangalore"
+    },
+    {
+     "op": "equal",
+     "ref": "city",
+     "hyp": "city"
+    },
+    {
+     "op": "equal",
+     "ref": "so",
+     "hyp": "so"
+    },
+    {
+     "op": "equal",
+     "ref": "he",
+     "hyp": "he"
+    },
+    {
+     "op": "equal",
+     "ref": "had",
+     "hyp": "had"
+    },
+    {
+     "op": "equal",
+     "ref": "to",
+     "hyp": "to"
+    },
+    {
+     "op": "equal",
+     "ref": "go",
+     "hyp": "go"
+    },
+    {
+     "op": "equal",
+     "ref": "to",
+     "hyp": "to"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "outer"
+    },
+    {
+     "op": "replace",
+     "ref": "outskirts",
+     "hyp": "skirts"
+    },
+    {
+     "op": "equal",
+     "ref": "of",
+     "hyp": "of"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "i"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "dont"
+    },
+    {
+     "op": "replace",
+     "ref": "no",
+     "hyp": "know"
+    },
+    {
+     "op": "equal",
+     "ref": "not",
+     "hyp": "not"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "outer"
+    },
+    {
+     "op": "replace",
+     "ref": "outskirts",
+     "hyp": "skirts"
+    },
+    {
+     "op": "equal",
+     "ref": "like",
+     "hyp": "like"
+    },
+    {
+     "op": "equal",
+     "ref": "outside",
+     "hyp": "outside"
+    },
+    {
+     "op": "equal",
+     "ref": "the",
+     "hyp": "the"
+    },
+    {
+     "op": "equal",
+     "ref": "bangalore",
+     "hyp": "bangalore"
+    },
+    {
+     "op": "equal",
+     "ref": "city",
+     "hyp": "city"
+    },
+    {
+     "op": "equal",
+     "ref": "so",
+     "hyp": "so"
+    },
+    {
+     "op": "equal",
+     "ref": "he",
+     "hyp": "he"
+    },
+    {
+     "op": "equal",
+     "ref": "dont",
+     "hyp": "dont"
+    },
+    {
+     "op": "equal",
+     "ref": "know",
+     "hyp": "know"
+    },
+    {
+     "op": "equal",
+     "ref": "how",
+     "hyp": "how"
+    },
+    {
+     "op": "equal",
+     "ref": "to",
+     "hyp": "to"
+    },
+    {
+     "op": "equal",
+     "ref": "catch",
+     "hyp": "catch"
+    },
+    {
+     "op": "equal",
+     "ref": "bus",
+     "hyp": "bus"
+    },
+    {
+     "op": "equal",
+     "ref": "and",
+     "hyp": "and"
+    },
+    {
+     "op": "delete",
+     "ref": "all",
+     "hyp": ""
+    },
+    {
+     "op": "replace",
+     "ref": "so",
+     "hyp": "also"
+    },
+    {
+     "op": "equal",
+     "ref": "he",
+     "hyp": "he"
+    },
+    {
+     "op": "equal",
+     "ref": "was",
+     "hyp": "was"
+    },
+    {
+     "op": "equal",
+     "ref": "continuously",
+     "hyp": "continuously"
+    },
+    {
+     "op": "equal",
+     "ref": "talking",
+     "hyp": "talking"
+    },
+    {
+     "op": "equal",
+     "ref": "to",
+     "hyp": "to"
+    },
+    {
+     "op": "equal",
+     "ref": "me",
+     "hyp": "me"
+    },
+    {
+     "op": "equal",
+     "ref": "like",
+     "hyp": "like"
+    },
+    {
+     "op": "equal",
+     "ref": "how",
+     "hyp": "how"
+    },
+    {
+     "op": "equal",
+     "ref": "will",
+     "hyp": "will"
+    },
+    {
+     "op": "equal",
+     "ref": "i",
+     "hyp": "i"
+    },
+    {
+     "op": "equal",
+     "ref": "go",
+     "hyp": "go"
+    },
+    {
+     "op": "equal",
+     "ref": "and",
+     "hyp": "and"
+    },
+    {
+     "op": "equal",
+     "ref": "i",
+     "hyp": "i"
+    },
+    {
+     "op": "equal",
+     "ref": "was",
+     "hyp": "was"
+    },
+    {
+     "op": "equal",
+     "ref": "like",
+     "hyp": "like"
+    },
+    {
+     "op": "equal",
+     "ref": "i",
+     "hyp": "i"
+    },
+    {
+     "op": "equal",
+     "ref": "checked",
+     "hyp": "checked"
+    },
+    {
+     "op": "equal",
+     "ref": "in",
+     "hyp": "in"
+    },
+    {
+     "op": "equal",
+     "ref": "google",
+     "hyp": "google"
+    },
+    {
+     "op": "equal",
+     "ref": "and",
+     "hyp": "and"
+    },
+    {
+     "op": "equal",
+     "ref": "i",
+     "hyp": "i"
+    },
+    {
+     "op": "equal",
+     "ref": "just",
+     "hyp": "just"
+    },
+    {
+     "op": "equal",
+     "ref": "let",
+     "hyp": "let"
+    },
+    {
+     "op": "equal",
+     "ref": "him",
+     "hyp": "him"
+    },
+    {
+     "op": "equal",
+     "ref": "know",
+     "hyp": "know"
+    },
+    {
+     "op": "equal",
+     "ref": "how",
+     "hyp": "how"
+    },
+    {
+     "op": "equal",
+     "ref": "to",
+     "hyp": "to"
+    },
+    {
+     "op": "equal",
+     "ref": "go",
+     "hyp": "go"
+    },
+    {
+     "op": "equal",
+     "ref": "to",
+     "hyp": "to"
+    },
+    {
+     "op": "equal",
+     "ref": "his",
+     "hyp": "his"
+    },
+    {
+     "op": "equal",
+     "ref": "place",
+     "hyp": "place"
+    },
+    {
+     "op": "equal",
+     "ref": "and",
+     "hyp": "and"
+    },
+    {
+     "op": "equal",
+     "ref": "he",
+     "hyp": "he"
+    },
+    {
+     "op": "equal",
+     "ref": "offered",
+     "hyp": "offered"
+    },
+    {
+     "op": "equal",
+     "ref": "me",
+     "hyp": "me"
+    },
+    {
+     "op": "equal",
+     "ref": "tea",
+     "hyp": "tea"
+    },
+    {
+     "op": "equal",
+     "ref": "and",
+     "hyp": "and"
+    },
+    {
+     "op": "equal",
+     "ref": "all",
+     "hyp": "all"
+    },
+    {
+     "op": "equal",
+     "ref": "and",
+     "hyp": "and"
+    },
+    {
+     "op": "equal",
+     "ref": "the",
+     "hyp": "the"
+    },
+    {
+     "op": "equal",
+     "ref": "train",
+     "hyp": "train"
+    },
+    {
+     "op": "equal",
+     "ref": "was",
+     "hyp": "was"
+    },
+    {
+     "op": "equal",
+     "ref": "actually",
+     "hyp": "actually"
+    },
+    {
+     "op": "equal",
+     "ref": "delayed",
+     "hyp": "delayed"
+    },
+    {
+     "op": "equal",
+     "ref": "due",
+     "hyp": "due"
+    },
+    {
+     "op": "equal",
+     "ref": "to",
+     "hyp": "to"
+    },
+    {
+     "op": "equal",
+     "ref": "some",
+     "hyp": "some"
+    },
+    {
+     "op": "equal",
+     "ref": "maintenance",
+     "hyp": "maintenance"
+    },
+    {
+     "op": "equal",
+     "ref": "work",
+     "hyp": "work"
+    },
+    {
+     "op": "equal",
+     "ref": "so",
+     "hyp": "so"
+    },
+    {
+     "op": "equal",
+     "ref": "we",
+     "hyp": "we"
+    },
+    {
+     "op": "equal",
+     "ref": "used",
+     "hyp": "used"
+    },
+    {
+     "op": "equal",
+     "ref": "to",
+     "hyp": "to"
+    },
+    {
+     "op": "equal",
+     "ref": "have",
+     "hyp": "have"
+    },
+    {
+     "op": "equal",
+     "ref": "a",
+     "hyp": "a"
+    },
+    {
+     "op": "equal",
+     "ref": "long",
+     "hyp": "long"
+    },
+    {
+     "op": "equal",
+     "ref": "conversation",
+     "hyp": "conversation"
+    },
+    {
+     "op": "equal",
+     "ref": "by",
+     "hyp": "by"
+    },
+    {
+     "op": "equal",
+     "ref": "this",
+     "hyp": "this"
+    },
+    {
+     "op": "equal",
+     "ref": "time",
+     "hyp": "time"
+    },
+    {
+     "op": "equal",
+     "ref": "and",
+     "hyp": "and"
+    },
+    {
+     "op": "equal",
+     "ref": "after",
+     "hyp": "after"
+    },
+    {
+     "op": "equal",
+     "ref": "reaching",
+     "hyp": "reaching"
+    },
+    {
+     "op": "equal",
+     "ref": "the",
+     "hyp": "the"
+    },
+    {
+     "op": "equal",
+     "ref": "station",
+     "hyp": "station"
+    },
+    {
+     "op": "equal",
+     "ref": "i",
+     "hyp": "i"
+    },
+    {
+     "op": "equal",
+     "ref": "just",
+     "hyp": "just"
+    },
+    {
+     "op": "equal",
+     "ref": "helped",
+     "hyp": "helped"
+    },
+    {
+     "op": "equal",
+     "ref": "him",
+     "hyp": "him"
+    },
+    {
+     "op": "equal",
+     "ref": "to",
+     "hyp": "to"
+    },
+    {
+     "op": "equal",
+     "ref": "catch",
+     "hyp": "catch"
+    },
+    {
+     "op": "equal",
+     "ref": "his",
+     "hyp": "his"
+    },
+    {
+     "op": "equal",
+     "ref": "bus",
+     "hyp": "bus"
+    },
+    {
+     "op": "equal",
+     "ref": "to",
+     "hyp": "to"
+    },
+    {
+     "op": "equal",
+     "ref": "his",
+     "hyp": "his"
+    },
+    {
+     "op": "equal",
+     "ref": "place",
+     "hyp": "place"
+    },
+    {
+     "op": "equal",
+     "ref": "and",
+     "hyp": "and"
+    },
+    {
+     "op": "equal",
+     "ref": "it",
+     "hyp": "it"
+    },
+    {
+     "op": "equal",
+     "ref": "was",
+     "hyp": "was"
+    },
+    {
+     "op": "equal",
+     "ref": "very",
+     "hyp": "very"
+    },
+    {
+     "op": "equal",
+     "ref": "nice",
+     "hyp": "nice"
+    },
+    {
+     "op": "equal",
+     "ref": "because",
+     "hyp": "because"
+    },
+    {
+     "op": "equal",
+     "ref": "from",
+     "hyp": "from"
+    },
+    {
+     "op": "equal",
+     "ref": "my",
+     "hyp": "my"
+    },
+    {
+     "op": "equal",
+     "ref": "end",
+     "hyp": "end"
+    },
+    {
+     "op": "equal",
+     "ref": "also",
+     "hyp": "also"
+    },
+    {
+     "op": "equal",
+     "ref": "it",
+     "hyp": "it"
+    },
+    {
+     "op": "equal",
+     "ref": "was",
+     "hyp": "was"
+    },
+    {
+     "op": "equal",
+     "ref": "like",
+     "hyp": "like"
+    },
+    {
+     "op": "replace",
+     "ref": "i",
+     "hyp": "he"
+    },
+    {
+     "op": "equal",
+     "ref": "felt",
+     "hyp": "felt"
+    },
+    {
+     "op": "equal",
+     "ref": "so",
+     "hyp": "so"
+    },
+    {
+     "op": "equal",
+     "ref": "positive",
+     "hyp": "positive"
+    },
+    {
+     "op": "equal",
+     "ref": "after",
+     "hyp": "after"
+    },
+    {
+     "op": "equal",
+     "ref": "doing",
+     "hyp": "doing"
+    },
+    {
+     "op": "equal",
+     "ref": "that",
+     "hyp": "that"
+    },
+    {
+     "op": "replace",
+     "ref": "gesture",
+     "hyp": "just"
+    },
+    {
+     "op": "equal",
+     "ref": "towards",
+     "hyp": "towards"
+    },
+    {
+     "op": "equal",
+     "ref": "him",
+     "hyp": "him"
+    },
+    {
+     "op": "equal",
+     "ref": "because",
+     "hyp": "because"
+    },
+    {
+     "op": "equal",
+     "ref": "giving",
+     "hyp": "giving"
+    },
+    {
+     "op": "equal",
+     "ref": "a",
+     "hyp": "a"
+    },
+    {
+     "op": "equal",
+     "ref": "helping",
+     "hyp": "helping"
+    },
+    {
+     "op": "equal",
+     "ref": "hand",
+     "hyp": "hand"
+    },
+    {
+     "op": "equal",
+     "ref": "or",
+     "hyp": "or"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "giving"
+    },
+    {
+     "op": "equal",
+     "ref": "helping",
+     "hyp": "helping"
+    },
+    {
+     "op": "equal",
+     "ref": "someone",
+     "hyp": "someone"
+    },
+    {
+     "op": "equal",
+     "ref": "is",
+     "hyp": "is"
+    },
+    {
+     "op": "equal",
+     "ref": "a",
+     "hyp": "a"
+    },
+    {
+     "op": "equal",
+     "ref": "great",
+     "hyp": "great"
+    },
+    {
+     "op": "equal",
+     "ref": "thing",
+     "hyp": "thing"
+    },
+    {
+     "op": "equal",
+     "ref": "thats",
+     "hyp": "thats"
+    },
+    {
+     "op": "equal",
+     "ref": "what",
+     "hyp": "what"
+    },
+    {
+     "op": "equal",
+     "ref": "i",
+     "hyp": "i"
+    },
+    {
+     "op": "equal",
+     "ref": "think",
+     "hyp": "think"
+    },
+    {
+     "op": "equal",
+     "ref": "so",
+     "hyp": "so"
+    },
+    {
+     "op": "equal",
+     "ref": "yes",
+     "hyp": "yes"
+    },
+    {
+     "op": "equal",
+     "ref": "and",
+     "hyp": "and"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "from"
+    },
+    {
+     "op": "equal",
+     "ref": "another",
+     "hyp": "another"
+    },
+    {
+     "op": "equal",
+     "ref": "is",
+     "hyp": "is"
+    },
+    {
+     "op": "equal",
+     "ref": "that",
+     "hyp": "that"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "my"
+    },
+    {
+     "op": "equal",
+     "ref": "me",
+     "hyp": "me"
+    },
+    {
+     "op": "equal",
+     "ref": "and",
+     "hyp": "and"
+    },
+    {
+     "op": "equal",
+     "ref": "my",
+     "hyp": "my"
+    },
+    {
+     "op": "equal",
+     "ref": "father",
+     "hyp": "father"
+    },
+    {
+     "op": "equal",
+     "ref": "was",
+     "hyp": "was"
+    },
+    {
+     "op": "equal",
+     "ref": "traveling",
+     "hyp": "traveling"
+    },
+    {
+     "op": "equal",
+     "ref": "on",
+     "hyp": "on"
+    },
+    {
+     "op": "equal",
+     "ref": "a",
+     "hyp": "a"
+    },
+    {
+     "op": "equal",
+     "ref": "bike",
+     "hyp": "bike"
+    },
+    {
+     "op": "equal",
+     "ref": "and",
+     "hyp": "and"
+    },
+    {
+     "op": "equal",
+     "ref": "suddenly",
+     "hyp": "suddenly"
+    },
+    {
+     "op": "equal",
+     "ref": "the",
+     "hyp": "the"
+    },
+    {
+     "op": "equal",
+     "ref": "tire",
+     "hyp": "tire"
+    },
+    {
+     "op": "equal",
+     "ref": "got",
+     "hyp": "got"
+    },
+    {
+     "op": "equal",
+     "ref": "punctured",
+     "hyp": "punctured"
+    },
+    {
+     "op": "equal",
+     "ref": "and",
+     "hyp": "and"
+    },
+    {
+     "op": "equal",
+     "ref": "we",
+     "hyp": "we"
+    },
+    {
+     "op": "equal",
+     "ref": "were",
+     "hyp": "were"
+    },
+    {
+     "op": "equal",
+     "ref": "very",
+     "hyp": "very"
+    },
+    {
+     "op": "equal",
+     "ref": "distant",
+     "hyp": "distant"
+    },
+    {
+     "op": "equal",
+     "ref": "from",
+     "hyp": "from"
+    },
+    {
+     "op": "equal",
+     "ref": "our",
+     "hyp": "our"
+    },
+    {
+     "op": "equal",
+     "ref": "hometown",
+     "hyp": "hometown"
+    },
+    {
+     "op": "equal",
+     "ref": "so",
+     "hyp": "so"
+    },
+    {
+     "op": "equal",
+     "ref": "we",
+     "hyp": "we"
+    },
+    {
+     "op": "equal",
+     "ref": "dont",
+     "hyp": "dont"
+    },
+    {
+     "op": "equal",
+     "ref": "know",
+     "hyp": "know"
+    },
+    {
+     "op": "equal",
+     "ref": "any",
+     "hyp": "any"
+    },
+    {
+     "op": "equal",
+     "ref": "people",
+     "hyp": "people"
+    },
+    {
+     "op": "equal",
+     "ref": "there",
+     "hyp": "there"
+    },
+    {
+     "op": "equal",
+     "ref": "but",
+     "hyp": "but"
+    },
+    {
+     "op": "equal",
+     "ref": "somehow",
+     "hyp": "somehow"
+    },
+    {
+     "op": "equal",
+     "ref": "there",
+     "hyp": "there"
+    },
+    {
+     "op": "equal",
+     "ref": "were",
+     "hyp": "were"
+    },
+    {
+     "op": "equal",
+     "ref": "some",
+     "hyp": "some"
+    },
+    {
+     "op": "equal",
+     "ref": "auto",
+     "hyp": "auto"
+    },
+    {
+     "op": "equal",
+     "ref": "drivers",
+     "hyp": "drivers"
+    },
+    {
+     "op": "equal",
+     "ref": "so",
+     "hyp": "so"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "they"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "were"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "like"
+    },
+    {
+     "op": "equal",
+     "ref": "we",
+     "hyp": "we"
+    },
+    {
+     "op": "equal",
+     "ref": "just",
+     "hyp": "just"
+    },
+    {
+     "op": "equal",
+     "ref": "asked",
+     "hyp": "asked"
+    },
+    {
+     "op": "equal",
+     "ref": "them",
+     "hyp": "them"
+    },
+    {
+     "op": "equal",
+     "ref": "is",
+     "hyp": "is"
+    },
+    {
+     "op": "equal",
+     "ref": "there",
+     "hyp": "there"
+    },
+    {
+     "op": "equal",
+     "ref": "any",
+     "hyp": "any"
+    },
+    {
+     "op": "equal",
+     "ref": "puncture",
+     "hyp": "puncture"
+    },
+    {
+     "op": "equal",
+     "ref": "shop",
+     "hyp": "shop"
+    },
+    {
+     "op": "equal",
+     "ref": "near",
+     "hyp": "near"
+    },
+    {
+     "op": "equal",
+     "ref": "that",
+     "hyp": "that"
+    },
+    {
+     "op": "equal",
+     "ref": "place",
+     "hyp": "place"
+    },
+    {
+     "op": "equal",
+     "ref": "and",
+     "hyp": "and"
+    },
+    {
+     "op": "equal",
+     "ref": "they",
+     "hyp": "they"
+    },
+    {
+     "op": "equal",
+     "ref": "were",
+     "hyp": "were"
+    },
+    {
+     "op": "equal",
+     "ref": "like",
+     "hyp": "like"
+    },
+    {
+     "op": "equal",
+     "ref": "its",
+     "hyp": "its"
+    },
+    {
+     "op": "equal",
+     "ref": "actually",
+     "hyp": "actually"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "a"
+    },
+    {
+     "op": "equal",
+     "ref": "little",
+     "hyp": "little"
+    },
+    {
+     "op": "equal",
+     "ref": "far",
+     "hyp": "far"
+    },
+    {
+     "op": "equal",
+     "ref": "and",
+     "hyp": "and"
+    },
+    {
+     "op": "equal",
+     "ref": "they",
+     "hyp": "they"
+    },
+    {
+     "op": "equal",
+     "ref": "were",
+     "hyp": "were"
+    },
+    {
+     "op": "equal",
+     "ref": "like",
+     "hyp": "like"
+    },
+    {
+     "op": "equal",
+     "ref": "well",
+     "hyp": "well"
+    },
+    {
+     "op": "equal",
+     "ref": "go",
+     "hyp": "go"
+    },
+    {
+     "op": "equal",
+     "ref": "together",
+     "hyp": "together"
+    },
+    {
+     "op": "equal",
+     "ref": "and",
+     "hyp": "and"
+    },
+    {
+     "op": "equal",
+     "ref": "we",
+     "hyp": "we"
+    },
+    {
+     "op": "equal",
+     "ref": "will",
+     "hyp": "will"
+    },
+    {
+     "op": "equal",
+     "ref": "call",
+     "hyp": "call"
+    },
+    {
+     "op": "equal",
+     "ref": "him",
+     "hyp": "him"
+    },
+    {
+     "op": "equal",
+     "ref": "and",
+     "hyp": "and"
+    },
+    {
+     "op": "equal",
+     "ref": "let",
+     "hyp": "let"
+    },
+    {
+     "op": "equal",
+     "ref": "you",
+     "hyp": "you"
+    },
+    {
+     "op": "equal",
+     "ref": "know",
+     "hyp": "know"
+    },
+    {
+     "op": "equal",
+     "ref": "and",
+     "hyp": "and"
+    },
+    {
+     "op": "equal",
+     "ref": "they",
+     "hyp": "they"
+    },
+    {
+     "op": "equal",
+     "ref": "actually",
+     "hyp": "actually"
+    },
+    {
+     "op": "equal",
+     "ref": "really",
+     "hyp": "really"
+    },
+    {
+     "op": "equal",
+     "ref": "helped",
+     "hyp": "helped"
+    },
+    {
+     "op": "equal",
+     "ref": "us",
+     "hyp": "us"
+    },
+    {
+     "op": "equal",
+     "ref": "in",
+     "hyp": "in"
+    },
+    {
+     "op": "equal",
+     "ref": "making",
+     "hyp": "making"
+    },
+    {
+     "op": "equal",
+     "ref": "it",
+     "hyp": "it"
+    },
+    {
+     "op": "equal",
+     "ref": "repairing",
+     "hyp": "repairing"
+    },
+    {
+     "op": "equal",
+     "ref": "the",
+     "hyp": "the"
+    },
+    {
+     "op": "equal",
+     "ref": "tire",
+     "hyp": "tire"
+    },
+    {
+     "op": "equal",
+     "ref": "and",
+     "hyp": "and"
+    },
+    {
+     "op": "delete",
+     "ref": "all",
+     "hyp": ""
+    },
+    {
+     "op": "equal",
+     "ref": "they",
+     "hyp": "they"
+    },
+    {
+     "op": "equal",
+     "ref": "were",
+     "hyp": "were"
+    },
+    {
+     "op": "equal",
+     "ref": "literally",
+     "hyp": "literally"
+    },
+    {
+     "op": "equal",
+     "ref": "there",
+     "hyp": "there"
+    },
+    {
+     "op": "equal",
+     "ref": "until",
+     "hyp": "until"
+    },
+    {
+     "op": "equal",
+     "ref": "the",
+     "hyp": "the"
+    },
+    {
+     "op": "equal",
+     "ref": "tire",
+     "hyp": "tire"
+    },
+    {
+     "op": "equal",
+     "ref": "was",
+     "hyp": "was"
+    },
+    {
+     "op": "equal",
+     "ref": "ready",
+     "hyp": "ready"
+    },
+    {
+     "op": "equal",
+     "ref": "and",
+     "hyp": "and"
+    },
+    {
+     "op": "equal",
+     "ref": "they",
+     "hyp": "they"
+    },
+    {
+     "op": "equal",
+     "ref": "made",
+     "hyp": "made"
+    },
+    {
+     "op": "equal",
+     "ref": "all",
+     "hyp": "all"
+    },
+    {
+     "op": "equal",
+     "ref": "the",
+     "hyp": "the"
+    },
+    {
+     "op": "equal",
+     "ref": "arrangements",
+     "hyp": "arrangements"
+    },
+    {
+     "op": "equal",
+     "ref": "and",
+     "hyp": "and"
+    },
+    {
+     "op": "equal",
+     "ref": "we",
+     "hyp": "we"
+    },
+    {
+     "op": "equal",
+     "ref": "thought",
+     "hyp": "thought"
+    },
+    {
+     "op": "equal",
+     "ref": "that",
+     "hyp": "that"
+    },
+    {
+     "op": "equal",
+     "ref": "they",
+     "hyp": "they"
+    },
+    {
+     "op": "equal",
+     "ref": "will",
+     "hyp": "will"
+    },
+    {
+     "op": "equal",
+     "ref": "ask",
+     "hyp": "ask"
+    },
+    {
+     "op": "equal",
+     "ref": "for",
+     "hyp": "for"
+    },
+    {
+     "op": "equal",
+     "ref": "a",
+     "hyp": "a"
+    },
+    {
+     "op": "equal",
+     "ref": "huge",
+     "hyp": "huge"
+    },
+    {
+     "op": "equal",
+     "ref": "money",
+     "hyp": "money"
+    },
+    {
+     "op": "equal",
+     "ref": "as",
+     "hyp": "as"
+    },
+    {
+     "op": "equal",
+     "ref": "a",
+     "hyp": "a"
+    },
+    {
+     "op": "replace",
+     "ref": "fare",
+     "hyp": "fair"
+    },
+    {
+     "op": "equal",
+     "ref": "of",
+     "hyp": "of"
+    },
+    {
+     "op": "replace",
+     "ref": "that",
+     "hyp": "there"
+    },
+    {
+     "op": "equal",
+     "ref": "because",
+     "hyp": "because"
+    },
+    {
+     "op": "equal",
+     "ref": "in",
+     "hyp": "in"
+    },
+    {
+     "op": "replace",
+     "ref": "their",
+     "hyp": "there"
+    },
+    {
+     "op": "replace",
+     "ref": "vehicle",
+     "hyp": "work"
+    },
+    {
+     "op": "replace",
+     "ref": "in",
+     "hyp": "and"
+    },
+    {
+     "op": "replace",
+     "ref": "their",
+     "hyp": "there"
+    },
+    {
+     "op": "replace",
+     "ref": "auto",
+     "hyp": "what"
+    },
+    {
+     "op": "equal",
+     "ref": "only",
+     "hyp": "only"
+    },
+    {
+     "op": "equal",
+     "ref": "we",
+     "hyp": "we"
+    },
+    {
+     "op": "equal",
+     "ref": "just",
+     "hyp": "just"
+    },
+    {
+     "op": "equal",
+     "ref": "traveled",
+     "hyp": "traveled"
+    },
+    {
+     "op": "equal",
+     "ref": "like",
+     "hyp": "like"
+    },
+    {
+     "op": "equal",
+     "ref": "to",
+     "hyp": "to"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "me"
+    },
+    {
+     "op": "equal",
+     "ref": "go",
+     "hyp": "go"
+    },
+    {
+     "op": "equal",
+     "ref": "to",
+     "hyp": "to"
+    },
+    {
+     "op": "equal",
+     "ref": "the",
+     "hyp": "the"
+    },
+    {
+     "op": "equal",
+     "ref": "workshop",
+     "hyp": "workshop"
+    },
+    {
+     "op": "equal",
+     "ref": "and",
+     "hyp": "and"
+    },
+    {
+     "op": "equal",
+     "ref": "all",
+     "hyp": "all"
+    },
+    {
+     "op": "equal",
+     "ref": "so",
+     "hyp": "so"
+    },
+    {
+     "op": "equal",
+     "ref": "but",
+     "hyp": "but"
+    },
+    {
+     "op": "equal",
+     "ref": "when",
+     "hyp": "when"
+    },
+    {
+     "op": "equal",
+     "ref": "they",
+     "hyp": "they"
+    },
+    {
+     "op": "equal",
+     "ref": "asked",
+     "hyp": "asked"
+    },
+    {
+     "op": "equal",
+     "ref": "about",
+     "hyp": "about"
+    },
+    {
+     "op": "equal",
+     "ref": "the",
+     "hyp": "the"
+    },
+    {
+     "op": "replace",
+     "ref": "fare",
+     "hyp": "fair"
+    },
+    {
+     "op": "equal",
+     "ref": "and",
+     "hyp": "and"
+    },
+    {
+     "op": "equal",
+     "ref": "all",
+     "hyp": "all"
+    },
+    {
+     "op": "equal",
+     "ref": "we",
+     "hyp": "we"
+    },
+    {
+     "op": "equal",
+     "ref": "were",
+     "hyp": "were"
+    },
+    {
+     "op": "equal",
+     "ref": "just",
+     "hyp": "just"
+    },
+    {
+     "op": "equal",
+     "ref": "surprised",
+     "hyp": "surprised"
+    },
+    {
+     "op": "equal",
+     "ref": "because",
+     "hyp": "because"
+    },
+    {
+     "op": "equal",
+     "ref": "it",
+     "hyp": "it"
+    },
+    {
+     "op": "equal",
+     "ref": "was",
+     "hyp": "was"
+    },
+    {
+     "op": "equal",
+     "ref": "really",
+     "hyp": "really"
+    },
+    {
+     "op": "equal",
+     "ref": "very",
+     "hyp": "very"
+    },
+    {
+     "op": "equal",
+     "ref": "like",
+     "hyp": "like"
+    },
+    {
+     "op": "equal",
+     "ref": "reasonable",
+     "hyp": "reasonable"
+    },
+    {
+     "op": "delete",
+     "ref": "rate",
+     "hyp": ""
+    },
+    {
+     "op": "replace",
+     "ref": "only",
+     "hyp": "right"
+    },
+    {
+     "op": "equal",
+     "ref": "usually",
+     "hyp": "usually"
+    },
+    {
+     "op": "equal",
+     "ref": "people",
+     "hyp": "people"
+    },
+    {
+     "op": "equal",
+     "ref": "will",
+     "hyp": "will"
+    },
+    {
+     "op": "equal",
+     "ref": "make",
+     "hyp": "make"
+    },
+    {
+     "op": "equal",
+     "ref": "use",
+     "hyp": "use"
+    },
+    {
+     "op": "equal",
+     "ref": "of",
+     "hyp": "of"
+    },
+    {
+     "op": "equal",
+     "ref": "the",
+     "hyp": "the"
+    },
+    {
+     "op": "equal",
+     "ref": "situation",
+     "hyp": "situation"
+    },
+    {
+     "op": "equal",
+     "ref": "but",
+     "hyp": "but"
+    },
+    {
+     "op": "equal",
+     "ref": "they",
+     "hyp": "they"
+    },
+    {
+     "op": "equal",
+     "ref": "didnt",
+     "hyp": "didnt"
+    },
+    {
+     "op": "equal",
+     "ref": "do",
+     "hyp": "do"
+    },
+    {
+     "op": "equal",
+     "ref": "that",
+     "hyp": "that"
+    },
+    {
+     "op": "equal",
+     "ref": "and",
+     "hyp": "and"
+    },
+    {
+     "op": "equal",
+     "ref": "that",
+     "hyp": "that"
+    },
+    {
+     "op": "equal",
+     "ref": "was",
+     "hyp": "was"
+    },
+    {
+     "op": "equal",
+     "ref": "really",
+     "hyp": "really"
+    },
+    {
+     "op": "equal",
+     "ref": "good",
+     "hyp": "good"
+    },
+    {
+     "op": "equal",
+     "ref": "yes",
+     "hyp": "yes"
+    },
+    {
+     "op": "equal",
+     "ref": "actually",
+     "hyp": "actually"
+    },
+    {
+     "op": "equal",
+     "ref": "it",
+     "hyp": "it"
+    },
+    {
+     "op": "equal",
+     "ref": "was",
+     "hyp": "was"
+    },
+    {
+     "op": "equal",
+     "ref": "a",
+     "hyp": "a"
+    },
+    {
+     "op": "equal",
+     "ref": "kind",
+     "hyp": "kind"
+    },
+    {
+     "op": "replace",
+     "ref": "gesture",
+     "hyp": "just"
+    },
+    {
+     "op": "replace",
+     "ref": "towards",
+     "hyp": "a"
+    },
+    {
+     "op": "replace",
+     "ref": "us",
+     "hyp": "actually"
+    },
+    {
+     "op": "equal",
+     "ref": "actually",
+     "hyp": "actually"
+    },
+    {
+     "op": "equal",
+     "ref": "if",
+     "hyp": "if"
+    },
+    {
+     "op": "equal",
+     "ref": "you",
+     "hyp": "you"
+    },
+    {
+     "op": "equal",
+     "ref": "have",
+     "hyp": "have"
+    },
+    {
+     "op": "equal",
+     "ref": "any",
+     "hyp": "any"
+    },
+    {
+     "op": "equal",
+     "ref": "stories",
+     "hyp": "stories"
+    },
+    {
+     "op": "equal",
+     "ref": "to",
+     "hyp": "to"
+    },
+    {
+     "op": "equal",
+     "ref": "tell",
+     "hyp": "tell"
+    },
+    {
+     "op": "equal",
+     "ref": "we",
+     "hyp": "we"
+    },
+    {
+     "op": "equal",
+     "ref": "can",
+     "hyp": "can"
+    },
+    {
+     "op": "equal",
+     "ref": "talk",
+     "hyp": "talk"
+    },
+    {
+     "op": "equal",
+     "ref": "more",
+     "hyp": "more"
+    },
+    {
+     "op": "equal",
+     "ref": "because",
+     "hyp": "because"
+    },
+    {
+     "op": "equal",
+     "ref": "its",
+     "hyp": "its"
+    },
+    {
+     "op": "equal",
+     "ref": "only",
+     "hyp": "only"
+    },
+    {
+     "op": "equal",
+     "ref": "7",
+     "hyp": "7"
+    },
+    {
+     "op": "equal",
+     "ref": "minutes",
+     "hyp": "minutes"
+    },
+    {
+     "op": "equal",
+     "ref": "is",
+     "hyp": "is"
+    },
+    {
+     "op": "equal",
+     "ref": "done",
+     "hyp": "done"
+    },
+    {
+     "op": "equal",
+     "ref": "but",
+     "hyp": "but"
+    },
+    {
+     "op": "equal",
+     "ref": "anyway",
+     "hyp": "anyway"
+    },
+    {
+     "op": "equal",
+     "ref": "it",
+     "hyp": "it"
+    },
+    {
+     "op": "equal",
+     "ref": "is",
+     "hyp": "is"
+    },
+    {
+     "op": "equal",
+     "ref": "actually",
+     "hyp": "actually"
+    },
+    {
+     "op": "equal",
+     "ref": "a",
+     "hyp": "a"
+    },
+    {
+     "op": "equal",
+     "ref": "simple",
+     "hyp": "simple"
+    },
+    {
+     "op": "equal",
+     "ref": "topic",
+     "hyp": "topic"
+    },
+    {
+     "op": "equal",
+     "ref": "so",
+     "hyp": "so"
+    },
+    {
+     "op": "equal",
+     "ref": "if",
+     "hyp": "if"
+    },
+    {
+     "op": "equal",
+     "ref": "you",
+     "hyp": "you"
+    },
+    {
+     "op": "equal",
+     "ref": "want",
+     "hyp": "want"
+    },
+    {
+     "op": "equal",
+     "ref": "to",
+     "hyp": "to"
+    },
+    {
+     "op": "equal",
+     "ref": "talk",
+     "hyp": "talk"
+    },
+    {
+     "op": "equal",
+     "ref": "more",
+     "hyp": "more"
+    },
+    {
+     "op": "equal",
+     "ref": "we",
+     "hyp": "we"
+    },
+    {
+     "op": "equal",
+     "ref": "can",
+     "hyp": "can"
+    },
+    {
+     "op": "equal",
+     "ref": "actually",
+     "hyp": "actually"
+    },
+    {
+     "op": "equal",
+     "ref": "make",
+     "hyp": "make"
+    },
+    {
+     "op": "delete",
+     "ref": "it",
+     "hyp": ""
+    },
+    {
+     "op": "delete",
+     "ref": "to",
+     "hyp": ""
+    },
+    {
+     "op": "replace",
+     "ref": "20",
+     "hyp": "you"
+    },
+    {
+     "op": "replace",
+     "ref": "minutes",
+     "hyp": "can"
+    },
+    {
+     "op": "replace",
+     "ref": "oh",
+     "hyp": "tell"
+    },
+    {
+     "op": "replace",
+     "ref": "yes",
+     "hyp": "me"
+    },
+    {
+     "op": "replace",
+     "ref": "oh",
+     "hyp": "well"
+    },
+    {
+     "op": "equal",
+     "ref": "then",
+     "hyp": "then"
+    },
+    {
+     "op": "equal",
+     "ref": "whatever",
+     "hyp": "whatever"
+    },
+    {
+     "op": "equal",
+     "ref": "i",
+     "hyp": "i"
+    },
+    {
+     "op": "equal",
+     "ref": "what",
+     "hyp": "what"
+    },
+    {
+     "op": "equal",
+     "ref": "i",
+     "hyp": "i"
+    },
+    {
+     "op": "equal",
+     "ref": "said",
+     "hyp": "said"
+    },
+    {
+     "op": "equal",
+     "ref": "was",
+     "hyp": "was"
+    },
+    {
+     "op": "equal",
+     "ref": "just",
+     "hyp": "just"
+    },
+    {
+     "op": "equal",
+     "ref": "physical",
+     "hyp": "physical"
+    },
+    {
+     "op": "equal",
+     "ref": "help",
+     "hyp": "help"
+    },
+    {
+     "op": "equal",
+     "ref": "like",
+     "hyp": "like"
+    },
+    {
+     "op": "equal",
+     "ref": "literally",
+     "hyp": "literally"
+    },
+    {
+     "op": "equal",
+     "ref": "physical",
+     "hyp": "physical"
+    },
+    {
+     "op": "equal",
+     "ref": "help",
+     "hyp": "help"
+    },
+    {
+     "op": "equal",
+     "ref": "so",
+     "hyp": "so"
+    },
+    {
+     "op": "equal",
+     "ref": "there",
+     "hyp": "there"
+    },
+    {
+     "op": "equal",
+     "ref": "will",
+     "hyp": "will"
+    },
+    {
+     "op": "equal",
+     "ref": "be",
+     "hyp": "be"
+    },
+    {
+     "op": "equal",
+     "ref": "people",
+     "hyp": "people"
+    },
+    {
+     "op": "equal",
+     "ref": "actually",
+     "hyp": "actually"
+    },
+    {
+     "op": "equal",
+     "ref": "they",
+     "hyp": "they"
+    },
+    {
+     "op": "equal",
+     "ref": "want",
+     "hyp": "want"
+    },
+    {
+     "op": "equal",
+     "ref": "once",
+     "hyp": "once"
+    },
+    {
+     "op": "equal",
+     "ref": "i",
+     "hyp": "i"
+    },
+    {
+     "op": "equal",
+     "ref": "met",
+     "hyp": "met"
+    },
+    {
+     "op": "equal",
+     "ref": "a",
+     "hyp": "a"
+    },
+    {
+     "op": "equal",
+     "ref": "guy",
+     "hyp": "guy"
+    },
+    {
+     "op": "equal",
+     "ref": "on",
+     "hyp": "on"
+    },
+    {
+     "op": "replace",
+     "ref": "a",
+     "hyp": "it"
+    },
+    {
+     "op": "equal",
+     "ref": "like",
+     "hyp": "like"
+    },
+    {
+     "op": "equal",
+     "ref": "we",
+     "hyp": "we"
+    },
+    {
+     "op": "equal",
+     "ref": "were",
+     "hyp": "were"
+    },
+    {
+     "op": "equal",
+     "ref": "going",
+     "hyp": "going"
+    },
+    {
+     "op": "equal",
+     "ref": "on",
+     "hyp": "on"
+    },
+    {
+     "op": "equal",
+     "ref": "a",
+     "hyp": "a"
+    },
+    {
+     "op": "equal",
+     "ref": "beach",
+     "hyp": "beach"
+    },
+    {
+     "op": "equal",
+     "ref": "so",
+     "hyp": "so"
+    },
+    {
+     "op": "equal",
+     "ref": "1",
+     "hyp": "1"
+    },
+    {
+     "op": "equal",
+     "ref": "day",
+     "hyp": "day"
+    },
+    {
+     "op": "equal",
+     "ref": "i",
+     "hyp": "i"
+    },
+    {
+     "op": "equal",
+     "ref": "met",
+     "hyp": "met"
+    },
+    {
+     "op": "equal",
+     "ref": "a",
+     "hyp": "a"
+    },
+    {
+     "op": "equal",
+     "ref": "guy",
+     "hyp": "guy"
+    },
+    {
+     "op": "equal",
+     "ref": "its",
+     "hyp": "its"
+    },
+    {
+     "op": "equal",
+     "ref": "actually",
+     "hyp": "actually"
+    },
+    {
+     "op": "equal",
+     "ref": "old",
+     "hyp": "old"
+    },
+    {
+     "op": "equal",
+     "ref": "and",
+     "hyp": "and"
+    },
+    {
+     "op": "equal",
+     "ref": "sometimes",
+     "hyp": "sometimes"
+    },
+    {
+     "op": "equal",
+     "ref": "people",
+     "hyp": "people"
+    },
+    {
+     "op": "equal",
+     "ref": "just",
+     "hyp": "just"
+    },
+    {
+     "op": "equal",
+     "ref": "want",
+     "hyp": "want"
+    },
+    {
+     "op": "equal",
+     "ref": "to",
+     "hyp": "to"
+    },
+    {
+     "op": "equal",
+     "ref": "talk",
+     "hyp": "talk"
+    },
+    {
+     "op": "equal",
+     "ref": "they",
+     "hyp": "they"
+    },
+    {
+     "op": "equal",
+     "ref": "need",
+     "hyp": "need"
+    },
+    {
+     "op": "equal",
+     "ref": "somebody",
+     "hyp": "somebody"
+    },
+    {
+     "op": "equal",
+     "ref": "to",
+     "hyp": "to"
+    },
+    {
+     "op": "equal",
+     "ref": "share",
+     "hyp": "share"
+    },
+    {
+     "op": "equal",
+     "ref": "their",
+     "hyp": "their"
+    },
+    {
+     "op": "equal",
+     "ref": "problems",
+     "hyp": "problems"
+    },
+    {
+     "op": "equal",
+     "ref": "even",
+     "hyp": "even"
+    },
+    {
+     "op": "equal",
+     "ref": "though",
+     "hyp": "though"
+    },
+    {
+     "op": "equal",
+     "ref": "we",
+     "hyp": "we"
+    },
+    {
+     "op": "equal",
+     "ref": "dont",
+     "hyp": "dont"
+    },
+    {
+     "op": "equal",
+     "ref": "know",
+     "hyp": "know"
+    },
+    {
+     "op": "equal",
+     "ref": "or",
+     "hyp": "or"
+    },
+    {
+     "op": "equal",
+     "ref": "they",
+     "hyp": "they"
+    },
+    {
+     "op": "equal",
+     "ref": "dont",
+     "hyp": "dont"
+    },
+    {
+     "op": "equal",
+     "ref": "know",
+     "hyp": "know"
+    },
+    {
+     "op": "equal",
+     "ref": "us",
+     "hyp": "us"
+    },
+    {
+     "op": "equal",
+     "ref": "they",
+     "hyp": "they"
+    },
+    {
+     "op": "equal",
+     "ref": "just",
+     "hyp": "just"
+    },
+    {
+     "op": "equal",
+     "ref": "want",
+     "hyp": "want"
+    },
+    {
+     "op": "equal",
+     "ref": "to",
+     "hyp": "to"
+    },
+    {
+     "op": "equal",
+     "ref": "talk",
+     "hyp": "talk"
+    },
+    {
+     "op": "equal",
+     "ref": "something",
+     "hyp": "something"
+    },
+    {
+     "op": "equal",
+     "ref": "to",
+     "hyp": "to"
+    },
+    {
+     "op": "equal",
+     "ref": "someone",
+     "hyp": "someone"
+    },
+    {
+     "op": "equal",
+     "ref": "so",
+     "hyp": "so"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "he"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "was"
+    },
+    {
+     "op": "equal",
+     "ref": "he",
+     "hyp": "he"
+    },
+    {
+     "op": "equal",
+     "ref": "was",
+     "hyp": "was"
+    },
+    {
+     "op": "equal",
+     "ref": "sharing",
+     "hyp": "sharing"
+    },
+    {
+     "op": "equal",
+     "ref": "problems",
+     "hyp": "problems"
+    },
+    {
+     "op": "equal",
+     "ref": "of",
+     "hyp": "of"
+    },
+    {
+     "op": "equal",
+     "ref": "his",
+     "hyp": "his"
+    },
+    {
+     "op": "equal",
+     "ref": "family",
+     "hyp": "family"
+    },
+    {
+     "op": "equal",
+     "ref": "like",
+     "hyp": "like"
+    },
+    {
+     "op": "equal",
+     "ref": "about",
+     "hyp": "about"
+    },
+    {
+     "op": "equal",
+     "ref": "their",
+     "hyp": "their"
+    },
+    {
+     "op": "equal",
+     "ref": "daughter",
+     "hyp": "daughter"
+    },
+    {
+     "op": "equal",
+     "ref": "and",
+     "hyp": "and"
+    },
+    {
+     "op": "equal",
+     "ref": "son",
+     "hyp": "son"
+    },
+    {
+     "op": "equal",
+     "ref": "so",
+     "hyp": "so"
+    },
+    {
+     "op": "equal",
+     "ref": "sometimes",
+     "hyp": "sometimes"
+    },
+    {
+     "op": "equal",
+     "ref": "they",
+     "hyp": "they"
+    },
+    {
+     "op": "equal",
+     "ref": "just",
+     "hyp": "just"
+    },
+    {
+     "op": "equal",
+     "ref": "need",
+     "hyp": "need"
+    },
+    {
+     "op": "equal",
+     "ref": "someone",
+     "hyp": "someone"
+    },
+    {
+     "op": "equal",
+     "ref": "to",
+     "hyp": "to"
+    },
+    {
+     "op": "equal",
+     "ref": "talk",
+     "hyp": "talk"
+    },
+    {
+     "op": "equal",
+     "ref": "even",
+     "hyp": "even"
+    },
+    {
+     "op": "equal",
+     "ref": "they",
+     "hyp": "they"
+    },
+    {
+     "op": "equal",
+     "ref": "feel",
+     "hyp": "feel"
+    },
+    {
+     "op": "equal",
+     "ref": "like",
+     "hyp": "like"
+    },
+    {
+     "op": "equal",
+     "ref": "there",
+     "hyp": "there"
+    },
+    {
+     "op": "equal",
+     "ref": "is",
+     "hyp": "is"
+    },
+    {
+     "op": "equal",
+     "ref": "somebody",
+     "hyp": "somebody"
+    },
+    {
+     "op": "equal",
+     "ref": "to",
+     "hyp": "to"
+    },
+    {
+     "op": "equal",
+     "ref": "listen",
+     "hyp": "listen"
+    },
+    {
+     "op": "equal",
+     "ref": "to",
+     "hyp": "to"
+    },
+    {
+     "op": "equal",
+     "ref": "them",
+     "hyp": "them"
+    },
+    {
+     "op": "replace",
+     "ref": "it",
+     "hyp": "he"
+    },
+    {
+     "op": "equal",
+     "ref": "also",
+     "hyp": "also"
+    },
+    {
+     "op": "equal",
+     "ref": "gives",
+     "hyp": "gives"
+    },
+    {
+     "op": "equal",
+     "ref": "a",
+     "hyp": "a"
+    },
+    {
+     "op": "equal",
+     "ref": "certain",
+     "hyp": "certain"
+    },
+    {
+     "op": "equal",
+     "ref": "impact",
+     "hyp": "impact"
+    },
+    {
+     "op": "equal",
+     "ref": "on",
+     "hyp": "on"
+    },
+    {
+     "op": "equal",
+     "ref": "their",
+     "hyp": "their"
+    },
+    {
+     "op": "replace",
+     "ref": "life",
+     "hyp": "lives"
+    },
+    {
+     "op": "equal",
+     "ref": "yes",
+     "hyp": "yes"
+    },
+    {
+     "op": "equal",
+     "ref": "so",
+     "hyp": "so"
+    },
+    {
+     "op": "equal",
+     "ref": "thats",
+     "hyp": "thats"
+    },
+    {
+     "op": "equal",
+     "ref": "what",
+     "hyp": "what"
+    },
+    {
+     "op": "equal",
+     "ref": "anything",
+     "hyp": "anything"
+    },
+    {
+     "op": "equal",
+     "ref": "else",
+     "hyp": "else"
+    },
+    {
+     "op": "delete",
+     "ref": "yes",
+     "hyp": ""
+    },
+    {
+     "op": "delete",
+     "ref": "yes",
+     "hyp": ""
+    },
+    {
+     "op": "delete",
+     "ref": "yes",
+     "hyp": ""
+    },
+    {
+     "op": "equal",
+     "ref": "yes",
+     "hyp": "yes"
+    },
+    {
+     "op": "equal",
+     "ref": "yes",
+     "hyp": "yes"
+    },
+    {
+     "op": "equal",
+     "ref": "of",
+     "hyp": "of"
+    },
+    {
+     "op": "equal",
+     "ref": "course",
+     "hyp": "course"
+    },
+    {
+     "op": "equal",
+     "ref": "the",
+     "hyp": "the"
+    },
+    {
+     "op": "equal",
+     "ref": "thing",
+     "hyp": "thing"
+    },
+    {
+     "op": "equal",
+     "ref": "is",
+     "hyp": "is"
+    },
+    {
+     "op": "equal",
+     "ref": "that",
+     "hyp": "that"
+    },
+    {
+     "op": "equal",
+     "ref": "1",
+     "hyp": "1"
+    },
+    {
+     "op": "equal",
+     "ref": "smile",
+     "hyp": "smile"
+    },
+    {
+     "op": "equal",
+     "ref": "can",
+     "hyp": "can"
+    },
+    {
+     "op": "equal",
+     "ref": "change",
+     "hyp": "change"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "1"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "stay"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "yes"
+    },
+    {
+     "op": "replace",
+     "ref": "ones",
+     "hyp": "yes"
+    },
+    {
+     "op": "replace",
+     "ref": "day",
+     "hyp": "yes"
+    },
+    {
+     "op": "equal",
+     "ref": "like",
+     "hyp": "like"
+    },
+    {
+     "op": "equal",
+     "ref": "for",
+     "hyp": "for"
+    },
+    {
+     "op": "equal",
+     "ref": "example",
+     "hyp": "example"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "if"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "we"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "are"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "going"
+    },
+    {
+     "op": "equal",
+     "ref": "if",
+     "hyp": "if"
+    },
+    {
+     "op": "equal",
+     "ref": "we",
+     "hyp": "we"
+    },
+    {
+     "op": "equal",
+     "ref": "are",
+     "hyp": "are"
+    },
+    {
+     "op": "equal",
+     "ref": "going",
+     "hyp": "going"
+    },
+    {
+     "op": "equal",
+     "ref": "to",
+     "hyp": "to"
+    },
+    {
+     "op": "equal",
+     "ref": "a",
+     "hyp": "a"
+    },
+    {
+     "op": "equal",
+     "ref": "school",
+     "hyp": "school"
+    },
+    {
+     "op": "equal",
+     "ref": "like",
+     "hyp": "like"
+    },
+    {
+     "op": "equal",
+     "ref": "during",
+     "hyp": "during"
+    },
+    {
+     "op": "equal",
+     "ref": "our",
+     "hyp": "our"
+    },
+    {
+     "op": "equal",
+     "ref": "school",
+     "hyp": "school"
+    },
+    {
+     "op": "equal",
+     "ref": "days",
+     "hyp": "days"
+    },
+    {
+     "op": "equal",
+     "ref": "if",
+     "hyp": "if"
+    },
+    {
+     "op": "equal",
+     "ref": "1",
+     "hyp": "1"
+    },
+    {
+     "op": "equal",
+     "ref": "teacher",
+     "hyp": "teacher"
+    },
+    {
+     "op": "equal",
+     "ref": "gives",
+     "hyp": "gives"
+    },
+    {
+     "op": "equal",
+     "ref": "a",
+     "hyp": "a"
+    },
+    {
+     "op": "equal",
+     "ref": "smile",
+     "hyp": "smile"
+    },
+    {
+     "op": "equal",
+     "ref": "to",
+     "hyp": "to"
+    },
+    {
+     "op": "equal",
+     "ref": "us",
+     "hyp": "us"
+    },
+    {
+     "op": "equal",
+     "ref": "we",
+     "hyp": "we"
+    },
+    {
+     "op": "equal",
+     "ref": "will",
+     "hyp": "will"
+    },
+    {
+     "op": "equal",
+     "ref": "get",
+     "hyp": "get"
+    },
+    {
+     "op": "equal",
+     "ref": "much",
+     "hyp": "much"
+    },
+    {
+     "op": "equal",
+     "ref": "positivity",
+     "hyp": "positivity"
+    },
+    {
+     "op": "equal",
+     "ref": "from",
+     "hyp": "from"
+    },
+    {
+     "op": "equal",
+     "ref": "them",
+     "hyp": "them"
+    },
+    {
+     "op": "equal",
+     "ref": "and",
+     "hyp": "and"
+    },
+    {
+     "op": "equal",
+     "ref": "our",
+     "hyp": "our"
+    },
+    {
+     "op": "equal",
+     "ref": "day",
+     "hyp": "day"
+    },
+    {
+     "op": "equal",
+     "ref": "will",
+     "hyp": "will"
+    },
+    {
+     "op": "equal",
+     "ref": "be",
+     "hyp": "be"
+    },
+    {
+     "op": "equal",
+     "ref": "smooth",
+     "hyp": "smooth"
+    },
+    {
+     "op": "replace",
+     "ref": "as",
+     "hyp": "us"
+    },
+    {
+     "op": "equal",
+     "ref": "butter",
+     "hyp": "butter"
+    },
+    {
+     "op": "equal",
+     "ref": "yes",
+     "hyp": "yes"
+    },
+    {
+     "op": "equal",
+     "ref": "so",
+     "hyp": "so"
+    },
+    {
+     "op": "equal",
+     "ref": "yes",
+     "hyp": "yes"
+    },
+    {
+     "op": "equal",
+     "ref": "even",
+     "hyp": "even"
+    },
+    {
+     "op": "equal",
+     "ref": "1",
+     "hyp": "1"
+    },
+    {
+     "op": "equal",
+     "ref": "smile",
+     "hyp": "smile"
+    },
+    {
+     "op": "equal",
+     "ref": "can",
+     "hyp": "can"
+    },
+    {
+     "op": "equal",
+     "ref": "change",
+     "hyp": "change"
+    },
+    {
+     "op": "equal",
+     "ref": "many",
+     "hyp": "many"
+    },
+    {
+     "op": "equal",
+     "ref": "things",
+     "hyp": "things"
+    },
+    {
+     "op": "equal",
+     "ref": "and",
+     "hyp": "and"
+    },
+    {
+     "op": "equal",
+     "ref": "if",
+     "hyp": "if"
+    },
+    {
+     "op": "equal",
+     "ref": "we",
+     "hyp": "we"
+    },
+    {
+     "op": "equal",
+     "ref": "are",
+     "hyp": "are"
+    },
+    {
+     "op": "equal",
+     "ref": "attending",
+     "hyp": "attending"
+    },
+    {
+     "op": "equal",
+     "ref": "an",
+     "hyp": "an"
+    },
+    {
+     "op": "equal",
+     "ref": "interview",
+     "hyp": "interview"
+    },
+    {
+     "op": "equal",
+     "ref": "or",
+     "hyp": "or"
+    },
+    {
+     "op": "equal",
+     "ref": "something",
+     "hyp": "something"
+    },
+    {
+     "op": "equal",
+     "ref": "like",
+     "hyp": "like"
+    },
+    {
+     "op": "equal",
+     "ref": "that",
+     "hyp": "that"
+    },
+    {
+     "op": "equal",
+     "ref": "so",
+     "hyp": "so"
+    },
+    {
+     "op": "equal",
+     "ref": "can",
+     "hyp": "can"
+    },
+    {
+     "op": "replace",
+     "ref": "i",
+     "hyp": "you"
+    },
+    {
+     "op": "equal",
+     "ref": "know",
+     "hyp": "know"
+    },
+    {
+     "op": "equal",
+     "ref": "whether",
+     "hyp": "whether"
+    },
+    {
+     "op": "equal",
+     "ref": "you",
+     "hyp": "you"
+    },
+    {
+     "op": "equal",
+     "ref": "are",
+     "hyp": "are"
+    },
+    {
+     "op": "replace",
+     "ref": "working",
+     "hyp": "walking"
+    },
+    {
+     "op": "equal",
+     "ref": "or",
+     "hyp": "or"
+    },
+    {
+     "op": "equal",
+     "ref": "a",
+     "hyp": "a"
+    },
+    {
+     "op": "equal",
+     "ref": "student",
+     "hyp": "student"
+    },
+    {
+     "op": "equal",
+     "ref": "ok",
+     "hyp": "ok"
+    },
+    {
+     "op": "equal",
+     "ref": "so",
+     "hyp": "so"
+    },
+    {
+     "op": "equal",
+     "ref": "during",
+     "hyp": "during"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "why"
+    },
+    {
+     "op": "replace",
+     "ref": "vivas",
+     "hyp": "was"
+    },
+    {
+     "op": "equal",
+     "ref": "or",
+     "hyp": "or"
+    },
+    {
+     "op": "equal",
+     "ref": "practical",
+     "hyp": "practical"
+    },
+    {
+     "op": "equal",
+     "ref": "exams",
+     "hyp": "exams"
+    },
+    {
+     "op": "equal",
+     "ref": "like",
+     "hyp": "like"
+    },
+    {
+     "op": "equal",
+     "ref": "that",
+     "hyp": "that"
+    },
+    {
+     "op": "equal",
+     "ref": "if",
+     "hyp": "if"
+    },
+    {
+     "op": "equal",
+     "ref": "they",
+     "hyp": "they"
+    },
+    {
+     "op": "equal",
+     "ref": "are",
+     "hyp": "are"
+    },
+    {
+     "op": "equal",
+     "ref": "being",
+     "hyp": "being"
+    },
+    {
+     "op": "equal",
+     "ref": "friendly",
+     "hyp": "friendly"
+    },
+    {
+     "op": "equal",
+     "ref": "with",
+     "hyp": "with"
+    },
+    {
+     "op": "equal",
+     "ref": "us",
+     "hyp": "us"
+    },
+    {
+     "op": "equal",
+     "ref": "we",
+     "hyp": "we"
+    },
+    {
+     "op": "equal",
+     "ref": "will",
+     "hyp": "will"
+    },
+    {
+     "op": "equal",
+     "ref": "be",
+     "hyp": "be"
+    },
+    {
+     "op": "replace",
+     "ref": "confident",
+     "hyp": "confirmed"
+    },
+    {
+     "op": "equal",
+     "ref": "or",
+     "hyp": "or"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "yes"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "yes"
+    },
+    {
+     "op": "equal",
+     "ref": "we",
+     "hyp": "we"
+    },
+    {
+     "op": "equal",
+     "ref": "get",
+     "hyp": "get"
+    },
+    {
+     "op": "equal",
+     "ref": "that",
+     "hyp": "that"
+    },
+    {
+     "op": "replace",
+     "ref": "confidence",
+     "hyp": "conference"
+    },
+    {
+     "op": "equal",
+     "ref": "and",
+     "hyp": "and"
+    },
+    {
+     "op": "equal",
+     "ref": "we",
+     "hyp": "we"
+    },
+    {
+     "op": "equal",
+     "ref": "can",
+     "hyp": "can"
+    },
+    {
+     "op": "equal",
+     "ref": "attend",
+     "hyp": "attend"
+    },
+    {
+     "op": "equal",
+     "ref": "it",
+     "hyp": "it"
+    },
+    {
+     "op": "equal",
+     "ref": "smoothly",
+     "hyp": "smoothly"
+    },
+    {
+     "op": "equal",
+     "ref": "actually",
+     "hyp": "actually"
+    },
+    {
+     "op": "delete",
+     "ref": "yes",
+     "hyp": ""
+    },
+    {
+     "op": "delete",
+     "ref": "of",
+     "hyp": ""
+    },
+    {
+     "op": "delete",
+     "ref": "course",
+     "hyp": ""
+    },
+    {
+     "op": "delete",
+     "ref": "yes",
+     "hyp": ""
+    },
+    {
+     "op": "equal",
+     "ref": "yes",
+     "hyp": "yes"
+    },
+    {
+     "op": "equal",
+     "ref": "actually",
+     "hyp": "actually"
+    },
+    {
+     "op": "equal",
+     "ref": "sharing",
+     "hyp": "sharing"
+    },
+    {
+     "op": "equal",
+     "ref": "our",
+     "hyp": "our"
+    },
+    {
+     "op": "equal",
+     "ref": "problems",
+     "hyp": "problems"
+    },
+    {
+     "op": "equal",
+     "ref": "with",
+     "hyp": "with"
+    },
+    {
+     "op": "equal",
+     "ref": "teachers",
+     "hyp": "teachers"
+    },
+    {
+     "op": "equal",
+     "ref": "is",
+     "hyp": "is"
+    },
+    {
+     "op": "equal",
+     "ref": "a",
+     "hyp": "a"
+    },
+    {
+     "op": "equal",
+     "ref": "good",
+     "hyp": "good"
+    },
+    {
+     "op": "equal",
+     "ref": "thing",
+     "hyp": "thing"
+    },
+    {
+     "op": "equal",
+     "ref": "because",
+     "hyp": "because"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "they"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "are"
+    },
+    {
+     "op": "equal",
+     "ref": "they",
+     "hyp": "they"
+    },
+    {
+     "op": "equal",
+     "ref": "have",
+     "hyp": "have"
+    },
+    {
+     "op": "equal",
+     "ref": "more",
+     "hyp": "more"
+    },
+    {
+     "op": "equal",
+     "ref": "experience",
+     "hyp": "experience"
+    },
+    {
+     "op": "equal",
+     "ref": "than",
+     "hyp": "than"
+    },
+    {
+     "op": "replace",
+     "ref": "us",
+     "hyp": "as"
+    },
+    {
+     "op": "equal",
+     "ref": "so",
+     "hyp": "so"
+    },
+    {
+     "op": "equal",
+     "ref": "they",
+     "hyp": "they"
+    },
+    {
+     "op": "equal",
+     "ref": "can",
+     "hyp": "can"
+    },
+    {
+     "op": "equal",
+     "ref": "easily",
+     "hyp": "easily"
+    },
+    {
+     "op": "equal",
+     "ref": "guide",
+     "hyp": "guide"
+    },
+    {
+     "op": "equal",
+     "ref": "us",
+     "hyp": "us"
+    },
+    {
+     "op": "equal",
+     "ref": "in",
+     "hyp": "in"
+    },
+    {
+     "op": "equal",
+     "ref": "certain",
+     "hyp": "certain"
+    },
+    {
+     "op": "replace",
+     "ref": "situations",
+     "hyp": "situation"
+    },
+    {
+     "op": "equal",
+     "ref": "and",
+     "hyp": "and"
+    },
+    {
+     "op": "equal",
+     "ref": "sometimes",
+     "hyp": "sometimes"
+    },
+    {
+     "op": "equal",
+     "ref": "we",
+     "hyp": "we"
+    },
+    {
+     "op": "equal",
+     "ref": "will",
+     "hyp": "will"
+    },
+    {
+     "op": "equal",
+     "ref": "be",
+     "hyp": "be"
+    },
+    {
+     "op": "equal",
+     "ref": "trapped",
+     "hyp": "trapped"
+    },
+    {
+     "op": "equal",
+     "ref": "in",
+     "hyp": "in"
+    },
+    {
+     "op": "equal",
+     "ref": "such",
+     "hyp": "such"
+    },
+    {
+     "op": "equal",
+     "ref": "a",
+     "hyp": "a"
+    },
+    {
+     "op": "equal",
+     "ref": "situation",
+     "hyp": "situation"
+    },
+    {
+     "op": "equal",
+     "ref": "that",
+     "hyp": "that"
+    },
+    {
+     "op": "equal",
+     "ref": "we",
+     "hyp": "we"
+    },
+    {
+     "op": "equal",
+     "ref": "cant",
+     "hyp": "cant"
+    },
+    {
+     "op": "equal",
+     "ref": "escape",
+     "hyp": "escape"
+    },
+    {
+     "op": "equal",
+     "ref": "from",
+     "hyp": "from"
+    },
+    {
+     "op": "equal",
+     "ref": "there",
+     "hyp": "there"
+    },
+    {
+     "op": "replace",
+     "ref": "then",
+     "hyp": "than"
+    },
+    {
+     "op": "equal",
+     "ref": "sometimes",
+     "hyp": "sometimes"
+    },
+    {
+     "op": "replace",
+     "ref": "teachers",
+     "hyp": "teacher"
+    },
+    {
+     "op": "equal",
+     "ref": "can",
+     "hyp": "can"
+    },
+    {
+     "op": "equal",
+     "ref": "help",
+     "hyp": "help"
+    },
+    {
+     "op": "equal",
+     "ref": "us",
+     "hyp": "us"
+    },
+    {
+     "op": "equal",
+     "ref": "from",
+     "hyp": "from"
+    },
+    {
+     "op": "equal",
+     "ref": "that",
+     "hyp": "that"
+    },
+    {
+     "op": "equal",
+     "ref": "situation",
+     "hyp": "situation"
+    },
+    {
+     "op": "delete",
+     "ref": "yes",
+     "hyp": ""
+    },
+    {
+     "op": "equal",
+     "ref": "yes",
+     "hyp": "yes"
+    },
+    {
+     "op": "equal",
+     "ref": "sometimes",
+     "hyp": "sometimes"
+    },
+    {
+     "op": "equal",
+     "ref": "yes",
+     "hyp": "yes"
+    },
+    {
+     "op": "delete",
+     "ref": "in",
+     "hyp": ""
+    },
+    {
+     "op": "equal",
+     "ref": "spite",
+     "hyp": "spite"
+    },
+    {
+     "op": "equal",
+     "ref": "of",
+     "hyp": "of"
+    },
+    {
+     "op": "equal",
+     "ref": "that",
+     "hyp": "that"
+    },
+    {
+     "op": "equal",
+     "ref": "sometimes",
+     "hyp": "sometimes"
+    },
+    {
+     "op": "equal",
+     "ref": "even",
+     "hyp": "even"
+    },
+    {
+     "op": "equal",
+     "ref": "strangers",
+     "hyp": "strangers"
+    },
+    {
+     "op": "equal",
+     "ref": "can",
+     "hyp": "can"
+    },
+    {
+     "op": "equal",
+     "ref": "act",
+     "hyp": "act"
+    },
+    {
+     "op": "equal",
+     "ref": "as",
+     "hyp": "as"
+    },
+    {
+     "op": "replace",
+     "ref": "god",
+     "hyp": "good"
+    },
+    {
+     "op": "equal",
+     "ref": "like",
+     "hyp": "like"
+    },
+    {
+     "op": "equal",
+     "ref": "randomly",
+     "hyp": "randomly"
+    },
+    {
+     "op": "equal",
+     "ref": "1",
+     "hyp": "1"
+    },
+    {
+     "op": "equal",
+     "ref": "stranger",
+     "hyp": "stranger"
+    },
+    {
+     "op": "equal",
+     "ref": "will",
+     "hyp": "will"
+    },
+    {
+     "op": "equal",
+     "ref": "be",
+     "hyp": "be"
+    },
+    {
+     "op": "equal",
+     "ref": "coming",
+     "hyp": "coming"
+    },
+    {
+     "op": "equal",
+     "ref": "and",
+     "hyp": "and"
+    },
+    {
+     "op": "equal",
+     "ref": "saving",
+     "hyp": "saving"
+    },
+    {
+     "op": "equal",
+     "ref": "us",
+     "hyp": "us"
+    },
+    {
+     "op": "equal",
+     "ref": "from",
+     "hyp": "from"
+    },
+    {
+     "op": "equal",
+     "ref": "certain",
+     "hyp": "certain"
+    },
+    {
+     "op": "equal",
+     "ref": "situations",
+     "hyp": "situations"
+    },
+    {
+     "op": "equal",
+     "ref": "a",
+     "hyp": "a"
+    },
+    {
+     "op": "equal",
+     "ref": "lot",
+     "hyp": "lot"
+    },
+    {
+     "op": "equal",
+     "ref": "of",
+     "hyp": "of"
+    },
+    {
+     "op": "equal",
+     "ref": "examples",
+     "hyp": "examples"
+    },
+    {
+     "op": "equal",
+     "ref": "yes",
+     "hyp": "yes"
+    },
+    {
+     "op": "equal",
+     "ref": "actually",
+     "hyp": "actually"
+    },
+    {
+     "op": "equal",
+     "ref": "like",
+     "hyp": "like"
+    },
+    {
+     "op": "equal",
+     "ref": "1",
+     "hyp": "1"
+    },
+    {
+     "op": "equal",
+     "ref": "message",
+     "hyp": "message"
+    },
+    {
+     "op": "equal",
+     "ref": "is",
+     "hyp": "is"
+    },
+    {
+     "op": "equal",
+     "ref": "that",
+     "hyp": "that"
+    },
+    {
+     "op": "replace",
+     "ref": "be",
+     "hyp": "we"
+    },
+    {
+     "op": "equal",
+     "ref": "kind",
+     "hyp": "kind"
+    },
+    {
+     "op": "equal",
+     "ref": "to",
+     "hyp": "to"
+    },
+    {
+     "op": "equal",
+     "ref": "everyone",
+     "hyp": "everyone"
+    },
+    {
+     "op": "equal",
+     "ref": "yes",
+     "hyp": "yes"
+    },
+    {
+     "op": "equal",
+     "ref": "yes",
+     "hyp": "yes"
+    },
+    {
+     "op": "equal",
+     "ref": "thats",
+     "hyp": "thats"
+    },
+    {
+     "op": "equal",
+     "ref": "all",
+     "hyp": "all"
+    },
+    {
+     "op": "equal",
+     "ref": "do",
+     "hyp": "do"
+    },
+    {
+     "op": "equal",
+     "ref": "you",
+     "hyp": "you"
+    },
+    {
+     "op": "equal",
+     "ref": "have",
+     "hyp": "have"
+    },
+    {
+     "op": "equal",
+     "ref": "anything",
+     "hyp": "anything"
+    },
+    {
+     "op": "equal",
+     "ref": "else",
+     "hyp": "else"
+    },
+    {
+     "op": "equal",
+     "ref": "to",
+     "hyp": "to"
+    },
+    {
+     "op": "equal",
+     "ref": "add",
+     "hyp": "add"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "thank"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "you"
+    },
+    {
+     "op": "equal",
+     "ref": "ok",
+     "hyp": "ok"
+    },
+    {
+     "op": "equal",
+     "ref": "yes",
+     "hyp": "yes"
+    },
+    {
+     "op": "equal",
+     "ref": "so",
+     "hyp": "so"
+    },
+    {
+     "op": "equal",
+     "ref": "thank",
+     "hyp": "thank"
+    },
+    {
+     "op": "equal",
+     "ref": "you",
+     "hyp": "you"
+    },
+    {
+     "op": "equal",
+     "ref": "good",
+     "hyp": "good"
+    },
+    {
+     "op": "equal",
+     "ref": "night",
+     "hyp": "night"
+    },
+    {
+     "op": "equal",
+     "ref": "yes",
+     "hyp": "yes"
+    },
+    {
+     "op": "equal",
+     "ref": "it",
+     "hyp": "it"
+    },
+    {
+     "op": "equal",
+     "ref": "was",
+     "hyp": "was"
+    },
+    {
+     "op": "equal",
+     "ref": "nice",
+     "hyp": "nice"
+    }
+   ]
+  },
+  {
+   "ref_speaker": "Speaker 2",
+   "hyp_speaker": "Speaker 2",
+   "ref_word_count": 777,
+   "hyp_word_count": 767,
+   "substitutions": 81,
+   "deletions": 68,
+   "insertions": 58,
+   "errors": 207,
+   "wer": 0.2664,
+   "ref_text": "yes yes i think i think that helping others is not just financially or helping like physically it can be like you talk with kindness or you just talk with someone and they feel good calm and quiet so it can be also a good thing na yes its also kindness na you you you just gave someone good space or whatever you call na yes yes yes its totally totally i i am agreeing with it yes yes yes yes it will yes yes ok just a simple thing that you know 1 simple man that if you go outside and any other stranger talk to you nicely you feel better and it can change your day in morning you just like think you go on a tea shop the tea person talk to you very respectfully you will start your morning like positive and like energetic na it feels simple but its impact its impact big as a person as a human in your mind you are not consciously absorbing it but at subconscious level its good for your health or your mind your day na yes yes yes yes yes yes i agree i agree simple thing that whenever you help someone you also as a human as ethics wise you know something that this is a simple thing that you need to know that be kind be good with others not like if you are working you can talk with respectfully with your boss but as a like a gatekeeper if you talk with them kindness and speak polite that is the make you the good man get good person na that thats good for you you are happy because whatever you sow that affects your mind also na yes yes yes like a simple thing yes someone is co passenger with you or how you treat them na yes good idea good thing youre talking about yes yes yes yes yes yes i have a story once i was going to my village to the patna so it was really police somebody had kind of thing and i damaged my leg so i can not walk alone but a very good kind of hes not even a friend he just living in lower ground im living in first floor and he helped me go to the bus stand he just and he keep me in his like i can not even walk properly so he called the e rickshaw and take me there in bus stand and all the basic need like water and rumaal whatever he gave me and i feel really very kind that i can not even walk i dont even know him properly but hes still helping me so it was really good and after that we can yes what you have any story about this thing something yes yes yes yes yes ok we want to talk much more or so we can cut to the part if you dont want no i dont have any story thats why im asking you if you have another 1 you can tell me yes yes yes its of course talking is good na because sometimes a stranger you go there and you find some stranger and you became friends good friends and dont even you know him before but good like a good person you can feel the vibe after they start he speak a single word na because you can see positive in how his word her word na talking is a good exercise i think it release your stress clear your stress na yes yes yes yes i am a student yes yes yes yes same na when teachers talk to you very politely or like as a friendly they become your good like good friend of you na its like your friend you can ask anything without any hesitation na you feel yes you can ask you have no like hesitation because you know that he he know you you can see in his eyes that you can ask hell tell you whatever you have problem he can sort out yes yes yes yes anyone who is older or more experienced in anything anything life like joining job or joining any class to learn something you can ask and if they will tell you properly you can learn too fast if he is not talking to you with kindness you will start like not feeling good and you are not able to learn fast if he telling you very politely or kindness then you can learn faster than normal yes yes yes yes no thank you",
+   "hyp_text": "i think that helping others is not just a financial or helping physically it can be like you talk with the kindness or you just talk with someone and they feel good calm and quiet so it can be also a good thing now yes its also kindness now you just gave someone good space or whatever you call yes yes yes yes yes its totally totally yes yes yes yes it will ok just a simple thing that you know 1 simple man that if you go outside and any other stranger talk to you nicely you feel better and it can be changed your day in morning you just like thing you go on a tea shop the tea person the occupier is very spectacular you will start your morning like positive and like energetic now it feels simple but its impact its impact big as a person as a human or in your mind you are not consciously absorbing it but as subconscious level its good for your health or your mind your day simple thing that whenever you help someone who also as a human as a fix fights you know something that this is a simple thing that you need to know that be kind be good with others not like them if you are working you can talk with them respectfully with your boss but as a like its a great keeper if you talk with them kindness and its a bit for light that is the make you the good man get good person that thats good for you you are happy because as a whatever you so that affects your mind also now like its like a simple thing yes someone is co passenger with you how you treat them no yes good idea good thing youre talking about yes i have a story once i was going to my village to the patna so it was really so fully somebody had kind of thing and i damaged my leg so i can not walk a lot alone but a very good kind of thing hes not even a friend he just living in lower ground im living in the first floor and he helped me go to the bus stand he just and he keeps me in my hands i like i not even walk properly so he called the hed find take me there in bus stand and all the basicity like water and hand you know rumble whatever he gave me and i feel really very kind that you have not even walked can walk i dont even know him properly but hes still helping me so it was really good yes what do you have any stories about that in this time 2 year old ok we want to talk much more or so we can cut to the part that you dont want it to 20 minutes no i dont have any story thats why im asking you if you have another 1 its of course talking is a good now because sometimes a stranger you go there and you find someone standing there and you became friends good friends and dont think when you know he become before but good like a good person you can feel the vibe after they start it is speak at single word now because you can see positive in how he is award award now but it is a good exercise i think it is to release your stress clear your stress now im a student yes same now many teachers talk to very people likely or like as a parent as a parently they become good like good friend of you now its like your friend yes of course anything without any hesitation now you feel yes you can ask you have no like hesitation because you know that he is he know you he can you can see in his eyes that you can ask hell tell you whatever you have problem he can sort out anyone is who is older or more experienced in anything anything life like any youre going to join the job or joining or any class to learn something you can ask and i feel they will take tell you properly you can learn mainly too fast if you are hes not talking to you with the guidance you will be start like not feeling good and not you are not able to learn fast if he didnt do very politely or kind and you can learn faster than normal",
+   "alignment_ops": [
+    {
+     "op": "delete",
+     "ref": "yes",
+     "hyp": ""
+    },
+    {
+     "op": "delete",
+     "ref": "yes",
+     "hyp": ""
+    },
+    {
+     "op": "delete",
+     "ref": "i",
+     "hyp": ""
+    },
+    {
+     "op": "delete",
+     "ref": "think",
+     "hyp": ""
+    },
+    {
+     "op": "equal",
+     "ref": "i",
+     "hyp": "i"
+    },
+    {
+     "op": "equal",
+     "ref": "think",
+     "hyp": "think"
+    },
+    {
+     "op": "equal",
+     "ref": "that",
+     "hyp": "that"
+    },
+    {
+     "op": "equal",
+     "ref": "helping",
+     "hyp": "helping"
+    },
+    {
+     "op": "equal",
+     "ref": "others",
+     "hyp": "others"
+    },
+    {
+     "op": "equal",
+     "ref": "is",
+     "hyp": "is"
+    },
+    {
+     "op": "equal",
+     "ref": "not",
+     "hyp": "not"
+    },
+    {
+     "op": "equal",
+     "ref": "just",
+     "hyp": "just"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "a"
+    },
+    {
+     "op": "replace",
+     "ref": "financially",
+     "hyp": "financial"
+    },
+    {
+     "op": "equal",
+     "ref": "or",
+     "hyp": "or"
+    },
+    {
+     "op": "equal",
+     "ref": "helping",
+     "hyp": "helping"
+    },
+    {
+     "op": "delete",
+     "ref": "like",
+     "hyp": ""
+    },
+    {
+     "op": "equal",
+     "ref": "physically",
+     "hyp": "physically"
+    },
+    {
+     "op": "equal",
+     "ref": "it",
+     "hyp": "it"
+    },
+    {
+     "op": "equal",
+     "ref": "can",
+     "hyp": "can"
+    },
+    {
+     "op": "equal",
+     "ref": "be",
+     "hyp": "be"
+    },
+    {
+     "op": "equal",
+     "ref": "like",
+     "hyp": "like"
+    },
+    {
+     "op": "equal",
+     "ref": "you",
+     "hyp": "you"
+    },
+    {
+     "op": "equal",
+     "ref": "talk",
+     "hyp": "talk"
+    },
+    {
+     "op": "equal",
+     "ref": "with",
+     "hyp": "with"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "the"
+    },
+    {
+     "op": "equal",
+     "ref": "kindness",
+     "hyp": "kindness"
+    },
+    {
+     "op": "equal",
+     "ref": "or",
+     "hyp": "or"
+    },
+    {
+     "op": "equal",
+     "ref": "you",
+     "hyp": "you"
+    },
+    {
+     "op": "equal",
+     "ref": "just",
+     "hyp": "just"
+    },
+    {
+     "op": "equal",
+     "ref": "talk",
+     "hyp": "talk"
+    },
+    {
+     "op": "equal",
+     "ref": "with",
+     "hyp": "with"
+    },
+    {
+     "op": "equal",
+     "ref": "someone",
+     "hyp": "someone"
+    },
+    {
+     "op": "equal",
+     "ref": "and",
+     "hyp": "and"
+    },
+    {
+     "op": "equal",
+     "ref": "they",
+     "hyp": "they"
+    },
+    {
+     "op": "equal",
+     "ref": "feel",
+     "hyp": "feel"
+    },
+    {
+     "op": "equal",
+     "ref": "good",
+     "hyp": "good"
+    },
+    {
+     "op": "equal",
+     "ref": "calm",
+     "hyp": "calm"
+    },
+    {
+     "op": "equal",
+     "ref": "and",
+     "hyp": "and"
+    },
+    {
+     "op": "equal",
+     "ref": "quiet",
+     "hyp": "quiet"
+    },
+    {
+     "op": "equal",
+     "ref": "so",
+     "hyp": "so"
+    },
+    {
+     "op": "equal",
+     "ref": "it",
+     "hyp": "it"
+    },
+    {
+     "op": "equal",
+     "ref": "can",
+     "hyp": "can"
+    },
+    {
+     "op": "equal",
+     "ref": "be",
+     "hyp": "be"
+    },
+    {
+     "op": "equal",
+     "ref": "also",
+     "hyp": "also"
+    },
+    {
+     "op": "equal",
+     "ref": "a",
+     "hyp": "a"
+    },
+    {
+     "op": "equal",
+     "ref": "good",
+     "hyp": "good"
+    },
+    {
+     "op": "equal",
+     "ref": "thing",
+     "hyp": "thing"
+    },
+    {
+     "op": "replace",
+     "ref": "na",
+     "hyp": "now"
+    },
+    {
+     "op": "equal",
+     "ref": "yes",
+     "hyp": "yes"
+    },
+    {
+     "op": "equal",
+     "ref": "its",
+     "hyp": "its"
+    },
+    {
+     "op": "equal",
+     "ref": "also",
+     "hyp": "also"
+    },
+    {
+     "op": "equal",
+     "ref": "kindness",
+     "hyp": "kindness"
+    },
+    {
+     "op": "delete",
+     "ref": "na",
+     "hyp": ""
+    },
+    {
+     "op": "delete",
+     "ref": "you",
+     "hyp": ""
+    },
+    {
+     "op": "replace",
+     "ref": "you",
+     "hyp": "now"
+    },
+    {
+     "op": "equal",
+     "ref": "you",
+     "hyp": "you"
+    },
+    {
+     "op": "equal",
+     "ref": "just",
+     "hyp": "just"
+    },
+    {
+     "op": "equal",
+     "ref": "gave",
+     "hyp": "gave"
+    },
+    {
+     "op": "equal",
+     "ref": "someone",
+     "hyp": "someone"
+    },
+    {
+     "op": "equal",
+     "ref": "good",
+     "hyp": "good"
+    },
+    {
+     "op": "equal",
+     "ref": "space",
+     "hyp": "space"
+    },
+    {
+     "op": "equal",
+     "ref": "or",
+     "hyp": "or"
+    },
+    {
+     "op": "equal",
+     "ref": "whatever",
+     "hyp": "whatever"
+    },
+    {
+     "op": "equal",
+     "ref": "you",
+     "hyp": "you"
+    },
+    {
+     "op": "equal",
+     "ref": "call",
+     "hyp": "call"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "yes"
+    },
+    {
+     "op": "replace",
+     "ref": "na",
+     "hyp": "yes"
+    },
+    {
+     "op": "equal",
+     "ref": "yes",
+     "hyp": "yes"
+    },
+    {
+     "op": "equal",
+     "ref": "yes",
+     "hyp": "yes"
+    },
+    {
+     "op": "equal",
+     "ref": "yes",
+     "hyp": "yes"
+    },
+    {
+     "op": "equal",
+     "ref": "its",
+     "hyp": "its"
+    },
+    {
+     "op": "equal",
+     "ref": "totally",
+     "hyp": "totally"
+    },
+    {
+     "op": "equal",
+     "ref": "totally",
+     "hyp": "totally"
+    },
+    {
+     "op": "delete",
+     "ref": "i",
+     "hyp": ""
+    },
+    {
+     "op": "delete",
+     "ref": "i",
+     "hyp": ""
+    },
+    {
+     "op": "delete",
+     "ref": "am",
+     "hyp": ""
+    },
+    {
+     "op": "delete",
+     "ref": "agreeing",
+     "hyp": ""
+    },
+    {
+     "op": "delete",
+     "ref": "with",
+     "hyp": ""
+    },
+    {
+     "op": "delete",
+     "ref": "it",
+     "hyp": ""
+    },
+    {
+     "op": "equal",
+     "ref": "yes",
+     "hyp": "yes"
+    },
+    {
+     "op": "equal",
+     "ref": "yes",
+     "hyp": "yes"
+    },
+    {
+     "op": "equal",
+     "ref": "yes",
+     "hyp": "yes"
+    },
+    {
+     "op": "equal",
+     "ref": "yes",
+     "hyp": "yes"
+    },
+    {
+     "op": "equal",
+     "ref": "it",
+     "hyp": "it"
+    },
+    {
+     "op": "equal",
+     "ref": "will",
+     "hyp": "will"
+    },
+    {
+     "op": "delete",
+     "ref": "yes",
+     "hyp": ""
+    },
+    {
+     "op": "delete",
+     "ref": "yes",
+     "hyp": ""
+    },
+    {
+     "op": "equal",
+     "ref": "ok",
+     "hyp": "ok"
+    },
+    {
+     "op": "equal",
+     "ref": "just",
+     "hyp": "just"
+    },
+    {
+     "op": "equal",
+     "ref": "a",
+     "hyp": "a"
+    },
+    {
+     "op": "equal",
+     "ref": "simple",
+     "hyp": "simple"
+    },
+    {
+     "op": "equal",
+     "ref": "thing",
+     "hyp": "thing"
+    },
+    {
+     "op": "equal",
+     "ref": "that",
+     "hyp": "that"
+    },
+    {
+     "op": "equal",
+     "ref": "you",
+     "hyp": "you"
+    },
+    {
+     "op": "equal",
+     "ref": "know",
+     "hyp": "know"
+    },
+    {
+     "op": "equal",
+     "ref": "1",
+     "hyp": "1"
+    },
+    {
+     "op": "equal",
+     "ref": "simple",
+     "hyp": "simple"
+    },
+    {
+     "op": "equal",
+     "ref": "man",
+     "hyp": "man"
+    },
+    {
+     "op": "equal",
+     "ref": "that",
+     "hyp": "that"
+    },
+    {
+     "op": "equal",
+     "ref": "if",
+     "hyp": "if"
+    },
+    {
+     "op": "equal",
+     "ref": "you",
+     "hyp": "you"
+    },
+    {
+     "op": "equal",
+     "ref": "go",
+     "hyp": "go"
+    },
+    {
+     "op": "equal",
+     "ref": "outside",
+     "hyp": "outside"
+    },
+    {
+     "op": "equal",
+     "ref": "and",
+     "hyp": "and"
+    },
+    {
+     "op": "equal",
+     "ref": "any",
+     "hyp": "any"
+    },
+    {
+     "op": "equal",
+     "ref": "other",
+     "hyp": "other"
+    },
+    {
+     "op": "equal",
+     "ref": "stranger",
+     "hyp": "stranger"
+    },
+    {
+     "op": "equal",
+     "ref": "talk",
+     "hyp": "talk"
+    },
+    {
+     "op": "equal",
+     "ref": "to",
+     "hyp": "to"
+    },
+    {
+     "op": "equal",
+     "ref": "you",
+     "hyp": "you"
+    },
+    {
+     "op": "equal",
+     "ref": "nicely",
+     "hyp": "nicely"
+    },
+    {
+     "op": "equal",
+     "ref": "you",
+     "hyp": "you"
+    },
+    {
+     "op": "equal",
+     "ref": "feel",
+     "hyp": "feel"
+    },
+    {
+     "op": "equal",
+     "ref": "better",
+     "hyp": "better"
+    },
+    {
+     "op": "equal",
+     "ref": "and",
+     "hyp": "and"
+    },
+    {
+     "op": "equal",
+     "ref": "it",
+     "hyp": "it"
+    },
+    {
+     "op": "equal",
+     "ref": "can",
+     "hyp": "can"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "be"
+    },
+    {
+     "op": "replace",
+     "ref": "change",
+     "hyp": "changed"
+    },
+    {
+     "op": "equal",
+     "ref": "your",
+     "hyp": "your"
+    },
+    {
+     "op": "equal",
+     "ref": "day",
+     "hyp": "day"
+    },
+    {
+     "op": "equal",
+     "ref": "in",
+     "hyp": "in"
+    },
+    {
+     "op": "equal",
+     "ref": "morning",
+     "hyp": "morning"
+    },
+    {
+     "op": "equal",
+     "ref": "you",
+     "hyp": "you"
+    },
+    {
+     "op": "equal",
+     "ref": "just",
+     "hyp": "just"
+    },
+    {
+     "op": "equal",
+     "ref": "like",
+     "hyp": "like"
+    },
+    {
+     "op": "replace",
+     "ref": "think",
+     "hyp": "thing"
+    },
+    {
+     "op": "equal",
+     "ref": "you",
+     "hyp": "you"
+    },
+    {
+     "op": "equal",
+     "ref": "go",
+     "hyp": "go"
+    },
+    {
+     "op": "equal",
+     "ref": "on",
+     "hyp": "on"
+    },
+    {
+     "op": "equal",
+     "ref": "a",
+     "hyp": "a"
+    },
+    {
+     "op": "equal",
+     "ref": "tea",
+     "hyp": "tea"
+    },
+    {
+     "op": "equal",
+     "ref": "shop",
+     "hyp": "shop"
+    },
+    {
+     "op": "equal",
+     "ref": "the",
+     "hyp": "the"
+    },
+    {
+     "op": "equal",
+     "ref": "tea",
+     "hyp": "tea"
+    },
+    {
+     "op": "equal",
+     "ref": "person",
+     "hyp": "person"
+    },
+    {
+     "op": "replace",
+     "ref": "talk",
+     "hyp": "the"
+    },
+    {
+     "op": "replace",
+     "ref": "to",
+     "hyp": "occupier"
+    },
+    {
+     "op": "replace",
+     "ref": "you",
+     "hyp": "is"
+    },
+    {
+     "op": "equal",
+     "ref": "very",
+     "hyp": "very"
+    },
+    {
+     "op": "replace",
+     "ref": "respectfully",
+     "hyp": "spectacular"
+    },
+    {
+     "op": "equal",
+     "ref": "you",
+     "hyp": "you"
+    },
+    {
+     "op": "equal",
+     "ref": "will",
+     "hyp": "will"
+    },
+    {
+     "op": "equal",
+     "ref": "start",
+     "hyp": "start"
+    },
+    {
+     "op": "equal",
+     "ref": "your",
+     "hyp": "your"
+    },
+    {
+     "op": "equal",
+     "ref": "morning",
+     "hyp": "morning"
+    },
+    {
+     "op": "equal",
+     "ref": "like",
+     "hyp": "like"
+    },
+    {
+     "op": "equal",
+     "ref": "positive",
+     "hyp": "positive"
+    },
+    {
+     "op": "equal",
+     "ref": "and",
+     "hyp": "and"
+    },
+    {
+     "op": "equal",
+     "ref": "like",
+     "hyp": "like"
+    },
+    {
+     "op": "equal",
+     "ref": "energetic",
+     "hyp": "energetic"
+    },
+    {
+     "op": "replace",
+     "ref": "na",
+     "hyp": "now"
+    },
+    {
+     "op": "equal",
+     "ref": "it",
+     "hyp": "it"
+    },
+    {
+     "op": "equal",
+     "ref": "feels",
+     "hyp": "feels"
+    },
+    {
+     "op": "equal",
+     "ref": "simple",
+     "hyp": "simple"
+    },
+    {
+     "op": "equal",
+     "ref": "but",
+     "hyp": "but"
+    },
+    {
+     "op": "equal",
+     "ref": "its",
+     "hyp": "its"
+    },
+    {
+     "op": "equal",
+     "ref": "impact",
+     "hyp": "impact"
+    },
+    {
+     "op": "equal",
+     "ref": "its",
+     "hyp": "its"
+    },
+    {
+     "op": "equal",
+     "ref": "impact",
+     "hyp": "impact"
+    },
+    {
+     "op": "equal",
+     "ref": "big",
+     "hyp": "big"
+    },
+    {
+     "op": "equal",
+     "ref": "as",
+     "hyp": "as"
+    },
+    {
+     "op": "equal",
+     "ref": "a",
+     "hyp": "a"
+    },
+    {
+     "op": "equal",
+     "ref": "person",
+     "hyp": "person"
+    },
+    {
+     "op": "equal",
+     "ref": "as",
+     "hyp": "as"
+    },
+    {
+     "op": "equal",
+     "ref": "a",
+     "hyp": "a"
+    },
+    {
+     "op": "equal",
+     "ref": "human",
+     "hyp": "human"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "or"
+    },
+    {
+     "op": "equal",
+     "ref": "in",
+     "hyp": "in"
+    },
+    {
+     "op": "equal",
+     "ref": "your",
+     "hyp": "your"
+    },
+    {
+     "op": "equal",
+     "ref": "mind",
+     "hyp": "mind"
+    },
+    {
+     "op": "equal",
+     "ref": "you",
+     "hyp": "you"
+    },
+    {
+     "op": "equal",
+     "ref": "are",
+     "hyp": "are"
+    },
+    {
+     "op": "equal",
+     "ref": "not",
+     "hyp": "not"
+    },
+    {
+     "op": "equal",
+     "ref": "consciously",
+     "hyp": "consciously"
+    },
+    {
+     "op": "equal",
+     "ref": "absorbing",
+     "hyp": "absorbing"
+    },
+    {
+     "op": "equal",
+     "ref": "it",
+     "hyp": "it"
+    },
+    {
+     "op": "equal",
+     "ref": "but",
+     "hyp": "but"
+    },
+    {
+     "op": "replace",
+     "ref": "at",
+     "hyp": "as"
+    },
+    {
+     "op": "equal",
+     "ref": "subconscious",
+     "hyp": "subconscious"
+    },
+    {
+     "op": "equal",
+     "ref": "level",
+     "hyp": "level"
+    },
+    {
+     "op": "equal",
+     "ref": "its",
+     "hyp": "its"
+    },
+    {
+     "op": "equal",
+     "ref": "good",
+     "hyp": "good"
+    },
+    {
+     "op": "equal",
+     "ref": "for",
+     "hyp": "for"
+    },
+    {
+     "op": "equal",
+     "ref": "your",
+     "hyp": "your"
+    },
+    {
+     "op": "equal",
+     "ref": "health",
+     "hyp": "health"
+    },
+    {
+     "op": "equal",
+     "ref": "or",
+     "hyp": "or"
+    },
+    {
+     "op": "equal",
+     "ref": "your",
+     "hyp": "your"
+    },
+    {
+     "op": "equal",
+     "ref": "mind",
+     "hyp": "mind"
+    },
+    {
+     "op": "equal",
+     "ref": "your",
+     "hyp": "your"
+    },
+    {
+     "op": "equal",
+     "ref": "day",
+     "hyp": "day"
+    },
+    {
+     "op": "delete",
+     "ref": "na",
+     "hyp": ""
+    },
+    {
+     "op": "delete",
+     "ref": "yes",
+     "hyp": ""
+    },
+    {
+     "op": "delete",
+     "ref": "yes",
+     "hyp": ""
+    },
+    {
+     "op": "delete",
+     "ref": "yes",
+     "hyp": ""
+    },
+    {
+     "op": "delete",
+     "ref": "yes",
+     "hyp": ""
+    },
+    {
+     "op": "delete",
+     "ref": "yes",
+     "hyp": ""
+    },
+    {
+     "op": "delete",
+     "ref": "yes",
+     "hyp": ""
+    },
+    {
+     "op": "delete",
+     "ref": "i",
+     "hyp": ""
+    },
+    {
+     "op": "delete",
+     "ref": "agree",
+     "hyp": ""
+    },
+    {
+     "op": "delete",
+     "ref": "i",
+     "hyp": ""
+    },
+    {
+     "op": "delete",
+     "ref": "agree",
+     "hyp": ""
+    },
+    {
+     "op": "equal",
+     "ref": "simple",
+     "hyp": "simple"
+    },
+    {
+     "op": "equal",
+     "ref": "thing",
+     "hyp": "thing"
+    },
+    {
+     "op": "equal",
+     "ref": "that",
+     "hyp": "that"
+    },
+    {
+     "op": "equal",
+     "ref": "whenever",
+     "hyp": "whenever"
+    },
+    {
+     "op": "equal",
+     "ref": "you",
+     "hyp": "you"
+    },
+    {
+     "op": "equal",
+     "ref": "help",
+     "hyp": "help"
+    },
+    {
+     "op": "equal",
+     "ref": "someone",
+     "hyp": "someone"
+    },
+    {
+     "op": "replace",
+     "ref": "you",
+     "hyp": "who"
+    },
+    {
+     "op": "equal",
+     "ref": "also",
+     "hyp": "also"
+    },
+    {
+     "op": "equal",
+     "ref": "as",
+     "hyp": "as"
+    },
+    {
+     "op": "equal",
+     "ref": "a",
+     "hyp": "a"
+    },
+    {
+     "op": "equal",
+     "ref": "human",
+     "hyp": "human"
+    },
+    {
+     "op": "equal",
+     "ref": "as",
+     "hyp": "as"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "a"
+    },
+    {
+     "op": "replace",
+     "ref": "ethics",
+     "hyp": "fix"
+    },
+    {
+     "op": "replace",
+     "ref": "wise",
+     "hyp": "fights"
+    },
+    {
+     "op": "equal",
+     "ref": "you",
+     "hyp": "you"
+    },
+    {
+     "op": "equal",
+     "ref": "know",
+     "hyp": "know"
+    },
+    {
+     "op": "equal",
+     "ref": "something",
+     "hyp": "something"
+    },
+    {
+     "op": "equal",
+     "ref": "that",
+     "hyp": "that"
+    },
+    {
+     "op": "equal",
+     "ref": "this",
+     "hyp": "this"
+    },
+    {
+     "op": "equal",
+     "ref": "is",
+     "hyp": "is"
+    },
+    {
+     "op": "equal",
+     "ref": "a",
+     "hyp": "a"
+    },
+    {
+     "op": "equal",
+     "ref": "simple",
+     "hyp": "simple"
+    },
+    {
+     "op": "equal",
+     "ref": "thing",
+     "hyp": "thing"
+    },
+    {
+     "op": "equal",
+     "ref": "that",
+     "hyp": "that"
+    },
+    {
+     "op": "equal",
+     "ref": "you",
+     "hyp": "you"
+    },
+    {
+     "op": "equal",
+     "ref": "need",
+     "hyp": "need"
+    },
+    {
+     "op": "equal",
+     "ref": "to",
+     "hyp": "to"
+    },
+    {
+     "op": "equal",
+     "ref": "know",
+     "hyp": "know"
+    },
+    {
+     "op": "equal",
+     "ref": "that",
+     "hyp": "that"
+    },
+    {
+     "op": "equal",
+     "ref": "be",
+     "hyp": "be"
+    },
+    {
+     "op": "equal",
+     "ref": "kind",
+     "hyp": "kind"
+    },
+    {
+     "op": "equal",
+     "ref": "be",
+     "hyp": "be"
+    },
+    {
+     "op": "equal",
+     "ref": "good",
+     "hyp": "good"
+    },
+    {
+     "op": "equal",
+     "ref": "with",
+     "hyp": "with"
+    },
+    {
+     "op": "equal",
+     "ref": "others",
+     "hyp": "others"
+    },
+    {
+     "op": "equal",
+     "ref": "not",
+     "hyp": "not"
+    },
+    {
+     "op": "equal",
+     "ref": "like",
+     "hyp": "like"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "them"
+    },
+    {
+     "op": "equal",
+     "ref": "if",
+     "hyp": "if"
+    },
+    {
+     "op": "equal",
+     "ref": "you",
+     "hyp": "you"
+    },
+    {
+     "op": "equal",
+     "ref": "are",
+     "hyp": "are"
+    },
+    {
+     "op": "equal",
+     "ref": "working",
+     "hyp": "working"
+    },
+    {
+     "op": "equal",
+     "ref": "you",
+     "hyp": "you"
+    },
+    {
+     "op": "equal",
+     "ref": "can",
+     "hyp": "can"
+    },
+    {
+     "op": "equal",
+     "ref": "talk",
+     "hyp": "talk"
+    },
+    {
+     "op": "equal",
+     "ref": "with",
+     "hyp": "with"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "them"
+    },
+    {
+     "op": "equal",
+     "ref": "respectfully",
+     "hyp": "respectfully"
+    },
+    {
+     "op": "equal",
+     "ref": "with",
+     "hyp": "with"
+    },
+    {
+     "op": "equal",
+     "ref": "your",
+     "hyp": "your"
+    },
+    {
+     "op": "equal",
+     "ref": "boss",
+     "hyp": "boss"
+    },
+    {
+     "op": "equal",
+     "ref": "but",
+     "hyp": "but"
+    },
+    {
+     "op": "equal",
+     "ref": "as",
+     "hyp": "as"
+    },
+    {
+     "op": "equal",
+     "ref": "a",
+     "hyp": "a"
+    },
+    {
+     "op": "equal",
+     "ref": "like",
+     "hyp": "like"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "its"
+    },
+    {
+     "op": "equal",
+     "ref": "a",
+     "hyp": "a"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "great"
+    },
+    {
+     "op": "replace",
+     "ref": "gatekeeper",
+     "hyp": "keeper"
+    },
+    {
+     "op": "equal",
+     "ref": "if",
+     "hyp": "if"
+    },
+    {
+     "op": "equal",
+     "ref": "you",
+     "hyp": "you"
+    },
+    {
+     "op": "equal",
+     "ref": "talk",
+     "hyp": "talk"
+    },
+    {
+     "op": "equal",
+     "ref": "with",
+     "hyp": "with"
+    },
+    {
+     "op": "equal",
+     "ref": "them",
+     "hyp": "them"
+    },
+    {
+     "op": "equal",
+     "ref": "kindness",
+     "hyp": "kindness"
+    },
+    {
+     "op": "equal",
+     "ref": "and",
+     "hyp": "and"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "its"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "a"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "bit"
+    },
+    {
+     "op": "replace",
+     "ref": "speak",
+     "hyp": "for"
+    },
+    {
+     "op": "replace",
+     "ref": "polite",
+     "hyp": "light"
+    },
+    {
+     "op": "equal",
+     "ref": "that",
+     "hyp": "that"
+    },
+    {
+     "op": "equal",
+     "ref": "is",
+     "hyp": "is"
+    },
+    {
+     "op": "equal",
+     "ref": "the",
+     "hyp": "the"
+    },
+    {
+     "op": "equal",
+     "ref": "make",
+     "hyp": "make"
+    },
+    {
+     "op": "equal",
+     "ref": "you",
+     "hyp": "you"
+    },
+    {
+     "op": "equal",
+     "ref": "the",
+     "hyp": "the"
+    },
+    {
+     "op": "equal",
+     "ref": "good",
+     "hyp": "good"
+    },
+    {
+     "op": "equal",
+     "ref": "man",
+     "hyp": "man"
+    },
+    {
+     "op": "equal",
+     "ref": "get",
+     "hyp": "get"
+    },
+    {
+     "op": "equal",
+     "ref": "good",
+     "hyp": "good"
+    },
+    {
+     "op": "equal",
+     "ref": "person",
+     "hyp": "person"
+    },
+    {
+     "op": "delete",
+     "ref": "na",
+     "hyp": ""
+    },
+    {
+     "op": "equal",
+     "ref": "that",
+     "hyp": "that"
+    },
+    {
+     "op": "equal",
+     "ref": "thats",
+     "hyp": "thats"
+    },
+    {
+     "op": "equal",
+     "ref": "good",
+     "hyp": "good"
+    },
+    {
+     "op": "equal",
+     "ref": "for",
+     "hyp": "for"
+    },
+    {
+     "op": "equal",
+     "ref": "you",
+     "hyp": "you"
+    },
+    {
+     "op": "equal",
+     "ref": "you",
+     "hyp": "you"
+    },
+    {
+     "op": "equal",
+     "ref": "are",
+     "hyp": "are"
+    },
+    {
+     "op": "equal",
+     "ref": "happy",
+     "hyp": "happy"
+    },
+    {
+     "op": "equal",
+     "ref": "because",
+     "hyp": "because"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "as"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "a"
+    },
+    {
+     "op": "equal",
+     "ref": "whatever",
+     "hyp": "whatever"
+    },
+    {
+     "op": "equal",
+     "ref": "you",
+     "hyp": "you"
+    },
+    {
+     "op": "replace",
+     "ref": "sow",
+     "hyp": "so"
+    },
+    {
+     "op": "equal",
+     "ref": "that",
+     "hyp": "that"
+    },
+    {
+     "op": "equal",
+     "ref": "affects",
+     "hyp": "affects"
+    },
+    {
+     "op": "equal",
+     "ref": "your",
+     "hyp": "your"
+    },
+    {
+     "op": "equal",
+     "ref": "mind",
+     "hyp": "mind"
+    },
+    {
+     "op": "equal",
+     "ref": "also",
+     "hyp": "also"
+    },
+    {
+     "op": "delete",
+     "ref": "na",
+     "hyp": ""
+    },
+    {
+     "op": "replace",
+     "ref": "yes",
+     "hyp": "now"
+    },
+    {
+     "op": "replace",
+     "ref": "yes",
+     "hyp": "like"
+    },
+    {
+     "op": "replace",
+     "ref": "yes",
+     "hyp": "its"
+    },
+    {
+     "op": "equal",
+     "ref": "like",
+     "hyp": "like"
+    },
+    {
+     "op": "equal",
+     "ref": "a",
+     "hyp": "a"
+    },
+    {
+     "op": "equal",
+     "ref": "simple",
+     "hyp": "simple"
+    },
+    {
+     "op": "equal",
+     "ref": "thing",
+     "hyp": "thing"
+    },
+    {
+     "op": "equal",
+     "ref": "yes",
+     "hyp": "yes"
+    },
+    {
+     "op": "equal",
+     "ref": "someone",
+     "hyp": "someone"
+    },
+    {
+     "op": "equal",
+     "ref": "is",
+     "hyp": "is"
+    },
+    {
+     "op": "equal",
+     "ref": "co",
+     "hyp": "co"
+    },
+    {
+     "op": "equal",
+     "ref": "passenger",
+     "hyp": "passenger"
+    },
+    {
+     "op": "equal",
+     "ref": "with",
+     "hyp": "with"
+    },
+    {
+     "op": "equal",
+     "ref": "you",
+     "hyp": "you"
+    },
+    {
+     "op": "delete",
+     "ref": "or",
+     "hyp": ""
+    },
+    {
+     "op": "equal",
+     "ref": "how",
+     "hyp": "how"
+    },
+    {
+     "op": "equal",
+     "ref": "you",
+     "hyp": "you"
+    },
+    {
+     "op": "equal",
+     "ref": "treat",
+     "hyp": "treat"
+    },
+    {
+     "op": "equal",
+     "ref": "them",
+     "hyp": "them"
+    },
+    {
+     "op": "replace",
+     "ref": "na",
+     "hyp": "no"
+    },
+    {
+     "op": "equal",
+     "ref": "yes",
+     "hyp": "yes"
+    },
+    {
+     "op": "equal",
+     "ref": "good",
+     "hyp": "good"
+    },
+    {
+     "op": "equal",
+     "ref": "idea",
+     "hyp": "idea"
+    },
+    {
+     "op": "equal",
+     "ref": "good",
+     "hyp": "good"
+    },
+    {
+     "op": "equal",
+     "ref": "thing",
+     "hyp": "thing"
+    },
+    {
+     "op": "equal",
+     "ref": "youre",
+     "hyp": "youre"
+    },
+    {
+     "op": "equal",
+     "ref": "talking",
+     "hyp": "talking"
+    },
+    {
+     "op": "equal",
+     "ref": "about",
+     "hyp": "about"
+    },
+    {
+     "op": "delete",
+     "ref": "yes",
+     "hyp": ""
+    },
+    {
+     "op": "delete",
+     "ref": "yes",
+     "hyp": ""
+    },
+    {
+     "op": "delete",
+     "ref": "yes",
+     "hyp": ""
+    },
+    {
+     "op": "delete",
+     "ref": "yes",
+     "hyp": ""
+    },
+    {
+     "op": "delete",
+     "ref": "yes",
+     "hyp": ""
+    },
+    {
+     "op": "equal",
+     "ref": "yes",
+     "hyp": "yes"
+    },
+    {
+     "op": "equal",
+     "ref": "i",
+     "hyp": "i"
+    },
+    {
+     "op": "equal",
+     "ref": "have",
+     "hyp": "have"
+    },
+    {
+     "op": "equal",
+     "ref": "a",
+     "hyp": "a"
+    },
+    {
+     "op": "equal",
+     "ref": "story",
+     "hyp": "story"
+    },
+    {
+     "op": "equal",
+     "ref": "once",
+     "hyp": "once"
+    },
+    {
+     "op": "equal",
+     "ref": "i",
+     "hyp": "i"
+    },
+    {
+     "op": "equal",
+     "ref": "was",
+     "hyp": "was"
+    },
+    {
+     "op": "equal",
+     "ref": "going",
+     "hyp": "going"
+    },
+    {
+     "op": "equal",
+     "ref": "to",
+     "hyp": "to"
+    },
+    {
+     "op": "equal",
+     "ref": "my",
+     "hyp": "my"
+    },
+    {
+     "op": "equal",
+     "ref": "village",
+     "hyp": "village"
+    },
+    {
+     "op": "equal",
+     "ref": "to",
+     "hyp": "to"
+    },
+    {
+     "op": "equal",
+     "ref": "the",
+     "hyp": "the"
+    },
+    {
+     "op": "equal",
+     "ref": "patna",
+     "hyp": "patna"
+    },
+    {
+     "op": "equal",
+     "ref": "so",
+     "hyp": "so"
+    },
+    {
+     "op": "equal",
+     "ref": "it",
+     "hyp": "it"
+    },
+    {
+     "op": "equal",
+     "ref": "was",
+     "hyp": "was"
+    },
+    {
+     "op": "equal",
+     "ref": "really",
+     "hyp": "really"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "so"
+    },
+    {
+     "op": "replace",
+     "ref": "police",
+     "hyp": "fully"
+    },
+    {
+     "op": "equal",
+     "ref": "somebody",
+     "hyp": "somebody"
+    },
+    {
+     "op": "equal",
+     "ref": "had",
+     "hyp": "had"
+    },
+    {
+     "op": "equal",
+     "ref": "kind",
+     "hyp": "kind"
+    },
+    {
+     "op": "equal",
+     "ref": "of",
+     "hyp": "of"
+    },
+    {
+     "op": "equal",
+     "ref": "thing",
+     "hyp": "thing"
+    },
+    {
+     "op": "equal",
+     "ref": "and",
+     "hyp": "and"
+    },
+    {
+     "op": "equal",
+     "ref": "i",
+     "hyp": "i"
+    },
+    {
+     "op": "equal",
+     "ref": "damaged",
+     "hyp": "damaged"
+    },
+    {
+     "op": "equal",
+     "ref": "my",
+     "hyp": "my"
+    },
+    {
+     "op": "equal",
+     "ref": "leg",
+     "hyp": "leg"
+    },
+    {
+     "op": "equal",
+     "ref": "so",
+     "hyp": "so"
+    },
+    {
+     "op": "equal",
+     "ref": "i",
+     "hyp": "i"
+    },
+    {
+     "op": "equal",
+     "ref": "can",
+     "hyp": "can"
+    },
+    {
+     "op": "equal",
+     "ref": "not",
+     "hyp": "not"
+    },
+    {
+     "op": "equal",
+     "ref": "walk",
+     "hyp": "walk"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "a"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "lot"
+    },
+    {
+     "op": "equal",
+     "ref": "alone",
+     "hyp": "alone"
+    },
+    {
+     "op": "equal",
+     "ref": "but",
+     "hyp": "but"
+    },
+    {
+     "op": "equal",
+     "ref": "a",
+     "hyp": "a"
+    },
+    {
+     "op": "equal",
+     "ref": "very",
+     "hyp": "very"
+    },
+    {
+     "op": "equal",
+     "ref": "good",
+     "hyp": "good"
+    },
+    {
+     "op": "equal",
+     "ref": "kind",
+     "hyp": "kind"
+    },
+    {
+     "op": "equal",
+     "ref": "of",
+     "hyp": "of"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "thing"
+    },
+    {
+     "op": "equal",
+     "ref": "hes",
+     "hyp": "hes"
+    },
+    {
+     "op": "equal",
+     "ref": "not",
+     "hyp": "not"
+    },
+    {
+     "op": "equal",
+     "ref": "even",
+     "hyp": "even"
+    },
+    {
+     "op": "equal",
+     "ref": "a",
+     "hyp": "a"
+    },
+    {
+     "op": "equal",
+     "ref": "friend",
+     "hyp": "friend"
+    },
+    {
+     "op": "equal",
+     "ref": "he",
+     "hyp": "he"
+    },
+    {
+     "op": "equal",
+     "ref": "just",
+     "hyp": "just"
+    },
+    {
+     "op": "equal",
+     "ref": "living",
+     "hyp": "living"
+    },
+    {
+     "op": "equal",
+     "ref": "in",
+     "hyp": "in"
+    },
+    {
+     "op": "equal",
+     "ref": "lower",
+     "hyp": "lower"
+    },
+    {
+     "op": "equal",
+     "ref": "ground",
+     "hyp": "ground"
+    },
+    {
+     "op": "equal",
+     "ref": "im",
+     "hyp": "im"
+    },
+    {
+     "op": "equal",
+     "ref": "living",
+     "hyp": "living"
+    },
+    {
+     "op": "equal",
+     "ref": "in",
+     "hyp": "in"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "the"
+    },
+    {
+     "op": "equal",
+     "ref": "first",
+     "hyp": "first"
+    },
+    {
+     "op": "equal",
+     "ref": "floor",
+     "hyp": "floor"
+    },
+    {
+     "op": "equal",
+     "ref": "and",
+     "hyp": "and"
+    },
+    {
+     "op": "equal",
+     "ref": "he",
+     "hyp": "he"
+    },
+    {
+     "op": "equal",
+     "ref": "helped",
+     "hyp": "helped"
+    },
+    {
+     "op": "equal",
+     "ref": "me",
+     "hyp": "me"
+    },
+    {
+     "op": "equal",
+     "ref": "go",
+     "hyp": "go"
+    },
+    {
+     "op": "equal",
+     "ref": "to",
+     "hyp": "to"
+    },
+    {
+     "op": "equal",
+     "ref": "the",
+     "hyp": "the"
+    },
+    {
+     "op": "equal",
+     "ref": "bus",
+     "hyp": "bus"
+    },
+    {
+     "op": "equal",
+     "ref": "stand",
+     "hyp": "stand"
+    },
+    {
+     "op": "equal",
+     "ref": "he",
+     "hyp": "he"
+    },
+    {
+     "op": "equal",
+     "ref": "just",
+     "hyp": "just"
+    },
+    {
+     "op": "equal",
+     "ref": "and",
+     "hyp": "and"
+    },
+    {
+     "op": "equal",
+     "ref": "he",
+     "hyp": "he"
+    },
+    {
+     "op": "replace",
+     "ref": "keep",
+     "hyp": "keeps"
+    },
+    {
+     "op": "equal",
+     "ref": "me",
+     "hyp": "me"
+    },
+    {
+     "op": "equal",
+     "ref": "in",
+     "hyp": "in"
+    },
+    {
+     "op": "replace",
+     "ref": "his",
+     "hyp": "my"
+    },
+    {
+     "op": "replace",
+     "ref": "like",
+     "hyp": "hands"
+    },
+    {
+     "op": "equal",
+     "ref": "i",
+     "hyp": "i"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "like"
+    },
+    {
+     "op": "replace",
+     "ref": "can",
+     "hyp": "i"
+    },
+    {
+     "op": "equal",
+     "ref": "not",
+     "hyp": "not"
+    },
+    {
+     "op": "equal",
+     "ref": "even",
+     "hyp": "even"
+    },
+    {
+     "op": "equal",
+     "ref": "walk",
+     "hyp": "walk"
+    },
+    {
+     "op": "equal",
+     "ref": "properly",
+     "hyp": "properly"
+    },
+    {
+     "op": "equal",
+     "ref": "so",
+     "hyp": "so"
+    },
+    {
+     "op": "equal",
+     "ref": "he",
+     "hyp": "he"
+    },
+    {
+     "op": "equal",
+     "ref": "called",
+     "hyp": "called"
+    },
+    {
+     "op": "equal",
+     "ref": "the",
+     "hyp": "the"
+    },
+    {
+     "op": "delete",
+     "ref": "e",
+     "hyp": ""
+    },
+    {
+     "op": "replace",
+     "ref": "rickshaw",
+     "hyp": "hed"
+    },
+    {
+     "op": "replace",
+     "ref": "and",
+     "hyp": "find"
+    },
+    {
+     "op": "equal",
+     "ref": "take",
+     "hyp": "take"
+    },
+    {
+     "op": "equal",
+     "ref": "me",
+     "hyp": "me"
+    },
+    {
+     "op": "equal",
+     "ref": "there",
+     "hyp": "there"
+    },
+    {
+     "op": "equal",
+     "ref": "in",
+     "hyp": "in"
+    },
+    {
+     "op": "equal",
+     "ref": "bus",
+     "hyp": "bus"
+    },
+    {
+     "op": "equal",
+     "ref": "stand",
+     "hyp": "stand"
+    },
+    {
+     "op": "equal",
+     "ref": "and",
+     "hyp": "and"
+    },
+    {
+     "op": "equal",
+     "ref": "all",
+     "hyp": "all"
+    },
+    {
+     "op": "equal",
+     "ref": "the",
+     "hyp": "the"
+    },
+    {
+     "op": "delete",
+     "ref": "basic",
+     "hyp": ""
+    },
+    {
+     "op": "replace",
+     "ref": "need",
+     "hyp": "basicity"
+    },
+    {
+     "op": "equal",
+     "ref": "like",
+     "hyp": "like"
+    },
+    {
+     "op": "equal",
+     "ref": "water",
+     "hyp": "water"
+    },
+    {
+     "op": "equal",
+     "ref": "and",
+     "hyp": "and"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "hand"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "you"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "know"
+    },
+    {
+     "op": "replace",
+     "ref": "rumaal",
+     "hyp": "rumble"
+    },
+    {
+     "op": "equal",
+     "ref": "whatever",
+     "hyp": "whatever"
+    },
+    {
+     "op": "equal",
+     "ref": "he",
+     "hyp": "he"
+    },
+    {
+     "op": "equal",
+     "ref": "gave",
+     "hyp": "gave"
+    },
+    {
+     "op": "equal",
+     "ref": "me",
+     "hyp": "me"
+    },
+    {
+     "op": "equal",
+     "ref": "and",
+     "hyp": "and"
+    },
+    {
+     "op": "equal",
+     "ref": "i",
+     "hyp": "i"
+    },
+    {
+     "op": "equal",
+     "ref": "feel",
+     "hyp": "feel"
+    },
+    {
+     "op": "equal",
+     "ref": "really",
+     "hyp": "really"
+    },
+    {
+     "op": "equal",
+     "ref": "very",
+     "hyp": "very"
+    },
+    {
+     "op": "equal",
+     "ref": "kind",
+     "hyp": "kind"
+    },
+    {
+     "op": "equal",
+     "ref": "that",
+     "hyp": "that"
+    },
+    {
+     "op": "replace",
+     "ref": "i",
+     "hyp": "you"
+    },
+    {
+     "op": "replace",
+     "ref": "can",
+     "hyp": "have"
+    },
+    {
+     "op": "equal",
+     "ref": "not",
+     "hyp": "not"
+    },
+    {
+     "op": "equal",
+     "ref": "even",
+     "hyp": "even"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "walked"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "can"
+    },
+    {
+     "op": "equal",
+     "ref": "walk",
+     "hyp": "walk"
+    },
+    {
+     "op": "equal",
+     "ref": "i",
+     "hyp": "i"
+    },
+    {
+     "op": "equal",
+     "ref": "dont",
+     "hyp": "dont"
+    },
+    {
+     "op": "equal",
+     "ref": "even",
+     "hyp": "even"
+    },
+    {
+     "op": "equal",
+     "ref": "know",
+     "hyp": "know"
+    },
+    {
+     "op": "equal",
+     "ref": "him",
+     "hyp": "him"
+    },
+    {
+     "op": "equal",
+     "ref": "properly",
+     "hyp": "properly"
+    },
+    {
+     "op": "equal",
+     "ref": "but",
+     "hyp": "but"
+    },
+    {
+     "op": "equal",
+     "ref": "hes",
+     "hyp": "hes"
+    },
+    {
+     "op": "equal",
+     "ref": "still",
+     "hyp": "still"
+    },
+    {
+     "op": "equal",
+     "ref": "helping",
+     "hyp": "helping"
+    },
+    {
+     "op": "equal",
+     "ref": "me",
+     "hyp": "me"
+    },
+    {
+     "op": "equal",
+     "ref": "so",
+     "hyp": "so"
+    },
+    {
+     "op": "equal",
+     "ref": "it",
+     "hyp": "it"
+    },
+    {
+     "op": "equal",
+     "ref": "was",
+     "hyp": "was"
+    },
+    {
+     "op": "equal",
+     "ref": "really",
+     "hyp": "really"
+    },
+    {
+     "op": "equal",
+     "ref": "good",
+     "hyp": "good"
+    },
+    {
+     "op": "delete",
+     "ref": "and",
+     "hyp": ""
+    },
+    {
+     "op": "delete",
+     "ref": "after",
+     "hyp": ""
+    },
+    {
+     "op": "delete",
+     "ref": "that",
+     "hyp": ""
+    },
+    {
+     "op": "delete",
+     "ref": "we",
+     "hyp": ""
+    },
+    {
+     "op": "delete",
+     "ref": "can",
+     "hyp": ""
+    },
+    {
+     "op": "equal",
+     "ref": "yes",
+     "hyp": "yes"
+    },
+    {
+     "op": "equal",
+     "ref": "what",
+     "hyp": "what"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "do"
+    },
+    {
+     "op": "equal",
+     "ref": "you",
+     "hyp": "you"
+    },
+    {
+     "op": "equal",
+     "ref": "have",
+     "hyp": "have"
+    },
+    {
+     "op": "equal",
+     "ref": "any",
+     "hyp": "any"
+    },
+    {
+     "op": "replace",
+     "ref": "story",
+     "hyp": "stories"
+    },
+    {
+     "op": "equal",
+     "ref": "about",
+     "hyp": "about"
+    },
+    {
+     "op": "delete",
+     "ref": "this",
+     "hyp": ""
+    },
+    {
+     "op": "replace",
+     "ref": "thing",
+     "hyp": "that"
+    },
+    {
+     "op": "replace",
+     "ref": "something",
+     "hyp": "in"
+    },
+    {
+     "op": "replace",
+     "ref": "yes",
+     "hyp": "this"
+    },
+    {
+     "op": "replace",
+     "ref": "yes",
+     "hyp": "time"
+    },
+    {
+     "op": "replace",
+     "ref": "yes",
+     "hyp": "2"
+    },
+    {
+     "op": "replace",
+     "ref": "yes",
+     "hyp": "year"
+    },
+    {
+     "op": "replace",
+     "ref": "yes",
+     "hyp": "old"
+    },
+    {
+     "op": "equal",
+     "ref": "ok",
+     "hyp": "ok"
+    },
+    {
+     "op": "equal",
+     "ref": "we",
+     "hyp": "we"
+    },
+    {
+     "op": "equal",
+     "ref": "want",
+     "hyp": "want"
+    },
+    {
+     "op": "equal",
+     "ref": "to",
+     "hyp": "to"
+    },
+    {
+     "op": "equal",
+     "ref": "talk",
+     "hyp": "talk"
+    },
+    {
+     "op": "equal",
+     "ref": "much",
+     "hyp": "much"
+    },
+    {
+     "op": "equal",
+     "ref": "more",
+     "hyp": "more"
+    },
+    {
+     "op": "equal",
+     "ref": "or",
+     "hyp": "or"
+    },
+    {
+     "op": "equal",
+     "ref": "so",
+     "hyp": "so"
+    },
+    {
+     "op": "equal",
+     "ref": "we",
+     "hyp": "we"
+    },
+    {
+     "op": "equal",
+     "ref": "can",
+     "hyp": "can"
+    },
+    {
+     "op": "equal",
+     "ref": "cut",
+     "hyp": "cut"
+    },
+    {
+     "op": "equal",
+     "ref": "to",
+     "hyp": "to"
+    },
+    {
+     "op": "equal",
+     "ref": "the",
+     "hyp": "the"
+    },
+    {
+     "op": "equal",
+     "ref": "part",
+     "hyp": "part"
+    },
+    {
+     "op": "replace",
+     "ref": "if",
+     "hyp": "that"
+    },
+    {
+     "op": "equal",
+     "ref": "you",
+     "hyp": "you"
+    },
+    {
+     "op": "equal",
+     "ref": "dont",
+     "hyp": "dont"
+    },
+    {
+     "op": "equal",
+     "ref": "want",
+     "hyp": "want"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "it"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "to"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "20"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "minutes"
+    },
+    {
+     "op": "equal",
+     "ref": "no",
+     "hyp": "no"
+    },
+    {
+     "op": "equal",
+     "ref": "i",
+     "hyp": "i"
+    },
+    {
+     "op": "equal",
+     "ref": "dont",
+     "hyp": "dont"
+    },
+    {
+     "op": "equal",
+     "ref": "have",
+     "hyp": "have"
+    },
+    {
+     "op": "equal",
+     "ref": "any",
+     "hyp": "any"
+    },
+    {
+     "op": "equal",
+     "ref": "story",
+     "hyp": "story"
+    },
+    {
+     "op": "equal",
+     "ref": "thats",
+     "hyp": "thats"
+    },
+    {
+     "op": "equal",
+     "ref": "why",
+     "hyp": "why"
+    },
+    {
+     "op": "equal",
+     "ref": "im",
+     "hyp": "im"
+    },
+    {
+     "op": "equal",
+     "ref": "asking",
+     "hyp": "asking"
+    },
+    {
+     "op": "equal",
+     "ref": "you",
+     "hyp": "you"
+    },
+    {
+     "op": "equal",
+     "ref": "if",
+     "hyp": "if"
+    },
+    {
+     "op": "equal",
+     "ref": "you",
+     "hyp": "you"
+    },
+    {
+     "op": "equal",
+     "ref": "have",
+     "hyp": "have"
+    },
+    {
+     "op": "equal",
+     "ref": "another",
+     "hyp": "another"
+    },
+    {
+     "op": "equal",
+     "ref": "1",
+     "hyp": "1"
+    },
+    {
+     "op": "delete",
+     "ref": "you",
+     "hyp": ""
+    },
+    {
+     "op": "delete",
+     "ref": "can",
+     "hyp": ""
+    },
+    {
+     "op": "delete",
+     "ref": "tell",
+     "hyp": ""
+    },
+    {
+     "op": "delete",
+     "ref": "me",
+     "hyp": ""
+    },
+    {
+     "op": "delete",
+     "ref": "yes",
+     "hyp": ""
+    },
+    {
+     "op": "delete",
+     "ref": "yes",
+     "hyp": ""
+    },
+    {
+     "op": "delete",
+     "ref": "yes",
+     "hyp": ""
+    },
+    {
+     "op": "equal",
+     "ref": "its",
+     "hyp": "its"
+    },
+    {
+     "op": "equal",
+     "ref": "of",
+     "hyp": "of"
+    },
+    {
+     "op": "equal",
+     "ref": "course",
+     "hyp": "course"
+    },
+    {
+     "op": "equal",
+     "ref": "talking",
+     "hyp": "talking"
+    },
+    {
+     "op": "equal",
+     "ref": "is",
+     "hyp": "is"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "a"
+    },
+    {
+     "op": "equal",
+     "ref": "good",
+     "hyp": "good"
+    },
+    {
+     "op": "replace",
+     "ref": "na",
+     "hyp": "now"
+    },
+    {
+     "op": "equal",
+     "ref": "because",
+     "hyp": "because"
+    },
+    {
+     "op": "equal",
+     "ref": "sometimes",
+     "hyp": "sometimes"
+    },
+    {
+     "op": "equal",
+     "ref": "a",
+     "hyp": "a"
+    },
+    {
+     "op": "equal",
+     "ref": "stranger",
+     "hyp": "stranger"
+    },
+    {
+     "op": "equal",
+     "ref": "you",
+     "hyp": "you"
+    },
+    {
+     "op": "equal",
+     "ref": "go",
+     "hyp": "go"
+    },
+    {
+     "op": "equal",
+     "ref": "there",
+     "hyp": "there"
+    },
+    {
+     "op": "equal",
+     "ref": "and",
+     "hyp": "and"
+    },
+    {
+     "op": "equal",
+     "ref": "you",
+     "hyp": "you"
+    },
+    {
+     "op": "equal",
+     "ref": "find",
+     "hyp": "find"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "someone"
+    },
+    {
+     "op": "replace",
+     "ref": "some",
+     "hyp": "standing"
+    },
+    {
+     "op": "replace",
+     "ref": "stranger",
+     "hyp": "there"
+    },
+    {
+     "op": "equal",
+     "ref": "and",
+     "hyp": "and"
+    },
+    {
+     "op": "equal",
+     "ref": "you",
+     "hyp": "you"
+    },
+    {
+     "op": "equal",
+     "ref": "became",
+     "hyp": "became"
+    },
+    {
+     "op": "equal",
+     "ref": "friends",
+     "hyp": "friends"
+    },
+    {
+     "op": "equal",
+     "ref": "good",
+     "hyp": "good"
+    },
+    {
+     "op": "equal",
+     "ref": "friends",
+     "hyp": "friends"
+    },
+    {
+     "op": "equal",
+     "ref": "and",
+     "hyp": "and"
+    },
+    {
+     "op": "equal",
+     "ref": "dont",
+     "hyp": "dont"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "think"
+    },
+    {
+     "op": "replace",
+     "ref": "even",
+     "hyp": "when"
+    },
+    {
+     "op": "equal",
+     "ref": "you",
+     "hyp": "you"
+    },
+    {
+     "op": "equal",
+     "ref": "know",
+     "hyp": "know"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "he"
+    },
+    {
+     "op": "replace",
+     "ref": "him",
+     "hyp": "become"
+    },
+    {
+     "op": "equal",
+     "ref": "before",
+     "hyp": "before"
+    },
+    {
+     "op": "equal",
+     "ref": "but",
+     "hyp": "but"
+    },
+    {
+     "op": "equal",
+     "ref": "good",
+     "hyp": "good"
+    },
+    {
+     "op": "equal",
+     "ref": "like",
+     "hyp": "like"
+    },
+    {
+     "op": "equal",
+     "ref": "a",
+     "hyp": "a"
+    },
+    {
+     "op": "equal",
+     "ref": "good",
+     "hyp": "good"
+    },
+    {
+     "op": "equal",
+     "ref": "person",
+     "hyp": "person"
+    },
+    {
+     "op": "equal",
+     "ref": "you",
+     "hyp": "you"
+    },
+    {
+     "op": "equal",
+     "ref": "can",
+     "hyp": "can"
+    },
+    {
+     "op": "equal",
+     "ref": "feel",
+     "hyp": "feel"
+    },
+    {
+     "op": "equal",
+     "ref": "the",
+     "hyp": "the"
+    },
+    {
+     "op": "equal",
+     "ref": "vibe",
+     "hyp": "vibe"
+    },
+    {
+     "op": "equal",
+     "ref": "after",
+     "hyp": "after"
+    },
+    {
+     "op": "equal",
+     "ref": "they",
+     "hyp": "they"
+    },
+    {
+     "op": "equal",
+     "ref": "start",
+     "hyp": "start"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "it"
+    },
+    {
+     "op": "replace",
+     "ref": "he",
+     "hyp": "is"
+    },
+    {
+     "op": "equal",
+     "ref": "speak",
+     "hyp": "speak"
+    },
+    {
+     "op": "replace",
+     "ref": "a",
+     "hyp": "at"
+    },
+    {
+     "op": "equal",
+     "ref": "single",
+     "hyp": "single"
+    },
+    {
+     "op": "equal",
+     "ref": "word",
+     "hyp": "word"
+    },
+    {
+     "op": "replace",
+     "ref": "na",
+     "hyp": "now"
+    },
+    {
+     "op": "equal",
+     "ref": "because",
+     "hyp": "because"
+    },
+    {
+     "op": "equal",
+     "ref": "you",
+     "hyp": "you"
+    },
+    {
+     "op": "equal",
+     "ref": "can",
+     "hyp": "can"
+    },
+    {
+     "op": "equal",
+     "ref": "see",
+     "hyp": "see"
+    },
+    {
+     "op": "equal",
+     "ref": "positive",
+     "hyp": "positive"
+    },
+    {
+     "op": "equal",
+     "ref": "in",
+     "hyp": "in"
+    },
+    {
+     "op": "equal",
+     "ref": "how",
+     "hyp": "how"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "he"
+    },
+    {
+     "op": "replace",
+     "ref": "his",
+     "hyp": "is"
+    },
+    {
+     "op": "replace",
+     "ref": "word",
+     "hyp": "award"
+    },
+    {
+     "op": "replace",
+     "ref": "her",
+     "hyp": "award"
+    },
+    {
+     "op": "replace",
+     "ref": "word",
+     "hyp": "now"
+    },
+    {
+     "op": "replace",
+     "ref": "na",
+     "hyp": "but"
+    },
+    {
+     "op": "replace",
+     "ref": "talking",
+     "hyp": "it"
+    },
+    {
+     "op": "equal",
+     "ref": "is",
+     "hyp": "is"
+    },
+    {
+     "op": "equal",
+     "ref": "a",
+     "hyp": "a"
+    },
+    {
+     "op": "equal",
+     "ref": "good",
+     "hyp": "good"
+    },
+    {
+     "op": "equal",
+     "ref": "exercise",
+     "hyp": "exercise"
+    },
+    {
+     "op": "equal",
+     "ref": "i",
+     "hyp": "i"
+    },
+    {
+     "op": "equal",
+     "ref": "think",
+     "hyp": "think"
+    },
+    {
+     "op": "equal",
+     "ref": "it",
+     "hyp": "it"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "is"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "to"
+    },
+    {
+     "op": "equal",
+     "ref": "release",
+     "hyp": "release"
+    },
+    {
+     "op": "equal",
+     "ref": "your",
+     "hyp": "your"
+    },
+    {
+     "op": "equal",
+     "ref": "stress",
+     "hyp": "stress"
+    },
+    {
+     "op": "equal",
+     "ref": "clear",
+     "hyp": "clear"
+    },
+    {
+     "op": "equal",
+     "ref": "your",
+     "hyp": "your"
+    },
+    {
+     "op": "equal",
+     "ref": "stress",
+     "hyp": "stress"
+    },
+    {
+     "op": "delete",
+     "ref": "na",
+     "hyp": ""
+    },
+    {
+     "op": "delete",
+     "ref": "yes",
+     "hyp": ""
+    },
+    {
+     "op": "delete",
+     "ref": "yes",
+     "hyp": ""
+    },
+    {
+     "op": "delete",
+     "ref": "yes",
+     "hyp": ""
+    },
+    {
+     "op": "delete",
+     "ref": "yes",
+     "hyp": ""
+    },
+    {
+     "op": "replace",
+     "ref": "i",
+     "hyp": "now"
+    },
+    {
+     "op": "replace",
+     "ref": "am",
+     "hyp": "im"
+    },
+    {
+     "op": "equal",
+     "ref": "a",
+     "hyp": "a"
+    },
+    {
+     "op": "equal",
+     "ref": "student",
+     "hyp": "student"
+    },
+    {
+     "op": "delete",
+     "ref": "yes",
+     "hyp": ""
+    },
+    {
+     "op": "delete",
+     "ref": "yes",
+     "hyp": ""
+    },
+    {
+     "op": "delete",
+     "ref": "yes",
+     "hyp": ""
+    },
+    {
+     "op": "equal",
+     "ref": "yes",
+     "hyp": "yes"
+    },
+    {
+     "op": "equal",
+     "ref": "same",
+     "hyp": "same"
+    },
+    {
+     "op": "replace",
+     "ref": "na",
+     "hyp": "now"
+    },
+    {
+     "op": "replace",
+     "ref": "when",
+     "hyp": "many"
+    },
+    {
+     "op": "equal",
+     "ref": "teachers",
+     "hyp": "teachers"
+    },
+    {
+     "op": "equal",
+     "ref": "talk",
+     "hyp": "talk"
+    },
+    {
+     "op": "equal",
+     "ref": "to",
+     "hyp": "to"
+    },
+    {
+     "op": "replace",
+     "ref": "you",
+     "hyp": "very"
+    },
+    {
+     "op": "replace",
+     "ref": "very",
+     "hyp": "people"
+    },
+    {
+     "op": "replace",
+     "ref": "politely",
+     "hyp": "likely"
+    },
+    {
+     "op": "equal",
+     "ref": "or",
+     "hyp": "or"
+    },
+    {
+     "op": "equal",
+     "ref": "like",
+     "hyp": "like"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "as"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "a"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "parent"
+    },
+    {
+     "op": "equal",
+     "ref": "as",
+     "hyp": "as"
+    },
+    {
+     "op": "equal",
+     "ref": "a",
+     "hyp": "a"
+    },
+    {
+     "op": "replace",
+     "ref": "friendly",
+     "hyp": "parently"
+    },
+    {
+     "op": "equal",
+     "ref": "they",
+     "hyp": "they"
+    },
+    {
+     "op": "equal",
+     "ref": "become",
+     "hyp": "become"
+    },
+    {
+     "op": "delete",
+     "ref": "your",
+     "hyp": ""
+    },
+    {
+     "op": "equal",
+     "ref": "good",
+     "hyp": "good"
+    },
+    {
+     "op": "equal",
+     "ref": "like",
+     "hyp": "like"
+    },
+    {
+     "op": "equal",
+     "ref": "good",
+     "hyp": "good"
+    },
+    {
+     "op": "equal",
+     "ref": "friend",
+     "hyp": "friend"
+    },
+    {
+     "op": "equal",
+     "ref": "of",
+     "hyp": "of"
+    },
+    {
+     "op": "equal",
+     "ref": "you",
+     "hyp": "you"
+    },
+    {
+     "op": "replace",
+     "ref": "na",
+     "hyp": "now"
+    },
+    {
+     "op": "equal",
+     "ref": "its",
+     "hyp": "its"
+    },
+    {
+     "op": "equal",
+     "ref": "like",
+     "hyp": "like"
+    },
+    {
+     "op": "equal",
+     "ref": "your",
+     "hyp": "your"
+    },
+    {
+     "op": "equal",
+     "ref": "friend",
+     "hyp": "friend"
+    },
+    {
+     "op": "replace",
+     "ref": "you",
+     "hyp": "yes"
+    },
+    {
+     "op": "replace",
+     "ref": "can",
+     "hyp": "of"
+    },
+    {
+     "op": "replace",
+     "ref": "ask",
+     "hyp": "course"
+    },
+    {
+     "op": "equal",
+     "ref": "anything",
+     "hyp": "anything"
+    },
+    {
+     "op": "equal",
+     "ref": "without",
+     "hyp": "without"
+    },
+    {
+     "op": "equal",
+     "ref": "any",
+     "hyp": "any"
+    },
+    {
+     "op": "equal",
+     "ref": "hesitation",
+     "hyp": "hesitation"
+    },
+    {
+     "op": "replace",
+     "ref": "na",
+     "hyp": "now"
+    },
+    {
+     "op": "equal",
+     "ref": "you",
+     "hyp": "you"
+    },
+    {
+     "op": "equal",
+     "ref": "feel",
+     "hyp": "feel"
+    },
+    {
+     "op": "equal",
+     "ref": "yes",
+     "hyp": "yes"
+    },
+    {
+     "op": "equal",
+     "ref": "you",
+     "hyp": "you"
+    },
+    {
+     "op": "equal",
+     "ref": "can",
+     "hyp": "can"
+    },
+    {
+     "op": "equal",
+     "ref": "ask",
+     "hyp": "ask"
+    },
+    {
+     "op": "equal",
+     "ref": "you",
+     "hyp": "you"
+    },
+    {
+     "op": "equal",
+     "ref": "have",
+     "hyp": "have"
+    },
+    {
+     "op": "equal",
+     "ref": "no",
+     "hyp": "no"
+    },
+    {
+     "op": "equal",
+     "ref": "like",
+     "hyp": "like"
+    },
+    {
+     "op": "equal",
+     "ref": "hesitation",
+     "hyp": "hesitation"
+    },
+    {
+     "op": "equal",
+     "ref": "because",
+     "hyp": "because"
+    },
+    {
+     "op": "equal",
+     "ref": "you",
+     "hyp": "you"
+    },
+    {
+     "op": "equal",
+     "ref": "know",
+     "hyp": "know"
+    },
+    {
+     "op": "equal",
+     "ref": "that",
+     "hyp": "that"
+    },
+    {
+     "op": "equal",
+     "ref": "he",
+     "hyp": "he"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "is"
+    },
+    {
+     "op": "equal",
+     "ref": "he",
+     "hyp": "he"
+    },
+    {
+     "op": "equal",
+     "ref": "know",
+     "hyp": "know"
+    },
+    {
+     "op": "equal",
+     "ref": "you",
+     "hyp": "you"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "he"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "can"
+    },
+    {
+     "op": "equal",
+     "ref": "you",
+     "hyp": "you"
+    },
+    {
+     "op": "equal",
+     "ref": "can",
+     "hyp": "can"
+    },
+    {
+     "op": "equal",
+     "ref": "see",
+     "hyp": "see"
+    },
+    {
+     "op": "equal",
+     "ref": "in",
+     "hyp": "in"
+    },
+    {
+     "op": "equal",
+     "ref": "his",
+     "hyp": "his"
+    },
+    {
+     "op": "equal",
+     "ref": "eyes",
+     "hyp": "eyes"
+    },
+    {
+     "op": "equal",
+     "ref": "that",
+     "hyp": "that"
+    },
+    {
+     "op": "equal",
+     "ref": "you",
+     "hyp": "you"
+    },
+    {
+     "op": "equal",
+     "ref": "can",
+     "hyp": "can"
+    },
+    {
+     "op": "equal",
+     "ref": "ask",
+     "hyp": "ask"
+    },
+    {
+     "op": "equal",
+     "ref": "hell",
+     "hyp": "hell"
+    },
+    {
+     "op": "equal",
+     "ref": "tell",
+     "hyp": "tell"
+    },
+    {
+     "op": "equal",
+     "ref": "you",
+     "hyp": "you"
+    },
+    {
+     "op": "equal",
+     "ref": "whatever",
+     "hyp": "whatever"
+    },
+    {
+     "op": "equal",
+     "ref": "you",
+     "hyp": "you"
+    },
+    {
+     "op": "equal",
+     "ref": "have",
+     "hyp": "have"
+    },
+    {
+     "op": "equal",
+     "ref": "problem",
+     "hyp": "problem"
+    },
+    {
+     "op": "equal",
+     "ref": "he",
+     "hyp": "he"
+    },
+    {
+     "op": "equal",
+     "ref": "can",
+     "hyp": "can"
+    },
+    {
+     "op": "equal",
+     "ref": "sort",
+     "hyp": "sort"
+    },
+    {
+     "op": "equal",
+     "ref": "out",
+     "hyp": "out"
+    },
+    {
+     "op": "delete",
+     "ref": "yes",
+     "hyp": ""
+    },
+    {
+     "op": "delete",
+     "ref": "yes",
+     "hyp": ""
+    },
+    {
+     "op": "delete",
+     "ref": "yes",
+     "hyp": ""
+    },
+    {
+     "op": "replace",
+     "ref": "yes",
+     "hyp": "anyone"
+    },
+    {
+     "op": "replace",
+     "ref": "anyone",
+     "hyp": "is"
+    },
+    {
+     "op": "equal",
+     "ref": "who",
+     "hyp": "who"
+    },
+    {
+     "op": "equal",
+     "ref": "is",
+     "hyp": "is"
+    },
+    {
+     "op": "equal",
+     "ref": "older",
+     "hyp": "older"
+    },
+    {
+     "op": "equal",
+     "ref": "or",
+     "hyp": "or"
+    },
+    {
+     "op": "equal",
+     "ref": "more",
+     "hyp": "more"
+    },
+    {
+     "op": "equal",
+     "ref": "experienced",
+     "hyp": "experienced"
+    },
+    {
+     "op": "equal",
+     "ref": "in",
+     "hyp": "in"
+    },
+    {
+     "op": "equal",
+     "ref": "anything",
+     "hyp": "anything"
+    },
+    {
+     "op": "equal",
+     "ref": "anything",
+     "hyp": "anything"
+    },
+    {
+     "op": "equal",
+     "ref": "life",
+     "hyp": "life"
+    },
+    {
+     "op": "equal",
+     "ref": "like",
+     "hyp": "like"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "any"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "youre"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "going"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "to"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "join"
+    },
+    {
+     "op": "replace",
+     "ref": "joining",
+     "hyp": "the"
+    },
+    {
+     "op": "equal",
+     "ref": "job",
+     "hyp": "job"
+    },
+    {
+     "op": "equal",
+     "ref": "or",
+     "hyp": "or"
+    },
+    {
+     "op": "equal",
+     "ref": "joining",
+     "hyp": "joining"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "or"
+    },
+    {
+     "op": "equal",
+     "ref": "any",
+     "hyp": "any"
+    },
+    {
+     "op": "equal",
+     "ref": "class",
+     "hyp": "class"
+    },
+    {
+     "op": "equal",
+     "ref": "to",
+     "hyp": "to"
+    },
+    {
+     "op": "equal",
+     "ref": "learn",
+     "hyp": "learn"
+    },
+    {
+     "op": "equal",
+     "ref": "something",
+     "hyp": "something"
+    },
+    {
+     "op": "equal",
+     "ref": "you",
+     "hyp": "you"
+    },
+    {
+     "op": "equal",
+     "ref": "can",
+     "hyp": "can"
+    },
+    {
+     "op": "equal",
+     "ref": "ask",
+     "hyp": "ask"
+    },
+    {
+     "op": "equal",
+     "ref": "and",
+     "hyp": "and"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "i"
+    },
+    {
+     "op": "replace",
+     "ref": "if",
+     "hyp": "feel"
+    },
+    {
+     "op": "equal",
+     "ref": "they",
+     "hyp": "they"
+    },
+    {
+     "op": "equal",
+     "ref": "will",
+     "hyp": "will"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "take"
+    },
+    {
+     "op": "equal",
+     "ref": "tell",
+     "hyp": "tell"
+    },
+    {
+     "op": "equal",
+     "ref": "you",
+     "hyp": "you"
+    },
+    {
+     "op": "equal",
+     "ref": "properly",
+     "hyp": "properly"
+    },
+    {
+     "op": "equal",
+     "ref": "you",
+     "hyp": "you"
+    },
+    {
+     "op": "equal",
+     "ref": "can",
+     "hyp": "can"
+    },
+    {
+     "op": "equal",
+     "ref": "learn",
+     "hyp": "learn"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "mainly"
+    },
+    {
+     "op": "equal",
+     "ref": "too",
+     "hyp": "too"
+    },
+    {
+     "op": "equal",
+     "ref": "fast",
+     "hyp": "fast"
+    },
+    {
+     "op": "equal",
+     "ref": "if",
+     "hyp": "if"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "you"
+    },
+    {
+     "op": "replace",
+     "ref": "he",
+     "hyp": "are"
+    },
+    {
+     "op": "replace",
+     "ref": "is",
+     "hyp": "hes"
+    },
+    {
+     "op": "equal",
+     "ref": "not",
+     "hyp": "not"
+    },
+    {
+     "op": "equal",
+     "ref": "talking",
+     "hyp": "talking"
+    },
+    {
+     "op": "equal",
+     "ref": "to",
+     "hyp": "to"
+    },
+    {
+     "op": "equal",
+     "ref": "you",
+     "hyp": "you"
+    },
+    {
+     "op": "equal",
+     "ref": "with",
+     "hyp": "with"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "the"
+    },
+    {
+     "op": "replace",
+     "ref": "kindness",
+     "hyp": "guidance"
+    },
+    {
+     "op": "equal",
+     "ref": "you",
+     "hyp": "you"
+    },
+    {
+     "op": "equal",
+     "ref": "will",
+     "hyp": "will"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "be"
+    },
+    {
+     "op": "equal",
+     "ref": "start",
+     "hyp": "start"
+    },
+    {
+     "op": "equal",
+     "ref": "like",
+     "hyp": "like"
+    },
+    {
+     "op": "equal",
+     "ref": "not",
+     "hyp": "not"
+    },
+    {
+     "op": "equal",
+     "ref": "feeling",
+     "hyp": "feeling"
+    },
+    {
+     "op": "equal",
+     "ref": "good",
+     "hyp": "good"
+    },
+    {
+     "op": "equal",
+     "ref": "and",
+     "hyp": "and"
+    },
+    {
+     "op": "insert",
+     "ref": "",
+     "hyp": "not"
+    },
+    {
+     "op": "equal",
+     "ref": "you",
+     "hyp": "you"
+    },
+    {
+     "op": "equal",
+     "ref": "are",
+     "hyp": "are"
+    },
+    {
+     "op": "equal",
+     "ref": "not",
+     "hyp": "not"
+    },
+    {
+     "op": "equal",
+     "ref": "able",
+     "hyp": "able"
+    },
+    {
+     "op": "equal",
+     "ref": "to",
+     "hyp": "to"
+    },
+    {
+     "op": "equal",
+     "ref": "learn",
+     "hyp": "learn"
+    },
+    {
+     "op": "equal",
+     "ref": "fast",
+     "hyp": "fast"
+    },
+    {
+     "op": "equal",
+     "ref": "if",
+     "hyp": "if"
+    },
+    {
+     "op": "equal",
+     "ref": "he",
+     "hyp": "he"
+    },
+    {
+     "op": "replace",
+     "ref": "telling",
+     "hyp": "didnt"
+    },
+    {
+     "op": "replace",
+     "ref": "you",
+     "hyp": "do"
+    },
+    {
+     "op": "equal",
+     "ref": "very",
+     "hyp": "very"
+    },
+    {
+     "op": "equal",
+     "ref": "politely",
+     "hyp": "politely"
+    },
+    {
+     "op": "equal",
+     "ref": "or",
+     "hyp": "or"
+    },
+    {
+     "op": "replace",
+     "ref": "kindness",
+     "hyp": "kind"
+    },
+    {
+     "op": "replace",
+     "ref": "then",
+     "hyp": "and"
+    },
+    {
+     "op": "equal",
+     "ref": "you",
+     "hyp": "you"
+    },
+    {
+     "op": "equal",
+     "ref": "can",
+     "hyp": "can"
+    },
+    {
+     "op": "equal",
+     "ref": "learn",
+     "hyp": "learn"
+    },
+    {
+     "op": "equal",
+     "ref": "faster",
+     "hyp": "faster"
+    },
+    {
+     "op": "equal",
+     "ref": "than",
+     "hyp": "than"
+    },
+    {
+     "op": "equal",
+     "ref": "normal",
+     "hyp": "normal"
+    },
+    {
+     "op": "delete",
+     "ref": "yes",
+     "hyp": ""
+    },
+    {
+     "op": "delete",
+     "ref": "yes",
+     "hyp": ""
+    },
+    {
+     "op": "delete",
+     "ref": "yes",
+     "hyp": ""
+    },
+    {
+     "op": "delete",
+     "ref": "yes",
+     "hyp": ""
+    },
+    {
+     "op": "delete",
+     "ref": "no",
+     "hyp": ""
+    },
+    {
+     "op": "delete",
+     "ref": "thank",
+     "hyp": ""
+    },
+    {
+     "op": "delete",
+     "ref": "you",
+     "hyp": ""
+    }
+   ]
+  }
+ ],
+ "wer": 0.1637,
+ "wer_percent": 16.37,
+ "wer_substitutions": 131,
+ "wer_deletions": 91,
+ "wer_insertions": 89,
+ "attribution_delta": 0.0079,
+ "attribution_delta_percent": 0.79,
+ "attribution_share_percent": 4.6,
+ "strict_cpwer_percent": 20.19
+}

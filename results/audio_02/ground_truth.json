@@ -1,0 +1,1919 @@
+{
+  "audio_file": "D:\\Speaker_Dirization\\audio_datasets\\audio_02.wav",
+  "duration_sec": 720.0,
+  "speakers": {
+    "Speaker 1": "Rohan (Host)",
+    "Speaker 2": "Rajiv Kaul"
+  },
+  "notes": "Unified silence-excluded Ground Truth supporting cpWER, DER, and JER. Pauses >0.25s excluded via Silero VAD; true overlaps preserved separately.",
+  "segments": [
+    {
+      "segment_id": "gt_0001",
+      "start": 0.0,
+      "end": 6.06,
+      "speaker": "Speaker 1",
+      "text": "My conversation with Rajiv Kaul of CMS Info Systems on First Principles Season 4.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0002",
+      "start": 7.4,
+      "end": 11.12,
+      "speaker": "Speaker 1",
+      "text": "Welcome to First Principles, Rajiv. So glad, I'm so glad to have you here.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0003",
+      "start": 11.56,
+      "end": 14.0,
+      "speaker": "Speaker 2",
+      "text": "Well, Rohan, that's an astoundingly",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0004",
+      "start": 14.3,
+      "end": 16.32,
+      "speaker": "Speaker 2",
+      "text": "benevolent introduction. Thank you so much.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0005",
+      "start": 16.7,
+      "end": 17.72,
+      "speaker": "Speaker 1",
+      "text": "We'll get warmed up.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0006",
+      "start": 19.36,
+      "end": 22.6,
+      "speaker": "Speaker 1",
+      "text": "You and I go back to my Forbes India days.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0007",
+      "start": 23.0,
+      "end": 25.76,
+      "speaker": "Speaker 1",
+      "text": "When I actually first heard in 2009 that you were joining",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0008",
+      "start": 25.76,
+      "end": 29.7,
+      "speaker": "Speaker 1",
+      "text": "CMS, I was surprised. Were you surprised yourself?",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0009",
+      "start": 29.4,
+      "end": 33.34,
+      "speaker": "Speaker 2",
+      "text": "I think not only you, everybody other than my family",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0010",
+      "start": 33.34,
+      "end": 39.7,
+      "speaker": "Speaker 2",
+      "text": "was shocked as to what I was doing and why. In 2007 I couldn't have told you I would be doing this.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0011",
+      "start": 40.12,
+      "end": 42.56,
+      "speaker": "Speaker 2",
+      "text": "2008 I knew I was pursuing it, so therefore I knew it.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0012",
+      "start": 43.3,
+      "end": 46.22,
+      "speaker": "Speaker 2",
+      "text": "Did I really think I would be here beyond five years? No.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0013",
+      "start": 46.56,
+      "end": 52.38,
+      "speaker": "Speaker 1",
+      "text": "It's been 17. I'm more interested in why you felt everyone was surprised but your family.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0014",
+      "start": 52.38,
+      "end": 54.3,
+      "speaker": "Speaker 1",
+      "text": "Why was your family not surprised?",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0015",
+      "start": 54.2,
+      "end": 57.8,
+      "speaker": "Speaker 2",
+      "text": "I think they've seen me with a sort of a",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0016",
+      "start": 57.8,
+      "end": 59.6,
+      "speaker": "Speaker 2",
+      "text": "maniacal focus",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0017",
+      "start": 61.8,
+      "end": 65.72,
+      "speaker": "Speaker 2",
+      "text": "and just pursuing what I believed at that point to be right,",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0018",
+      "start": 66.7,
+      "end": 67.7,
+      "speaker": "Speaker 2",
+      "text": "right thing to do.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0019",
+      "start": 69.3,
+      "end": 71.6,
+      "speaker": "Speaker 2",
+      "text": "I remember there was this pause between my",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0020",
+      "start": 71.6,
+      "end": 77.3,
+      "speaker": "Speaker 2",
+      "text": "PE stint at Actis and CMS-like opportunity getting developed, you had to develop it. These things",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0021",
+      "start": 77.3,
+      "end": 78.5,
+      "speaker": "Speaker 2",
+      "text": "didn't happen at that time",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0022",
+      "start": 79.3,
+      "end": 84.02,
+      "speaker": "Speaker 2",
+      "text": "where I flirted with different ideas, buying large IT companies and",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0023",
+      "start": 84.02,
+      "end": 86.1,
+      "speaker": "Speaker 2",
+      "text": "whatnot, and CMS sort of happened, but",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0024",
+      "start": 86.6,
+      "end": 90.3,
+      "speaker": "Speaker 2",
+      "text": "it was—it came with the principle of what I wanted to do,",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0025",
+      "start": 90.44,
+      "end": 91.7,
+      "speaker": "Speaker 2",
+      "text": "how I wanted to do it, and",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0026",
+      "start": 92.9,
+      "end": 94.6,
+      "speaker": "Speaker 2",
+      "text": "it wasn't my first choice.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0027",
+      "start": 95.2,
+      "end": 95.7,
+      "speaker": "Speaker 2",
+      "text": "But",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0028",
+      "start": 96.1,
+      "end": 98.0,
+      "speaker": "Speaker 2",
+      "text": "six months into this, you know, let me quit",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0029",
+      "start": 98.0,
+      "end": 101.6,
+      "speaker": "Speaker 2",
+      "text": "my corporate career, leave money on the table and whatnot, it",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0030",
+      "start": 102.1,
+      "end": 103.6,
+      "speaker": "Speaker 2",
+      "text": "was the only choice that I thought",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0031",
+      "start": 103.6,
+      "end": 104.7,
+      "speaker": "Speaker 2",
+      "text": "was really going to work",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0032",
+      "start": 105.2,
+      "end": 106.5,
+      "speaker": "Speaker 2",
+      "text": "as an",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0033",
+      "start": 107.3,
+      "end": 109.58,
+      "speaker": "Speaker 2",
+      "text": "option, and then I just went at it, and there were many reasons",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0034",
+      "start": 109.58,
+      "end": 113.86,
+      "speaker": "Speaker 2",
+      "text": "why we thought the deal would never happen. Blackstone and I worked on it for a long time,",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0035",
+      "start": 116.3,
+      "end": 120.1,
+      "speaker": "Speaker 2",
+      "text": "but my family knew it would happen because I remember my father every two months would pop by and say,",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0036",
+      "start": 121.1,
+      "end": 124.1,
+      "speaker": "Speaker 2",
+      "text": "what's the backup? Are you going to go back to the corporate career? And",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0037",
+      "start": 124.9,
+      "end": 126.8,
+      "speaker": "Speaker 2",
+      "text": "I say you don't think of backups when you do this.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0038",
+      "start": 127.7,
+      "end": 131.38,
+      "speaker": "Speaker 1",
+      "text": "That was—we were—next question: are you a backup, plan B sort of person?",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0039",
+      "start": 132.4,
+      "end": 138.68,
+      "speaker": "Speaker 2",
+      "text": "I would like to believe I don't even have a plan A, right? You just get on with something and you",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0040",
+      "start": 138.68,
+      "end": 141.2,
+      "speaker": "Speaker 2",
+      "text": "do the action and you figure it out. You",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0041",
+      "start": 141.6,
+      "end": 142.8,
+      "speaker": "Speaker 2",
+      "text": "joke,",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0042",
+      "start": 143.6,
+      "end": 147.0,
+      "speaker": "Speaker 2",
+      "text": "me and my friends were visiting Paris",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0043",
+      "start": 148.0,
+      "end": 149.56,
+      "speaker": "Speaker 2",
+      "text": "last summer,",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0044",
+      "start": 150.2,
+      "end": 155.56,
+      "speaker": "Speaker 2",
+      "text": "no, we did a Tuscany trip for two or three days just, and then we went to Rome, to Paris, and my closest friend",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0045",
+      "start": 155.56,
+      "end": 160.7,
+      "speaker": "Speaker 2",
+      "text": "was there, every morning we'd get out and decide what to do, and he was—he likes to think and plan",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0046",
+      "start": 160.7,
+      "end": 165.24,
+      "speaker": "Speaker 2",
+      "text": "too long and I would just get—start walking, and he said, 'Do you know where you're going?' I said, 'No,",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0047",
+      "start": 165.24,
+      "end": 166.3,
+      "speaker": "Speaker 2",
+      "text": "but I'll figure it out,",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0048",
+      "start": 166.6,
+      "end": 170.7,
+      "speaker": "Speaker 2",
+      "text": "but I can't stand here and keep waiting for you to browse and observe what",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0049",
+      "start": 170.7,
+      "end": 175.0,
+      "speaker": "Speaker 2",
+      "text": "we should be doing. We just get on, you walk in the right area, we'll discover it as we go.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0050",
+      "start": 177.5,
+      "end": 179.6,
+      "speaker": "Speaker 1",
+      "text": "Okay, let's dive into CMS.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0051",
+      "start": 180.5,
+      "end": 181.8,
+      "speaker": "Speaker 1",
+      "text": "Walk me through",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0052",
+      "start": 182.1,
+      "end": 186.12,
+      "speaker": "Speaker 1",
+      "text": "one CMS van, which leaves the vault at, let's say,",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0053",
+      "start": 186.12,
+      "end": 191.64,
+      "speaker": "Speaker 1",
+      "text": "five in the morning. What happens between then and the last ATM of the day?",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0054",
+      "start": 192.3,
+      "end": 192.8,
+      "speaker": "Speaker 2",
+      "text": "Well,",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0055",
+      "start": 193.1,
+      "end": 196.3,
+      "speaker": "Speaker 2",
+      "text": "let me take it one level higher.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0056",
+      "start": 198.3,
+      "end": 200.7,
+      "speaker": "Speaker 2",
+      "text": "Imagine like every morning, well, I wish we could leave—the",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0057",
+      "start": 200.7,
+      "end": 204.4,
+      "speaker": "Speaker 2",
+      "text": "vans could leave at 5 a.m., it doesn't happen, but every",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0058",
+      "start": 204.7,
+      "end": 207.76,
+      "speaker": "Speaker 2",
+      "text": "morning we would get instructions",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0059",
+      "start": 207.76,
+      "end": 211.6,
+      "speaker": "Speaker 2",
+      "text": "electronically, some self-generated using tons of data, as",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0060",
+      "start": 212.2,
+      "end": 216.1,
+      "speaker": "Speaker 2",
+      "text": "to what amount of currency needs to be",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0061",
+      "start": 217.36,
+      "end": 220.1,
+      "speaker": "Speaker 2",
+      "text": "70,000 ATMs are referred across all banks, routes",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0062",
+      "start": 220.7,
+      "end": 221.8,
+      "speaker": "Speaker 2",
+      "text": "are mixed.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0063",
+      "start": 223.3,
+      "end": 224.58,
+      "speaker": "Speaker 2",
+      "text": "First and foremost, you got to go and",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0064",
+      "start": 224.58,
+      "end": 225.5,
+      "speaker": "Speaker 2",
+      "text": "arrange the money,",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0065",
+      "start": 226.6,
+      "end": 228.1,
+      "speaker": "Speaker 2",
+      "text": "and despite",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0066",
+      "start": 228.8,
+      "end": 232.6,
+      "speaker": "Speaker 2",
+      "text": "the death of cash as people have called it, you don't get currency on time",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0067",
+      "start": 232.6,
+      "end": 234.3,
+      "speaker": "Speaker 2",
+      "text": "every—any day, you",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0068",
+      "start": 234.6,
+      "end": 236.6,
+      "speaker": "Speaker 2",
+      "text": "need to wait and wait and wait.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0069",
+      "start": 237.4,
+      "end": 240.0,
+      "speaker": "Speaker 2",
+      "text": "The bank chest could be tens of kilometers away",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0070",
+      "start": 240.0,
+      "end": 241.0,
+      "speaker": "Speaker 2",
+      "text": "from where you need to be. Then",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0071",
+      "start": 241.4,
+      "end": 242.3,
+      "speaker": "Speaker 2",
+      "text": "you source the money,",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0072",
+      "start": 242.7,
+      "end": 244.58,
+      "speaker": "Speaker 2",
+      "text": "get it back to your vault, you process it, you",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0073",
+      "start": 244.58,
+      "end": 250.54,
+      "speaker": "Speaker 2",
+      "text": "fill up the cassettes, then you dispatch these routes which have been programmed with, you know,",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0074",
+      "start": 250.54,
+      "end": 252.4,
+      "speaker": "Speaker 2",
+      "text": "route automation, AI, but",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0075",
+      "start": 252.9,
+      "end": 256.64,
+      "speaker": "Speaker 2",
+      "text": "you don't know what time they can start because the inflow of currency is",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0076",
+      "start": 256.64,
+      "end": 261.34,
+      "speaker": "Speaker 2",
+      "text": "really the gating item here. Now vans get out and they start going around, they're doing their job.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0077",
+      "start": 261.9,
+      "end": 266.92,
+      "speaker": "Speaker 2",
+      "text": "By noon, you'll also—the same vans will be going to the 65, 70,000 outlets picking up currency, which",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0078",
+      "start": 266.92,
+      "end": 271.86,
+      "speaker": "Speaker 2",
+      "text": "is basically collections from the—from yesterday, and then the race starts to get this money",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0079",
+      "start": 271.86,
+      "end": 278.34,
+      "speaker": "Speaker 2",
+      "text": "back into a bank, into our vaults, processed it, checked, counterfeit, counted, and into the bank account,",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0080",
+      "start": 278.34,
+      "end": 280.1,
+      "speaker": "Speaker 2",
+      "text": "because working capital cycle for",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0081",
+      "start": 280.4,
+      "end": 283.62,
+      "speaker": "Speaker 2",
+      "text": "any retailer is like, you know, the margins are so thin.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0082",
+      "start": 284.26,
+      "end": 287.7,
+      "speaker": "Speaker 2",
+      "text": "For banks also, they want to make sure the money is just in time. Till",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0083",
+      "start": 288.2,
+      "end": 289.38,
+      "speaker": "Speaker 2",
+      "text": "it sits in their vault",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0084",
+      "start": 289.38,
+      "end": 291.9,
+      "speaker": "Speaker 2",
+      "text": "it doesn't cost them; as soon as it leaves, it costs them. And",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0085",
+      "start": 292.4,
+      "end": 294.32,
+      "speaker": "Speaker 2",
+      "text": "therefore the pressure for us to do",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0086",
+      "start": 294.32,
+      "end": 297.6,
+      "speaker": "Speaker 2",
+      "text": "these 70,000 plus 60,000 activities in a single day, come",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0087",
+      "start": 298.2,
+      "end": 300.48,
+      "speaker": "Speaker 2",
+      "text": "whatever weather, come whatever terrain,",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0088",
+      "start": 300.48,
+      "end": 306.84,
+      "speaker": "Speaker 2",
+      "text": "Kashmir to Kanyakumari. Despite our best intentions, things don't happen in the sequence as we",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0089",
+      "start": 306.84,
+      "end": 307.6,
+      "speaker": "Speaker 2",
+      "text": "would like it, and",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0090",
+      "start": 308.1,
+      "end": 310.9,
+      "speaker": "Speaker 2",
+      "text": "of course a whole plethora of",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0091",
+      "start": 311.4,
+      "end": 315.18,
+      "speaker": "Speaker 2",
+      "text": "agents from banks to retailers calling, checking, 'Have",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0092",
+      "start": 315.18,
+      "end": 319.68,
+      "speaker": "Speaker 2",
+      "text": "you reached? Have you done this?' Because ATMs shouldn't go out of cash, and you know, you want to get a",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0093",
+      "start": 319.68,
+      "end": 324.7,
+      "speaker": "Speaker 2",
+      "text": "95% uptime. It's a, I would say, nightmarish operation. Every day",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0094",
+      "start": 325.3,
+      "end": 326.62,
+      "speaker": "Speaker 2",
+      "text": "we don't complete our job.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0095",
+      "start": 327.3,
+      "end": 331.06,
+      "speaker": "Speaker 2",
+      "text": "But you know, you think of it in 10-minute delivery—it's not 10-minute, but same day",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0096",
+      "start": 331.06,
+      "end": 332.6,
+      "speaker": "Speaker 2",
+      "text": "getting currency",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0097",
+      "start": 333.0,
+      "end": 337.74,
+      "speaker": "Speaker 2",
+      "text": "at the right place at the right time, or just in time, is what we end up doing. And so",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0098",
+      "start": 337.74,
+      "end": 341.7,
+      "speaker": "Speaker 2",
+      "text": "we, I think last year, moved like 14 lakh crores of cash. We",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0099",
+      "start": 342.0,
+      "end": 343.8,
+      "speaker": "Speaker 2",
+      "text": "have a target on our back almost all the time",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0100",
+      "start": 344.4,
+      "end": 347.6,
+      "speaker": "Speaker 2",
+      "text": "doing this work, and I remember when we bought the company",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0101",
+      "start": 348.6,
+      "end": 350.06,
+      "speaker": "Speaker 2",
+      "text": "within a year I said we're not a cash",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0102",
+      "start": 350.06,
+      "end": 352.5,
+      "speaker": "Speaker 2",
+      "text": "logistics firm, we're a risk management company,",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0103",
+      "start": 353.3,
+      "end": 355.18,
+      "speaker": "Speaker 2",
+      "text": "and I was like, why are we getting paid like this?",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0104",
+      "start": 355.9,
+      "end": 357.6,
+      "speaker": "Speaker 2",
+      "text": "We're not getting paid for the risk we take. And",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0105",
+      "start": 358.3,
+      "end": 360.46,
+      "speaker": "Speaker 2",
+      "text": "therefore, fundamentally for me, the way I started",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0106",
+      "start": 360.46,
+      "end": 363.5,
+      "speaker": "Speaker 2",
+      "text": "thinking of business was very different from early, early stage on.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0107",
+      "start": 364.2,
+      "end": 365.3,
+      "speaker": "Speaker 1",
+      "text": "Hmm,",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0108",
+      "start": 366.0,
+      "end": 368.4,
+      "speaker": "Speaker 1",
+      "text": "very interesting. Now I'm going to ask you a question which, I suppose,",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0109",
+      "start": 368.9,
+      "end": 372.2,
+      "speaker": "Speaker 1",
+      "text": "you—it'll just come naturally to you. In one line, how",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0110",
+      "start": 372.2,
+      "end": 375.6,
+      "speaker": "Speaker 1",
+      "text": "would you describe CMS to someone who's never heard of it? Or",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0111",
+      "start": 376.1,
+      "end": 377.58,
+      "speaker": "Speaker 1",
+      "text": "perhaps this is actually a tough one",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0112",
+      "start": 377.58,
+      "end": 379.6,
+      "speaker": "Speaker 1",
+      "text": "because this is where your—the",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0113",
+      "start": 380.2,
+      "end": 385.24,
+      "speaker": "Speaker 1",
+      "text": "legacy answer conflicts with the vision future answer, but I'll let you",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0114",
+      "start": 385.24,
+      "end": 385.74,
+      "speaker": "Speaker 1",
+      "text": "answer it.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0115",
+      "start": 385.74,
+      "end": 387.4,
+      "speaker": "Speaker 2",
+      "text": "Sure. We",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0116",
+      "start": 387.8,
+      "end": 389.1,
+      "speaker": "Speaker 2",
+      "text": "are building",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0117",
+      "start": 389.5,
+      "end": 392.36,
+      "speaker": "Speaker 2",
+      "text": "a trust infrastructure for India's banking system.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0118",
+      "start": 393.9,
+      "end": 397.22,
+      "speaker": "Speaker 2",
+      "text": "Part of it has been built by the infrastructure and network and distribution",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0119",
+      "start": 397.22,
+      "end": 399.0,
+      "speaker": "Speaker 2",
+      "text": "we put in place for physical",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0120",
+      "start": 400.0,
+      "end": 402.56,
+      "speaker": "Speaker 2",
+      "text": "currency. I think time will tell if we'll succeed in doing that",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0121",
+      "start": 403.2,
+      "end": 409.14,
+      "speaker": "Speaker 2",
+      "text": "with, let's say, Hawkeye, which is our AI-based security solution, and what we want to do broadly in",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0122",
+      "start": 409.14,
+      "end": 411.9,
+      "speaker": "Speaker 2",
+      "text": "banking software and banking payments,",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0123",
+      "start": 412.3,
+      "end": 413.1,
+      "speaker": "Speaker 2",
+      "text": "uh, but",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0124",
+      "start": 413.6,
+      "end": 417.68,
+      "speaker": "Speaker 2",
+      "text": "the brand evokes a lot of trust, resilience, dependability",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0125",
+      "start": 418.5,
+      "end": 419.3,
+      "speaker": "Speaker 2",
+      "text": "to",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0126",
+      "start": 419.6,
+      "end": 421.5,
+      "speaker": "Speaker 2",
+      "text": "banks. And how do you take that value",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0127",
+      "start": 422.0,
+      "end": 423.2,
+      "speaker": "Speaker 2",
+      "text": "and do more with them?",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0128",
+      "start": 424.4,
+      "end": 437.2,
+      "speaker": "Speaker 1",
+      "text": "I'm seeing a—I'm seeing a trend: first you said we're in the risk business, now you're saying we're in the trust business. I see how the two of them are related. All right, what does everyone believe about your industry which is wrong?",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0129",
+      "start": 430.5,
+      "end": 431.2,
+      "speaker": "Speaker 2",
+      "text": "Yeah.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0130",
+      "start": 438.9,
+      "end": 440.78,
+      "speaker": "Speaker 1",
+      "text": "I think I have a sense of what you're going to say.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0131",
+      "start": 440.78,
+      "end": 441.84,
+      "speaker": "Speaker 2",
+      "text": "Who uses cash?",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0132",
+      "start": 443.68,
+      "end": 444.48,
+      "speaker": "Speaker 1",
+      "text": "Cash is dead?",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0133",
+      "start": 444.9,
+      "end": 449.6,
+      "speaker": "Speaker 2",
+      "text": "Cash is dead, I think, was—cash will die, and cash is dead, and",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0134",
+      "start": 449.9,
+      "end": 454.12,
+      "speaker": "Speaker 2",
+      "text": "now, 'Who uses cash?' or 'I don't use cash.' Uh, but it's also biased by",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0135",
+      "start": 454.12,
+      "end": 460.0,
+      "speaker": "Speaker 2",
+      "text": "the sort of people I end up meeting more often, right? Which is potential investors...",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0136",
+      "start": 458.48,
+      "end": 460.96,
+      "speaker": "Speaker 1",
+      "text": "Yeah, people like us, you—",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0137",
+      "start": 460.56,
+      "end": 466.0,
+      "speaker": "Speaker 2",
+      "text": "Absolutely. Metro-based, metro-based, and, you know, and again...",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0138",
+      "start": 461.2,
+      "end": 462.0,
+      "speaker": "Speaker 1",
+      "text": "Yeah, investors.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0139",
+      "start": 465.6,
+      "end": 467.3,
+      "speaker": "Speaker 1",
+      "text": "Card-carrying, UPI-paying.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0140",
+      "start": 467.26,
+      "end": 468.4,
+      "speaker": "Speaker 2",
+      "text": "Absolutely. Yeah.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0141",
+      "start": 468.4,
+      "end": 474.52,
+      "speaker": "Speaker 1",
+      "text": "So, but—but what's the reality there? I mean, the reality I know is that the total amount of cash in",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0142",
+      "start": 474.52,
+      "end": 476.6,
+      "speaker": "Speaker 1",
+      "text": "circulation in India has only increased",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0143",
+      "start": 476.9,
+      "end": 480.34,
+      "speaker": "Speaker 1",
+      "text": "since demonetization, and even though in parallel UPI",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0144",
+      "start": 480.34,
+      "end": 484.1,
+      "speaker": "Speaker 1",
+      "text": "transactions and digital transactions have gone up. But what is the reality?",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0145",
+      "start": 484.9,
+      "end": 490.5,
+      "speaker": "Speaker 2",
+      "text": "Well, so there is a dichotomy, and as we think about it, right, even to us—even to myself, individually, um, am",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0146",
+      "start": 491.3,
+      "end": 492.7,
+      "speaker": "Speaker 2",
+      "text": "I using more",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0147",
+      "start": 492.7,
+      "end": 496.0,
+      "speaker": "Speaker 2",
+      "text": "digital forms of commerce? Absolutely. Um,",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0148",
+      "start": 497.0,
+      "end": 501.66,
+      "speaker": "Speaker 2",
+      "text": "but I look at the statistics first, which is the Deputy",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0149",
+      "start": 501.66,
+      "end": 505.0,
+      "speaker": "Speaker 2",
+      "text": "Governor Murmu said, I think, a month, two months ago—and I'm",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0150",
+      "start": 505.4,
+      "end": 507.28,
+      "speaker": "Speaker 2",
+      "text": "relying on them because RBI's access",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0151",
+      "start": 507.28,
+      "end": 514.5,
+      "speaker": "Speaker 2",
+      "text": "to stats and data will be far superior to anybody else's—I think 52 to 60% of private consumption is in—is",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0152",
+      "start": 515.2,
+      "end": 515.94,
+      "speaker": "Speaker 2",
+      "text": "in",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0153",
+      "start": 516.7,
+      "end": 522.02,
+      "speaker": "Speaker 2",
+      "text": "form of cash, and it's actually the RBI finding it very difficult to forecast the need for cash, and",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0154",
+      "start": 522.02,
+      "end": 526.9,
+      "speaker": "Speaker 2",
+      "text": "therefore the shortage of cash we had earlier in the summer, um, which may not be obvious to all consumers,",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0155",
+      "start": 526.9,
+      "end": 531.42,
+      "speaker": "Speaker 2",
+      "text": "but to the trade and industry we saw the impact of it. There is a large amount of cash being, you know,",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0156",
+      "start": 531.42,
+      "end": 535.3,
+      "speaker": "Speaker 2",
+      "text": "printed—40, 42 lakh crores, it grew 12% last year. Um,",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0157",
+      "start": 535.8,
+      "end": 536.4,
+      "speaker": "Speaker 2",
+      "text": "I",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0158",
+      "start": 537.1,
+      "end": 540.08,
+      "speaker": "Speaker 2",
+      "text": "do think that cash—we've seen a",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0159",
+      "start": 540.08,
+      "end": 544.38,
+      "speaker": "Speaker 2",
+      "text": "lot of formalization in the economy, and that benefits us. Anything in informal economy doesn't matter—you",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0160",
+      "start": 544.38,
+      "end": 548.46,
+      "speaker": "Speaker 2",
+      "text": "and I withdraw money and we give it to a bhajiwala, and the bhajiwala circulates within his own network",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0161",
+      "start": 548.46,
+      "end": 556.32,
+      "speaker": "Speaker 2",
+      "text": "community, never comes back to a bank branch, and that's fine. But I think as we formalize more, we",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0162",
+      "start": 556.32,
+      "end": 557.1,
+      "speaker": "Speaker 2",
+      "text": "would see",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0163",
+      "start": 557.5,
+      "end": 561.16,
+      "speaker": "Speaker 2",
+      "text": "formal cash usage, therefore coming through channels like us, increase, and that's what is happening—",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0164",
+      "start": 561.16,
+      "end": 566.18,
+      "speaker": "Speaker 2",
+      "text": "it's increasing every year. Is it increasing at a fast pace? No. Has there been impact? Absolutely. Are",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0165",
+      "start": 566.18,
+      "end": 571.0,
+      "speaker": "Speaker 2",
+      "text": "there lesser ATMs, or ATMs haven't grown as they should have? Of course you see that impact. But 'cash",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0166",
+      "start": 571.6,
+      "end": 571.9,
+      "speaker": "Speaker 2",
+      "text": "will",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0167",
+      "start": 571.9,
+      "end": 574.1,
+      "speaker": "Speaker 2",
+      "text": "die' was something which I heard",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0168",
+      "start": 574.5,
+      "end": 576.2,
+      "speaker": "Speaker 2",
+      "text": "2017,",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0169",
+      "start": 576.7,
+      "end": 581.66,
+      "speaker": "Speaker 2",
+      "text": "2021, 2022, and I said, 'I don't know, and I'm not here",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0170",
+      "start": 582.3,
+      "end": 587.18,
+      "speaker": "Speaker 2",
+      "text": "as the only flag bearer for cash. I just think I understand India at a grassroots level, and I think",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0171",
+      "start": 587.18,
+      "end": 592.96,
+      "speaker": "Speaker 2",
+      "text": "there will be dual usage.' Also, you're comparing apples and oranges, right? UPI to cash is not sort of",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0172",
+      "start": 592.96,
+      "end": 594.6,
+      "speaker": "Speaker 2",
+      "text": "same-to-same. Uh, but—and",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0173",
+      "start": 594.9,
+      "end": 599.66,
+      "speaker": "Speaker 2",
+      "text": "therefore both continue to grow. I think the growth of UPI has come down relatively",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0174",
+      "start": 599.66,
+      "end": 606.3,
+      "speaker": "Speaker 2",
+      "text": "from 40, 50% to 20, 25%. Cash is growing 10 to 12%, which is still—or 8 to 10%, whatever—I think it's still very good growth.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0175",
+      "start": 606.3,
+      "end": 607.5,
+      "speaker": "Speaker 1",
+      "text": "'Cause that's a large base, I mean...",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0176",
+      "start": 607.2,
+      "end": 608.45,
+      "speaker": "Speaker 2",
+      "text": "On a large base, right.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0177",
+      "start": 608.88,
+      "end": 610.0,
+      "speaker": "Speaker 2",
+      "text": "So I think therefore I say both",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0178",
+      "start": 610.5,
+      "end": 611.18,
+      "speaker": "Speaker 2",
+      "text": "coexist.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0179",
+      "start": 613.06,
+      "end": 614.9,
+      "speaker": "Speaker 2",
+      "text": "Um, do I—and we are not unique.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0180",
+      "start": 615.7,
+      "end": 618.62,
+      "speaker": "Speaker 2",
+      "text": "Fundamentally I keep telling people—I've always said, show me one",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0181",
+      "start": 618.62,
+      "end": 620.3,
+      "speaker": "Speaker 2",
+      "text": "country where this has happened,",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0182",
+      "start": 620.7,
+      "end": 621.9,
+      "speaker": "Speaker 2",
+      "text": "and there are no examples.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0183",
+      "start": 622.5,
+      "end": 623.12,
+      "speaker": "Speaker 2",
+      "text": "If you tell me it's happened",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0184",
+      "start": 623.12,
+      "end": 625.52,
+      "speaker": "Speaker 2",
+      "text": "somewhere else, I would sort of thought, yeah, it's possible.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0185",
+      "start": 625.52,
+      "end": 628.9,
+      "speaker": "Speaker 1",
+      "text": "How is it in China? Because that's one of the countries where we keep hearing that the",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0186",
+      "start": 629.3,
+      "end": 630.8,
+      "speaker": "Speaker 1",
+      "text": "amount of digital",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0187",
+      "start": 631.1,
+      "end": 634.18,
+      "speaker": "Speaker 1",
+      "text": "consumption or payments is just off the charts. How is it there?",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0188",
+      "start": 635.2,
+      "end": 637.9,
+      "speaker": "Speaker 2",
+      "text": "So, very difficult sometimes to get",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0189",
+      "start": 638.2,
+      "end": 641.38,
+      "speaker": "Speaker 2",
+      "text": "detailed data on China particularly.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0190",
+      "start": 642.6,
+      "end": 645.98,
+      "speaker": "Speaker 2",
+      "text": "But I'll throw some other countries for your reference: you think of Germany...",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0191",
+      "start": 645.9,
+      "end": 647.12,
+      "speaker": "Speaker 1",
+      "text": "Japan or Germany?",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0192",
+      "start": 646.8,
+      "end": 652.36,
+      "speaker": "Speaker 2",
+      "text": "Japan, I would say, let's say, aging population has that, but Germany, the US still.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0193",
+      "start": 653.1,
+      "end": 653.9,
+      "speaker": "Speaker 2",
+      "text": "Um,",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0194",
+      "start": 654.9,
+      "end": 660.3,
+      "speaker": "Speaker 2",
+      "text": "Um, I think all of these countries continue to see currency being used relatively. The former countries",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0195",
+      "start": 660.3,
+      "end": 661.9,
+      "speaker": "Speaker 2",
+      "text": "which were sort of the",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0196",
+      "start": 662.7,
+      "end": 664.1,
+      "speaker": "Speaker 2",
+      "text": "poster boys for",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0197",
+      "start": 664.5,
+      "end": 665.4,
+      "speaker": "Speaker 2",
+      "text": "cashless—Sweden:",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0198",
+      "start": 666.3,
+      "end": 668.38,
+      "speaker": "Speaker 2",
+      "text": "I think they've—my team was telling me they're",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0199",
+      "start": 668.38,
+      "end": 669.5,
+      "speaker": "Speaker 2",
+      "text": "enacting",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0200",
+      "start": 670.5,
+      "end": 676.36,
+      "speaker": "Speaker 2",
+      "text": "not laws, but they're mandating every household to hold 4,000 kronor in cash for",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0201",
+      "start": 676.36,
+      "end": 677.7,
+      "speaker": "Speaker 2",
+      "text": "emergency use at home.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0202",
+      "start": 678.7,
+      "end": 682.6,
+      "speaker": "Speaker 2",
+      "text": "Um, they are also mandating to make sure that retailers",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0203",
+      "start": 683.1,
+      "end": 684.94,
+      "speaker": "Speaker 2",
+      "text": "cannot stop accepting cash.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0204",
+      "start": 686.2,
+      "end": 690.4,
+      "speaker": "Speaker 2",
+      "text": "Um, that has happened, I think in UK, it's happening in—partly in Australia. So, and therefore, you",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0205",
+      "start": 691.1,
+      "end": 691.5,
+      "speaker": "Speaker 2",
+      "text": "know,",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0206",
+      "start": 691.78,
+      "end": 696.84,
+      "speaker": "Speaker 2",
+      "text": "I'm saying if that doesn't happen there, and I also then look at it fundamentally saying, look at",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0207",
+      "start": 696.84,
+      "end": 702.98,
+      "speaker": "Speaker 2",
+      "text": "our country, look at the rural population, um, look at the informal economy—not the black economy,",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0208",
+      "start": 702.98,
+      "end": 704.0,
+      "speaker": "Speaker 2",
+      "text": "the informal economy.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0209",
+      "start": 704.6,
+      "end": 708.08,
+      "speaker": "Speaker 2",
+      "text": "And then you think about the per capita GDP income, and so where are you seeing",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0210",
+      "start": 708.08,
+      "end": 713.2,
+      "speaker": "Speaker 2",
+      "text": "a person with a touch—with a simple basic phone doing UPI? I mean, how? It",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0211",
+      "start": 713.8,
+      "end": 714.54,
+      "speaker": "Speaker 2",
+      "text": "doesn't make sense to me.",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    },
+    {
+      "segment_id": "gt_0212",
+      "start": 714.98,
+      "end": 719.98,
+      "speaker": "Speaker 2",
+      "text": "I've told people that maybe if we get to a per capita income like China of 8,000, 9,000",
+      "review_status": "verified",
+      "timestamp_source": "manual"
+    }
+  ]
+}
