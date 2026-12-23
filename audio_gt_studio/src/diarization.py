@@ -211,6 +211,7 @@ def assign_word_speakers(
     words: list[dict[str, Any]],
     nemo_turns: list[dict[str, Any]],
     hysteresis_margin_sec: float = 0.10,
+    fallback_speaker: str | None = None,
 ) -> list[dict[str, Any]]:
     """Attach a speaker to every word by maximum temporal overlap with NeMo turns.
 
@@ -218,6 +219,12 @@ def assign_word_speakers(
     surrounding words by more than ``hysteresis_margin_sec``; that suppresses
     one-word speaker flicker caused by diarization boundary jitter while still
     keeping genuine one-word backchannels ("Yeah.", "Okay.").
+
+    ``fallback_speaker`` is used for a word that no turn overlaps and no turn lies
+    near. Pass the enclosing segment's majority speaker: a word is far more likely to
+    belong to its own segment's speaker than to a third party, and labelling it
+    "Unassigned" instead would open a third hypothesis stream, every word of which
+    cpWER scores as an insertion on top of the deletion it already causes.
     """
     tagged: list[dict[str, Any]] = []
     for w in words:
@@ -229,7 +236,10 @@ def assign_word_speakers(
             runner_up = ranked[1][1] if len(ranked) > 1 else 0.0
             margin = best - runner_up
         else:
-            spk, margin = _nearest_speaker(w_s, w_e, nemo_turns), float("inf")
+            spk = _nearest_speaker(w_s, w_e, nemo_turns)
+            if spk == SPEAKER_UNASSIGNED and fallback_speaker:
+                spk = fallback_speaker
+            margin = float("inf")
         tagged.append({**w, "speaker": spk, "_margin": margin, "_totals": totals})
 
     if hysteresis_margin_sec > 0.0:
@@ -277,6 +287,9 @@ def align_whisper_and_nemo(
             majority_speaker = max(seg_totals.items(), key=lambda item: item[1])[0]
         else:
             majority_speaker = _nearest_speaker(w_start, w_end, nemo_turns)
+        if w_seg.get("speaker"):
+            # Transcribed from this speaker's own channel, so the label is known.
+            majority_speaker = str(w_seg["speaker"])
         active_speakers = [spk for spk, dur in seg_totals.items() if dur >= 0.25]
         seg_is_overlap = len(active_speakers) >= 2
 
@@ -316,7 +329,11 @@ def align_whisper_and_nemo(
             )
             continue
 
-        tagged = assign_word_speakers(raw_words, nemo_turns, hysteresis_margin_sec)
+        if w_seg.get("speaker"):
+            tagged = [{**w, "speaker": majority_speaker} for w in raw_words]
+        else:
+            tagged = assign_word_speakers(raw_words, nemo_turns, hysteresis_margin_sec,
+                                          fallback_speaker=majority_speaker)
 
         runs: list[list[dict[str, Any]]] = []
         for w in tagged:

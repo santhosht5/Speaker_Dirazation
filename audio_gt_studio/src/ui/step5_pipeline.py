@@ -61,8 +61,8 @@ def render_step5(project: ProjectState | None) -> ProjectState | None:
     with c1:
         whisper_model = st.selectbox(
             "Whisper Model",
-            options=["tiny", "base", "small", "medium"],
-            index=1,
+            options=["tiny", "base", "small", "medium", "large-v3-turbo"],
+            index=4,
         )
     with c2:
         whisper_lang = st.selectbox(

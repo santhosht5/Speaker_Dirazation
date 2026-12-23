@@ -44,7 +44,7 @@ Step 9: Save & Export
 3. **Select Audio Route ([`src/route_selector.py`](src/route_selector.py))**: Recommends `Original`, `Enhanced` (using **DeepFilterNet** if installed), or `Manual Review` based on SNR, clipping, and loudness thresholds.
 4. **Pre-process Audio ([`src/preprocess.py`](src/preprocess.py))**: Converts audio to 16 kHz PCM WAV without trimming or splitting on silence, preserves separated stereo channels (`channel_1_16k.wav` / `channel_2_16k.wav`), and splits recordings longer than `max_chunk_seconds` (default `600s`) with `2.0s` overlap so long files do not run out of memory.
 5. **Whisper + NeMo Pipeline ([`src/transcription.py`](src/transcription.py), [`src/diarization.py`](src/diarization.py))**:
-   - Runs **OpenAI Whisper** (`tiny`, `base`, `small`, or `medium`) with `word_timestamps=True` and maps chunk offsets back to the global timeline.
+   - Runs **Whisper** (`large-v3-turbo` by default) with word timestamps, through `faster-whisper` when installed. If each speaker is on their own channel, the channels are transcribed separately.
    - Runs **NVIDIA NeMo Sortformer** (`nvidia/diar_streaming_sortformer_4spk-v2.1`, overlap-aware 2-speaker diarization).
    - Stores raw `whisper_segments.json`, `nemo_turns.json`, and aligned `combined_segments.json` in `model_output/`.
 6. **Review & Correct ([`src/correction.py`](src/correction.py), [`src/ui/step6_correction.py`](src/ui/step6_correction.py))**:

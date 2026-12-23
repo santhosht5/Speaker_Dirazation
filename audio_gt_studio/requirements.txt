@@ -15,6 +15,7 @@ silero-vad>=5.1
 
 # Speech Transcription & Speaker Diarization (Step 5)
 openai-whisper>=20231117
+faster-whisper>=1.1.0
 nemo_toolkit[asr]>=2.0.0
 
 # Optional Audio Quality & Enhancement Models (Step 2 & Step 3)
