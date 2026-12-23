@@ -7,6 +7,8 @@ This repository contains **Audio GT Studio** ([`audio_gt_studio/`](audio_gt_stud
 | Path | Description |
 | --- | --- |
 | [`audio_gt_studio/`](audio_gt_studio/) | Main Streamlit web application (`app.py`, 9-step UI in `src/ui/`, core pipeline in `src/`, unit tests in `tests/`) |
+| [`CPWER_ANALYSIS.md`](CPWER_ANALYSIS.md) | Why cpWER was high, what was fixed, final results and how to run it |
+| [`results/`](results/) | Model output and cpWER reports for `audio_01` and `audio_02` |
 | `*_verified_ground_truth.*` / `*_gt.*` | Sample manually verified Ground Truth transcripts (`.json` / `.csv`) ready to upload in Step 7 or Step 8 |
 
 > Large `.wav` / `.mp3` / `.zip` recordings and runtime session folders (`audio_gt_studio/data/`) are excluded via [`.gitignore`](.gitignore) so the repository stays lightweight for GitHub.
