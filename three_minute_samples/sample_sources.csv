@@ -1,0 +1,6 @@
+sample_file,source_file,start_sec,end_sec,duration_sec,sample_rate_hz,channels,description
+sample_01.wav,indian_call_01.wav,0.0,180.0,180.0,44100,2,"Josh Talks conversation (stereo, 44.1 kHz)"
+sample_02.wav,indian_call_02.wav,0.0,180.0,180.0,16000,2,"Customer support call 1 (stereo, 16 kHz)"
+sample_03.wav,indian_call_03.wav,0.0,180.0,180.0,16000,2,"Customer support call 2 (stereo, 16 kHz)"
+sample_04.wav,indian_call_04.wav,0.0,180.0,180.0,16000,1,"Spontaneous dialogue (mono, 16 kHz)"
+sample_05.wav,audio_07.wav,0.0,180.0,180.0,44100,2,"Two-speaker podcast discussion (stereo, 44.1 kHz)"
